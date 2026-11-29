@@ -32325,3 +32325,13 @@
 {"ts":"2026-11-29T11:46:45.330Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":116,"session":"mcp-b9502392-cc0e-4c87-8537-f36ab7ccbd20"}
 {"ts":"2026-11-29T11:46:50.441Z","tool":"ost_next_work","ok":true,"ms":51,"surface":"mcp","argBytes":62,"session":"mcp-b9502392-cc0e-4c87-8537-f36ab7ccbd20"}
 {"ts":"2026-11-29T12:49:12.795Z","tool":"ost_ingest_inbox","ok":true,"ms":122,"surface":"mcp","argBytes":2,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:14.054Z","tool":"ost_next_work","ok":true,"ms":199,"surface":"mcp","argBytes":2,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:24.127Z","tool":"ost_next_work","ok":true,"ms":49,"surface":"mcp","argBytes":62,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:24.817Z","tool":"ost_next_work","ok":true,"ms":50,"surface":"mcp","argBytes":62,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:25.429Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:26.038Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:26.659Z","tool":"ost_next_work","ok":true,"ms":49,"surface":"mcp","argBytes":62,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:27.268Z","tool":"ost_next_work","ok":true,"ms":51,"surface":"mcp","argBytes":62,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:27.663Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":108,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T12:49:43.278Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-98685b63-72cb-4d3c-854a-20cd87ee7ac8"}
+{"ts":"2026-11-29T13:52:10.611Z","tool":"ost_ingest_inbox","ok":true,"ms":122,"surface":"mcp","argBytes":2,"session":"mcp-68ad4251-bbfb-495a-b960-0432205b0d34"}
