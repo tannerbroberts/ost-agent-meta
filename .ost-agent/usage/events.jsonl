@@ -32467,3 +32467,4 @@
 {"ts":"2026-11-29T23:18:09.673Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":113,"session":"mcp-13926c75-8f02-4056-a261-f8b81af6c4d2"}
 {"ts":"2026-11-29T23:18:11.482Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-13926c75-8f02-4056-a261-f8b81af6c4d2"}
 {"ts":"2026-11-29T23:18:11.571Z","tool":"ost_ingest_inbox","ok":true,"ms":18,"surface":"mcp","argBytes":2,"session":"mcp-13926c75-8f02-4056-a261-f8b81af6c4d2"}
+{"ts":"2026-11-30T00:20:31.403Z","tool":"ost_ingest_inbox","ok":true,"ms":117,"surface":"mcp","argBytes":2,"session":"mcp-c8c10c7a-643c-4425-9d23-e173086dd6d0"}
