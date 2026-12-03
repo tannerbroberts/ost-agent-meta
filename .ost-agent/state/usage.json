@@ -1,8 +1,8 @@
 {
-  "cursor": "2026-12-01",
+  "cursor": "2026-12-02",
   "firstFetchedAt": "2026-08-02T13:22:20.571Z",
-  "lastFetchedAt": "2026-12-02T23:36:54.166Z",
-  "lastItemAt": "2026-12-02T00:33:36.954Z",
-  "lastItemId": "USAGE:2026-12-01",
-  "itemsDelivered": 120
+  "lastFetchedAt": "2026-12-03T00:39:42.469Z",
+  "lastItemAt": "2026-12-03T00:39:42.469Z",
+  "lastItemId": "USAGE:2026-12-02",
+  "itemsDelivered": 121
 }
