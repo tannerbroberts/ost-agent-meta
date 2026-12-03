@@ -498,3 +498,5 @@ One row, per this node's standing instruction. No row was written for 12 days, s
 `src/eval/buildable.ts` still probes at 23,611 bytes and `solutionsMissingInstruments` is still 70, so nothing was written on the routing solution. `withheldByDisposition` is still `[]`. The standing ideation hold was read and respected, and no section was added to that node.
 
 _Method: seven `ost_next_work({evidence})` reads (one new, one first read, five repeats), one `ost_read_tree` node read, one `ost_read_repo` probe, Grep/Read of two node files. Observed records of the agent's own usage; they ground usability, not desirability. Nothing was created, executed or re-ranked. `ost_check` is withheld on this surface, so this write is unverified by design._
+
+**Correction to the 2026-12-03 row above.** It says "at least six" of today's shown 25 were mirrored after 2026-11-21 and then trails into a clause about `01570f57…`. The count is **five**: `00fb2131…` (11-22), `00feb186…` (11-27), `010f5ac6…` (11-26), `012ac34b…` (11-30), `01e1d551…` (11-26). `01570f57…` was mirrored 2026-11-16 and is not one of them. One of the five was read in full; four were not.
