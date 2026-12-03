@@ -526,3 +526,13 @@ One row, per this node's standing instruction. This firing's ingest captured **1
 `src/eval/buildable.ts` still probes at 23,611 bytes and `solutionsMissingInstruments` is still 70, so nothing was written on the routing solution. `withheldByDisposition` is still `[]`, so the unblocking move is unchanged: one operator runs `ost-agent dispose` on one id, once. The standing ideation hold was read and respected, and no section was added to that node.
 
 _Method: six `ost_next_work({evidence})` reads (one new, five repeats), two `ost_read_tree` node reads, one `ost_read_repo` probe, Read of two node files' tails. Observed records of the agent's own usage; they ground usability, not desirability. Nothing was created, executed or re-ranked. `ost_check` is withheld on this surface, so this write is unverified by design._
+
+## Trend row — 2026-12-03 (fifth firing): 2171 (+1 since the 2170 row), and the shown page stayed closed
+
+One row, per this node's standing instruction. This firing's ingest captured **1** record, `TRANSCRIPT:f376d461-75fa-46bc-9024-955cb9475998`, read in full: 12 events, all `retry`, every one an argued read by the previous firing (six evidence bodies, two node bodies, two Greps of its own persisted sweep output, two line-range reads of the routing solution). Row 4, held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not". No new shape, no seventh row, no opportunity created.
+
+The shown 25 are the same 25 the third firing closed. This firing paid four repeat reads (`00032886…`, `004a28b8…`, `02326b78…`, `0095203e…`) before reaching this tail, the same miss the last four rows record and for the same reason: the compare-ids-first instruction is at the bottom of a body the node read truncates.
+
+`src/eval/buildable.ts` still probes at 23,611 bytes and `solutionsMissingInstruments` is still 70, so nothing was written on the routing solution. `withheldByDisposition` is still `[]`. The standing ideation hold was read and respected, and no section was added to that node.
+
+_Method: five `ost_next_work({evidence})` reads (one new, four repeats), two `ost_read_tree` node reads, one `ost_read_repo` probe, Grep/Read of two node files. Observed records of the agent's own usage; they ground usability, not desirability. Nothing was created, executed or re-ranked. `ost_check` is withheld on this surface, so this write is unverified by design._
