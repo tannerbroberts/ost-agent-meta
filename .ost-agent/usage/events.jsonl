@@ -33445,3 +33445,14 @@
 {"ts":"2026-12-03T11:09:58.028Z","tool":"ost_read_tree","ok":true,"ms":77,"surface":"mcp","argBytes":104,"session":"mcp-1d8b89cd-e412-4552-95b1-0bd5b8d85ab4"}
 {"ts":"2026-12-03T11:09:58.446Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":105,"session":"mcp-1d8b89cd-e412-4552-95b1-0bd5b8d85ab4"}
 {"ts":"2026-12-03T12:12:26.878Z","tool":"ost_ingest_inbox","ok":true,"ms":118,"surface":"mcp","argBytes":2,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:27.534Z","tool":"ost_next_work","ok":true,"ms":192,"surface":"mcp","argBytes":2,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:40.810Z","tool":"ost_next_work","ok":true,"ms":53,"surface":"mcp","argBytes":62,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:41.365Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:42.245Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:42.753Z","tool":"ost_next_work","ok":true,"ms":55,"surface":"mcp","argBytes":62,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:43.373Z","tool":"ost_next_work","ok":true,"ms":54,"surface":"mcp","argBytes":62,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:43.984Z","tool":"ost_next_work","ok":true,"ms":54,"surface":"mcp","argBytes":62,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:44.527Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":108,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:12:44.876Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":94,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:13:11.461Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3"}
+{"ts":"2026-12-03T12:13:22.225Z","tool":"ost_append_to_node","ok":true,"ms":28,"surface":"mcp","argBytes":2246,"session":"mcp-3baab80e-613b-48fa-8977-ab45d72f9dc3","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
