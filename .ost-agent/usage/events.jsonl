@@ -33657,3 +33657,13 @@
 {"ts":"2026-12-04T06:01:51.785Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":113,"session":"mcp-09d26189-9df2-4d48-b81d-eac902e543c4"}
 {"ts":"2026-12-04T06:01:52.090Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-09d26189-9df2-4d48-b81d-eac902e543c4"}
 {"ts":"2026-12-04T07:04:16.730Z","tool":"ost_ingest_inbox","ok":true,"ms":118,"surface":"mcp","argBytes":2,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:17.427Z","tool":"ost_next_work","ok":true,"ms":192,"surface":"mcp","argBytes":2,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:32.215Z","tool":"ost_next_work","ok":true,"ms":54,"surface":"mcp","argBytes":62,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:32.926Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:33.545Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:34.154Z","tool":"ost_next_work","ok":true,"ms":54,"surface":"mcp","argBytes":62,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:34.671Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":108,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:34.835Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":2,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:39.207Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":116,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T07:04:45.823Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-dc4541ed-004d-42bb-9a72-a80b786c4c8d"}
+{"ts":"2026-12-04T08:07:06.239Z","tool":"ost_ingest_inbox","ok":true,"ms":115,"surface":"mcp","argBytes":2,"session":"mcp-056b72c0-c970-4df4-8123-f526ecd9f463"}
