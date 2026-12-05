@@ -33877,3 +33877,13 @@
 {"ts":"2026-12-05T00:55:16.870Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":113,"session":"mcp-83aaac30-4958-4081-a4a0-3cc40a3f97b1"}
 {"ts":"2026-12-05T00:55:21.360Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-83aaac30-4958-4081-a4a0-3cc40a3f97b1"}
 {"ts":"2026-12-05T01:57:39.146Z","tool":"ost_ingest_inbox","ok":true,"ms":109,"surface":"mcp","argBytes":2,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:40.419Z","tool":"ost_next_work","ok":true,"ms":200,"surface":"mcp","argBytes":2,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:51.222Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":108,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:51.744Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:52.437Z","tool":"ost_next_work","ok":true,"ms":50,"surface":"mcp","argBytes":62,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:53.061Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:53.481Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:57.672Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":116,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:57.948Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":113,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T01:57:59.793Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-bdc75035-cb4b-4be8-a727-714a4285824a"}
+{"ts":"2026-12-05T03:00:23.529Z","tool":"ost_ingest_inbox","ok":true,"ms":106,"surface":"mcp","argBytes":2,"session":"mcp-214b3955-5297-4ba3-9f2d-fc9c593c3375"}
