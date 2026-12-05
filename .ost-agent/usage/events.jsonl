@@ -33911,3 +33911,15 @@
 {"ts":"2026-12-05T04:03:30.622Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-aa8d1c4a-d12e-461b-b107-f1879153a71e"}
 {"ts":"2026-12-05T04:03:31.512Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-aa8d1c4a-d12e-461b-b107-f1879153a71e"}
 {"ts":"2026-12-05T05:05:51.068Z","tool":"ost_ingest_inbox","ok":true,"ms":110,"surface":"mcp","argBytes":2,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:05:52.639Z","tool":"ost_next_work","ok":true,"ms":197,"surface":"mcp","argBytes":2,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:04.918Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":108,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:05.580Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:06.245Z","tool":"ost_next_work","ok":true,"ms":45,"surface":"mcp","argBytes":62,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:06.860Z","tool":"ost_next_work","ok":true,"ms":43,"surface":"mcp","argBytes":62,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:07.477Z","tool":"ost_next_work","ok":true,"ms":45,"surface":"mcp","argBytes":62,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:07.894Z","tool":"ost_next_work","ok":true,"ms":43,"surface":"mcp","argBytes":62,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:13.837Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":116,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:14.365Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":113,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:14.737Z","tool":"ost_read_tree","ok":true,"ms":77,"surface":"mcp","argBytes":103,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T05:06:21.119Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-5c14fb26-afda-412d-b138-2c7f7cfbf61e"}
+{"ts":"2026-12-05T06:08:43.786Z","tool":"ost_ingest_inbox","ok":true,"ms":111,"surface":"mcp","argBytes":2,"session":"mcp-fa31466e-09a4-4759-8c1d-e7a37e868496"}
