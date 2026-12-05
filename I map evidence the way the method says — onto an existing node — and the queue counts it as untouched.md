@@ -122,3 +122,15 @@ Added under this node's own rule (a line only when the growth rate changes).
 **The "one read too late" gap from 2026-11-12 repeated.** This firing read four head records (`02326b78`, `00032886`, `030e5db3`, `004a28b8`) before it opened this node. All four repeat needs already held.
 
 **Limits.** Two counts taken at unrecorded times of day. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-05 — a fourth exit now exists on the sweep response, and it is switched off here
+
+Added under this node's own rule (a line only when something new turns up). The growth rate has not changed: 2212 after this firing's ingest against 1696 on 2026-11-13, which is about 23 a day over 22 days.
+
+**What is new.** The `ost_next_work` response now carries `agedOutEvidence` and its description names an operator setting, `evidence.ageOutDays`: an unmapped record that is older than that many days AND redundant with something a node has already cited leaves `unmappedEvidence` for a standing count. This vault has not set it, so the field reads `{ count: 0, oldest: null }`. That is the "age records out" route this node's litmus test listed as a fourth candidate, now present as a config key that no tool on this surface can write. It sits beside the three candidates under this node; choosing among them, or setting the key, is the operator's.
+
+**What is not known.** Whether "already cited" there reads prose citations or only the `source:` field. If it is `source:` only, the key would retire almost nothing here, because a record that is some node's `source:` has already drained. The predicate was not read in source. The summary line on the same response also prints "captured more than undefined day(s) ago" for the staleness window, which reads as an unset `evidence.staleAfterDays` interpolated without a guard.
+
+**This firing.** Its ingest captured `TRANSCRIPT:265b2439-18d1-4dfe-9886-a993f9b6d4f5`: 9 events, all `retry`, all reads of head-of-queue records and of this node, the standing hold and the instrument-bucket finding. No need the tree lacks; no node minted. This firing read three head records (`265b2439`, `00418fa2`, `00032886`) before opening this node, so the "one read too late" gap of 2026-11-12 repeated.
+
+**Limits.** The new field is known from the tool's description and one response, not from source. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
