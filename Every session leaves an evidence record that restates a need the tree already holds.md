@@ -253,3 +253,9 @@ For a human: after the 2026-12-08 fold this node is still larger than one whole-
 ## Trend row — 2026-12-09 (later firing)
 
 2246 unmapped (+1). Captured `TRANSCRIPT:974d7e72-7230-42ef-a692-8ed4f4a17d04`: 15 `retry` events, all argued reads by the previous firing (row held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"); no `tool_error`, no new shape. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-09 (third firing)
+
+2247 unmapped (+1). Captured `TRANSCRIPT:fc3b253a-a490-453f-a097-fe78022be0c4`: 13 `retry` events, all argued reads by the previous firing (row held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"); no `tool_error`, no new shape. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`.
+
+This firing re-opened two listed bodies (`00032886…`, `00418fa2…`) before reaching the read-first section, so the repeat-read cost that section exists to prevent was paid again. Unverified by design (`ost_check` withheld).
