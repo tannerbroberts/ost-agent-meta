@@ -249,3 +249,7 @@ Nothing else in the fold was found wrong by this recount. The figures, ids and n
 2245 unmapped (+1). Captured `TRANSCRIPT:9cc5dda1-8564-4e0f-abaf-9e0950566d2d`: 25 `retry` events, all argued reads by the previous firing, plus two `Read` `tool_error`s of a kind no earlier row holds: `File content (29041 tokens) exceeds maximum allowed tokens (25000)`, raised on this node's own file. It is the `exceeds maximum` shape homed on "More reaches my senses than fits in the window where I think", not a seventh row. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`.
 
 For a human: after the 2026-12-08 fold this node is still larger than one whole-file `Read` allows, so the read-first section is reached only by a ranged read. Cutting it further is a rewrite of settled findings and was not attempted unattended. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-09 (later firing)
+
+2246 unmapped (+1). Captured `TRANSCRIPT:974d7e72-7230-42ef-a692-8ed4f4a17d04`: 15 `retry` events, all argued reads by the previous firing (row held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"); no `tool_error`, no new shape. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`. Unverified by design (`ost_check` withheld).
