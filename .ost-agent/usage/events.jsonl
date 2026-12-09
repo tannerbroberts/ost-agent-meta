@@ -34459,3 +34459,13 @@
 {"ts":"2026-12-09T20:27:00.651Z","tool":"ost_next_work","ok":true,"ms":57,"surface":"mcp","argBytes":62,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
 {"ts":"2026-12-09T20:27:13.209Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1312,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-09T21:29:40.871Z","tool":"ost_ingest_inbox","ok":true,"ms":121,"surface":"mcp","argBytes":2,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:29:41.463Z","tool":"ost_next_work","ok":true,"ms":198,"surface":"mcp","argBytes":2,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:29:53.856Z","tool":"ost_read_tree","ok":true,"ms":89,"surface":"mcp","argBytes":108,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:29:54.466Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":116,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:29:55.080Z","tool":"ost_next_work","ok":true,"ms":47,"surface":"mcp","argBytes":62,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:29:55.900Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:29:56.342Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:29:56.844Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:30:03.543Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":113,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:30:05.022Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
+{"ts":"2026-12-09T21:30:05.107Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-e167a963-cd6a-40c0-8f9a-12b1b28cdee6"}
