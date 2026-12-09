@@ -536,3 +536,13 @@ The shown 25 are the same 25 the third firing closed. This firing paid four repe
 `src/eval/buildable.ts` still probes at 23,611 bytes and `solutionsMissingInstruments` is still 70, so nothing was written on the routing solution. `withheldByDisposition` is still `[]`. The standing ideation hold was read and respected, and no section was added to that node.
 
 _Method: five `ost_next_work({evidence})` reads (one new, four repeats), two `ost_read_tree` node reads, one `ost_read_repo` probe, Grep/Read of two node files. Observed records of the agent's own usage; they ground usability, not desirability. Nothing was created, executed or re-ranked. `ost_check` is withheld on this surface, so this write is unverified by design._
+
+## Trend row — 2026-12-08: 2240 (+69 since the 2171 row of 2026-12-03)
+
+One row, per this node's standing instruction. About 14 records a day over the five days, down from about 22. This firing's ingest captured **1** record, `TRANSCRIPT:f3f88223-7c44-4c94-bc61-3214f365571f`, read in full: 13 events, all `retry`, every one an argued read by the previous firing (its own persisted sweep output, six evidence bodies, three node bodies, two repo reads). Row 4, held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not". No new shape, no seventh row, no opportunity created.
+
+The shown 25 are the same 25 the 2026-12-03 third firing closed. This firing paid four repeat reads (`00032886…`, `0095203e…`, `00f85094…`, `02326b78…`) before reaching this tail, the same miss the last five rows record.
+
+`src/eval/buildable.ts` still probes at 23,611 bytes and `solutionsMissingInstruments` is still 70, so nothing was written on the routing solution. `withheldByDisposition` is still `[]`. The standing ideation hold was read and respected, and no section was added to that node.
+
+_Method: five `ost_next_work({evidence})` reads (one new, four repeats), two `ost_read_tree` node reads, one `ost_read_repo` probe, Read of two node files' tails. Observed records of the agent's own usage; they ground usability, not desirability. Nothing was created, executed or re-ranked. `ost_check` is withheld on this surface, so this write is unverified by design._
