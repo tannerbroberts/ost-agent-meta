@@ -34314,3 +34314,4 @@
 {"ts":"2026-12-09T07:50:35.747Z","tool":"ost_read_tree","ok":true,"ms":77,"surface":"mcp","argBytes":64,"session":"mcp-80d8bd23-feb0-4ba9-a5b4-1621ade7d4ea"}
 {"ts":"2026-12-09T07:50:36.031Z","tool":"ost_read_tree","ok":true,"ms":75,"surface":"mcp","argBytes":104,"session":"mcp-80d8bd23-feb0-4ba9-a5b4-1621ade7d4ea"}
 {"ts":"2026-12-09T07:50:42.202Z","tool":"ost_append_to_node","ok":true,"ms":26,"surface":"mcp","argBytes":630,"session":"mcp-80d8bd23-feb0-4ba9-a5b4-1621ade7d4ea","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
+{"ts":"2026-12-09T07:50:42.629Z","tool":"ost_ingest_inbox","ok":true,"ms":18,"surface":"mcp","argBytes":2,"session":"mcp-80d8bd23-feb0-4ba9-a5b4-1621ade7d4ea"}
