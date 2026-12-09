@@ -277,3 +277,7 @@ This firing re-opened two listed bodies (`00032886…`, `00418fa2…`), the held
 2250 unmapped (+1). Captured `TRANSCRIPT:a6c1b575-d0fb-4bdb-a9e1-f329216f44d4`: 11 `retry` events, nine argued reads by the previous firing plus the loop's two no-argument calls (row held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"); no `tool_error`, no new shape. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`.
 
 This firing re-opened six listed bodies (`00032886…`, `0018a4eb…`, `00418fa2…`, `004a28b8…`, `00691b0d…`, `0095203e…`) and the held opportunity in the same parallel batch that opened this node: the fourth consecutive firing today to pay that repeat. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-09 (later firing)
+
+Unmapped 2251 (+1). Captured `TRANSCRIPT:b4d30cf6-4916-4c1f-a746-e31c5d91eac7`: 13 × `retry`, the previous firing's argued reads, same shape as every capture since 2026-10-18. Shown 25 unchanged, `withheldByDisposition` still `[]`, no `INBOX:` id heading the list.
