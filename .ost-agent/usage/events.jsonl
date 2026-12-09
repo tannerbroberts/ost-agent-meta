@@ -34446,3 +34446,15 @@
 {"ts":"2026-12-09T19:23:39.150Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-875434b0-1728-4357-8be7-cafbfb617eb3"}
 {"ts":"2026-12-09T19:23:51.307Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-875434b0-1728-4357-8be7-cafbfb617eb3"}
 {"ts":"2026-12-09T20:26:38.171Z","tool":"ost_ingest_inbox","ok":true,"ms":114,"surface":"mcp","argBytes":2,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:39.429Z","tool":"ost_next_work","ok":true,"ms":206,"surface":"mcp","argBytes":2,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:51.291Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":108,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:51.950Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:52.580Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:53.291Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:53.906Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:54.525Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":113,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:54.883Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":103,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:26:59.548Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:27:00.150Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":116,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:27:00.651Z","tool":"ost_next_work","ok":true,"ms":57,"surface":"mcp","argBytes":62,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309"}
+{"ts":"2026-12-09T20:27:13.209Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1312,"session":"mcp-2025ec22-5871-4402-b949-7c12618ad309","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}

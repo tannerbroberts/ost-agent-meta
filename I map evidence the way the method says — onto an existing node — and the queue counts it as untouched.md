@@ -134,3 +134,13 @@ Added under this node's own rule (a line only when something new turns up). The 
 **This firing.** Its ingest captured `TRANSCRIPT:265b2439-18d1-4dfe-9886-a993f9b6d4f5`: 9 events, all `retry`, all reads of head-of-queue records and of this node, the standing hold and the instrument-bucket finding. No need the tree lacks; no node minted. This firing read three head records (`265b2439`, `00418fa2`, `00032886`) before opening this node, so the "one read too late" gap of 2026-11-12 repeated.
 
 **Limits.** The new field is known from the tool's description and one response, not from source. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-09 — the growth rate roughly halved over four days
+
+Added under this node's own rule (a line only when the growth rate changes).
+
+**The count.** 2258 after this firing's ingest, against 2212 on 2026-12-05. That is 46 in about four days, roughly 11 a day against the 23 a day of the preceding three weeks. The cause was not read; no `USAGE_*` record was opened, so fewer firings and unharvested sessions are both possible.
+
+**This firing.** Its ingest captured `TRANSCRIPT:cfbfbe1e-0142-4264-98a7-9e510144eea3`: 16 events (14 `retry`, 2 `tool_error`). Both errors are the brace-in-a-Grep-glob refusal already held by "A string I meant literally is read as syntax, so the command fails instead of searching"; the retries are reads of head-of-queue records and the same few node bodies. No need the tree lacks; no node minted. Four head records (`00032886`, `00418fa2`, `0095203e`, `02326b78`) were read before this node was opened, so the "one read too late" gap repeated.
+
+**Limits.** Two counts at unrecorded times of day. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
