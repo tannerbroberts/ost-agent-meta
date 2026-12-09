@@ -243,3 +243,9 @@ Caught by recounting the dropped headings against the History line the edit wrot
 - The fold is dated 2026-12-08 in the body and 2026-12-09 in History. Same firing; the History stamp is UTC.
 
 Nothing else in the fold was found wrong by this recount. The figures, ids and named nodes in the table were not re-verified against git after the write.
+
+## Trend row — 2026-12-09
+
+2245 unmapped (+1). Captured `TRANSCRIPT:9cc5dda1-8564-4e0f-abaf-9e0950566d2d`: 25 `retry` events, all argued reads by the previous firing, plus two `Read` `tool_error`s of a kind no earlier row holds: `File content (29041 tokens) exceeds maximum allowed tokens (25000)`, raised on this node's own file. It is the `exceeds maximum` shape homed on "More reaches my senses than fits in the window where I think", not a seventh row. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`.
+
+For a human: after the 2026-12-08 fold this node is still larger than one whole-file `Read` allows, so the read-first section is reached only by a ranged read. Cutting it further is a rewrite of settled findings and was not attempted unattended. Unverified by design (`ost_check` withheld).
