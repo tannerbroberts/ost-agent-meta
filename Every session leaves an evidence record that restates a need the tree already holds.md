@@ -297,3 +297,9 @@ Unmapped 2253 (+1). Captured `TRANSCRIPT:d6a2f816-a4e8-40bb-86f4-ece490c80c3f`: 
 Unmapped 2254 (+1). Captured `TRANSCRIPT:5d1c02dd-5f93-4dce-9f74-244e99033a04`: 10 argued reads filed as `retry`, the shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"; no `tool_error`, no new shape. Shown page of 25 unchanged against the read-first list; `src/eval/buildable.ts` probed at 23,611 bytes with `solutionsMissingInstruments` at 70; `withheldByDisposition` still `[]`; no `INBOX:` id heads the list.
 
 Repeat cost paid again: four listed bodies (`00032886…`, `00418fa2…`, `02326b78…`, `0095203e…`) and the held opportunity were opened in the batch before this node's read-first section was reached. For a human: about ten trend rows now sit below the table, which is the point the read-first section says to fold them; the fold is a whole-body rewrite of a node too large for one read, so it was not attempted unattended. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-09 (eleventh row today)
+
+Unmapped 2255 (+1). Captured `TRANSCRIPT:9dbb96c4-73e3-440e-bd7a-6035ec9291b0`: 13 argued reads filed as `retry`, the shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"; no `tool_error`, no new shape. Shown page of 25 unchanged against the read-first list; `src/eval/buildable.ts` probed at 23,611 bytes with `solutionsMissingInstruments` at 70; `withheldByDisposition` still `[]`; no `INBOX:` id heads the list.
+
+Repeat cost paid again: three listed bodies (`00032886…`, `02326b78…`, `0095203e…`) and the held opportunity were opened in the first batch, before the read-first section was reached. Eleven rows now sit below the table, past the fold point; the fold was not attempted unattended. Unverified by design (`ost_check` withheld).

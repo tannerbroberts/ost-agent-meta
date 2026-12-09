@@ -34414,3 +34414,12 @@
 {"ts":"2026-12-09T16:14:46.208Z","tool":"ost_append_to_node","ok":true,"ms":26,"surface":"mcp","argBytes":1117,"session":"mcp-a0805494-c676-4453-b930-73d1dabd9371","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
 {"ts":"2026-12-09T16:14:46.603Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-a0805494-c676-4453-b930-73d1dabd9371"}
 {"ts":"2026-12-09T17:17:14.225Z","tool":"ost_ingest_inbox","ok":true,"ms":119,"surface":"mcp","argBytes":2,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:14.831Z","tool":"ost_next_work","ok":true,"ms":196,"surface":"mcp","argBytes":2,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:26.848Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":108,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:27.609Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:28.225Z","tool":"ost_next_work","ok":true,"ms":49,"surface":"mcp","argBytes":62,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:28.849Z","tool":"ost_next_work","ok":true,"ms":47,"surface":"mcp","argBytes":62,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:29.516Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:29.644Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":2,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:44.934Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee"}
+{"ts":"2026-12-09T17:17:53.588Z","tool":"ost_append_to_node","ok":true,"ms":27,"surface":"mcp","argBytes":979,"session":"mcp-a6ec63fd-594e-4de2-b341-af22f51bcfee","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
