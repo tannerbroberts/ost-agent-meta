@@ -271,3 +271,9 @@ This firing re-opened three listed bodies (`00032886…`, `00418fa2…`, `009520
 2249 unmapped (+1). Captured `TRANSCRIPT:789ce68b-dedc-4aa8-bcbf-86aa9bad5e05`: 12 `retry` events, all argued reads by the previous firing (row held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"); no `tool_error`, no new shape. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`.
 
 This firing re-opened two listed bodies (`00032886…`, `00418fa2…`), the held opportunity and the routing solution before reaching the read-first section: the third consecutive firing today to pay that repeat. The read-first advice is reachable only after the node is already open, so it cannot prevent the reads made in the same parallel batch that opens it. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-09 (sixth firing)
+
+2250 unmapped (+1). Captured `TRANSCRIPT:a6c1b575-d0fb-4bdb-a9e1-f329216f44d4`: 11 `retry` events, nine argued reads by the previous firing plus the loop's two no-argument calls (row held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"); no `tool_error`, no new shape. Shown page unchanged (25 of 25 in the read-first list); `src/eval/buildable.ts` probed at 23,611 bytes; `withheldByDisposition` was `[]`.
+
+This firing re-opened six listed bodies (`00032886…`, `0018a4eb…`, `00418fa2…`, `004a28b8…`, `00691b0d…`, `0095203e…`) and the held opportunity in the same parallel batch that opened this node: the fourth consecutive firing today to pay that repeat. Unverified by design (`ost_check` withheld).

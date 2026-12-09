@@ -34350,3 +34350,17 @@
 {"ts":"2026-12-09T10:59:27.659Z","tool":"ost_ingest_inbox","ok":true,"ms":18,"surface":"mcp","argBytes":2,"session":"mcp-c4e60a83-75cf-44e8-bc83-ddfb83c4e94c"}
 {"ts":"2026-12-09T10:59:30.545Z","tool":"ost_next_work","ok":true,"ms":177,"surface":"mcp","argBytes":2,"session":"mcp-c4e60a83-75cf-44e8-bc83-ddfb83c4e94c"}
 {"ts":"2026-12-09T12:01:51.814Z","tool":"ost_ingest_inbox","ok":true,"ms":119,"surface":"mcp","argBytes":2,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:01:53.269Z","tool":"ost_next_work","ok":true,"ms":199,"surface":"mcp","argBytes":2,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:01.008Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":94,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:01.574Z","tool":"ost_next_work","ok":true,"ms":54,"surface":"mcp","argBytes":62,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:02.210Z","tool":"ost_next_work","ok":true,"ms":44,"surface":"mcp","argBytes":62,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:02.785Z","tool":"ost_next_work","ok":true,"ms":45,"surface":"mcp","argBytes":62,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:03.466Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:04.069Z","tool":"ost_next_work","ok":true,"ms":44,"surface":"mcp","argBytes":62,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:04.791Z","tool":"ost_next_work","ok":true,"ms":47,"surface":"mcp","argBytes":62,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:05.152Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":108,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:17.080Z","tool":"ost_next_work","ok":true,"ms":49,"surface":"mcp","argBytes":62,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:17.613Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:18.101Z","tool":"ost_read_tree","ok":true,"ms":76,"surface":"mcp","argBytes":64,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:18.431Z","tool":"ost_read_tree","ok":true,"ms":73,"surface":"mcp","argBytes":103,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7"}
+{"ts":"2026-12-09T12:02:25.571Z","tool":"ost_append_to_node","ok":true,"ms":26,"surface":"mcp","argBytes":934,"session":"mcp-ee66d067-39aa-4a8f-98db-1f014cba21a7","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
