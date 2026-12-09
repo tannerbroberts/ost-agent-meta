@@ -281,3 +281,9 @@ This firing re-opened six listed bodies (`00032886…`, `0018a4eb…`, `00418fa2
 ## Trend row — 2026-12-09 (later firing)
 
 Unmapped 2251 (+1). Captured `TRANSCRIPT:b4d30cf6-4916-4c1f-a746-e31c5d91eac7`: 13 × `retry`, the previous firing's argued reads, same shape as every capture since 2026-10-18. Shown 25 unchanged, `withheldByDisposition` still `[]`, no `INBOX:` id heading the list.
+
+## Trend row — 2026-12-09 (eighth firing)
+
+Unmapped 2252 (+1). Captured `TRANSCRIPT:79f04137-6aa4-47a1-9c60-e55d133249de`: 17 × `retry` (the previous firing's argued reads plus its no-argument ingest) and 6 × `tool_error`, all `Grep` refused with "look-around … is not supported" while paging this node's read-first section out of a persisted tool result in 450-character windows. Not a new shape: the look-around refusal is the engine-dialect one already homed on "Name the engine's published dialect in the tool description and build no validator of our own" (as `004a28b8…`). Shown 25 unchanged, `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` 70, `withheldByDisposition` `[]`, no `INBOX:` id heading the list.
+
+Repeat cost paid again, fifth firing running today: three listed bodies (`00032886…`, `02326b78…`, `0095203e…`), the held opportunity and the routing solution were opened in the same batch as this node. One thing that did work and is cheaper than what `79f04137` tried: the read-first section is reachable with a ranged `Read` of this node's own vault file (lines 18–29), with no Grep windowing at all. Unverified by design (`ost_check` withheld).
