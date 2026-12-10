@@ -34563,3 +34563,4 @@
 {"ts":"2026-12-10T09:05:48.540Z","tool":"ost_next_work","ok":true,"ms":45,"surface":"mcp","argBytes":62,"session":"mcp-fc9ec836-b298-4216-8daf-c0730867fd01"}
 {"ts":"2026-12-10T09:05:53.171Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":115,"session":"mcp-fc9ec836-b298-4216-8daf-c0730867fd01"}
 {"ts":"2026-12-10T09:05:59.559Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-fc9ec836-b298-4216-8daf-c0730867fd01"}
+{"ts":"2026-12-10T10:08:22.930Z","tool":"ost_ingest_inbox","ok":true,"ms":122,"surface":"mcp","argBytes":2,"session":"mcp-bba066eb-0cac-44fb-8913-11d625bc3e34"}
