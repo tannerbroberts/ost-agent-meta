@@ -34608,3 +34608,4 @@
 {"ts":"2026-12-10T14:20:19.692Z","tool":"ost_next_work","ok":true,"ms":46,"surface":"mcp","argBytes":62,"session":"mcp-73ecf9c4-5179-4d06-b7b2-d6342be4cbfc"}
 {"ts":"2026-12-10T14:20:25.839Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":115,"session":"mcp-73ecf9c4-5179-4d06-b7b2-d6342be4cbfc"}
 {"ts":"2026-12-10T14:20:31.658Z","tool":"ost_ingest_inbox","ok":true,"ms":22,"surface":"mcp","argBytes":2,"session":"mcp-73ecf9c4-5179-4d06-b7b2-d6342be4cbfc"}
+{"ts":"2026-12-10T15:22:59.435Z","tool":"ost_ingest_inbox","ok":true,"ms":119,"surface":"mcp","argBytes":2,"session":"mcp-1d206aea-e379-48b2-b566-81a6dba66f85"}
