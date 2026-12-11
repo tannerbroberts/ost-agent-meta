@@ -34706,3 +34706,12 @@
 {"ts":"2026-12-11T00:50:15.395Z","tool":"ost_append_to_node","ok":true,"ms":26,"surface":"mcp","argBytes":2069,"session":"mcp-dd571e63-11fd-4b93-82d9-c1f9bd264dd3","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-11T00:50:16.957Z","tool":"ost_ingest_inbox","ok":true,"ms":19,"surface":"mcp","argBytes":2,"session":"mcp-dd571e63-11fd-4b93-82d9-c1f9bd264dd3"}
 {"ts":"2026-12-11T01:52:41.882Z","tool":"ost_ingest_inbox","ok":true,"ms":122,"surface":"mcp","argBytes":2,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:52:44.005Z","tool":"ost_next_work","ok":true,"ms":204,"surface":"mcp","argBytes":2,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:52:51.840Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":108,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:52:52.163Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":80,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:52:56.618Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":116,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:52:57.077Z","tool":"ost_next_work","ok":true,"ms":57,"surface":"mcp","argBytes":62,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:53:01.376Z","tool":"ost_next_work","ok":true,"ms":47,"surface":"mcp","argBytes":62,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:53:01.615Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":113,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T01:53:05.126Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-ddd8d687-fc2d-4ae4-b1b3-bd4abaa58bb6"}
+{"ts":"2026-12-11T02:55:34.315Z","tool":"ost_ingest_inbox","ok":true,"ms":121,"surface":"mcp","argBytes":2,"session":"mcp-9b2e3888-bc34-4fb5-a963-664eeadf5054"}
