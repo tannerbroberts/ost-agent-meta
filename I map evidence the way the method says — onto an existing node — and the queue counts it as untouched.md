@@ -144,3 +144,17 @@ Added under this node's own rule (a line only when the growth rate changes).
 **This firing.** Its ingest captured `TRANSCRIPT:cfbfbe1e-0142-4264-98a7-9e510144eea3`: 16 events (14 `retry`, 2 `tool_error`). Both errors are the brace-in-a-Grep-glob refusal already held by "A string I meant literally is read as syntax, so the command fails instead of searching"; the retries are reads of head-of-queue records and the same few node bodies. No need the tree lacks; no node minted. Four head records (`00032886`, `00418fa2`, `0095203e`, `02326b78`) were read before this node was opened, so the "one read too late" gap repeated.
 
 **Limits.** Two counts at unrecorded times of day. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-10 — rate back near 28 a day; a second usage record, a month after the first, says nothing has changed
+
+Added under this node's own rule (a line only when the growth rate changes).
+
+**The count.** 2286 after this firing's ingest, against 2258 on 2026-12-09. That is 28 in about a day, back near the late-November rate after the four-day dip.
+
+**`USAGE:2026-12-10`**, the second usage record ever read from this surface (the first was `USAGE:2026-11-11`): 22 sessions, 198 calls, 0 failed. `ost_read_tree` 84, `ost_next_work` 66, `ost_ingest_inbox` 26, `ost_read_repo` 21, `ost_append_to_node` 1. A month apart, the two records match: about 22 sessions a day, every call but one a read. The loop is still firing on the same three counters (this queue, the held opportunity, and the instrument bucket), and no firing can move any of them. This firing's own cheap check also changed nothing: `src/eval/buildable.ts` still probes at 23,611 bytes.
+
+**This firing's captured record.** `TRANSCRIPT:63f7655a-81c2-4960-a6f9-16feb518a825`: 7 `retry` events, all re-reads of the standing hold, this node, and the instrument-bucket nodes. It has no need the tree lacks, and no node was minted. This firing repeated the same reads before it opened this node.
+
+**For the operator.** The exits haven't changed and each one is yours: choose a candidate under this node or set `evidence.ageOutDays`; dispose of or lift the hold on "The agent can decompose my goal but cannot acquire and test its own guesses about how to reach it"; land the lane branch in `src/eval/buildable.ts` or run `ost-agent lane --set` per test. Until one of them happens, the loop's `go` costs about 22 read-only sessions a day.
+
+**Limits.** Two counts taken at unrecorded times of day; two usage records a month apart. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
