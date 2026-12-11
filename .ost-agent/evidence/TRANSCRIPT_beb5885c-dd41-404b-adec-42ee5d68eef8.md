@@ -1,0 +1,17 @@
+---
+id: 'TRANSCRIPT:beb5885c-dd41-404b-adec-42ee5d68eef8'
+source: 'TRANSCRIPT:beb5885c-dd41-404b-adec-42ee5d68eef8'
+title: Session friction beb5885c-dd41-404b-adec-42ee5d68eef8
+timestamp: '2026-12-11T12:21:22.580Z'
+actor: transcript
+fetchedAt: '2026-12-11T13:23:33.480Z'
+---
+Session `beb5885c-dd41-404b-adec-42ee5d68eef8` (this vault's own unattended firings — nobody was watching) produced 3 friction events (retry ×3).
+
+Evidence class: **observed behavior** — the agent's own usage of this product, captured mechanically from its session transcript. It is not outside-user demand data: it grounds usability, not desirability, and must not be counted as external evidence of want.
+
+All events shown.
+
+- **retry** (mcp__ost-agent__ost_next_work): {"evidence":"TRANSCRIPT:00418fa2-530f-4223-bac1-0db406403321"}
+- **retry** (mcp__ost-agent__ost_next_work): {"evidence":"TRANSCRIPT:00032886-ef7e-40c2-bdd9-cea9a257b46f"}
+- **retry** (mcp__ost-agent__ost_read_tree): {"node":"The agent can decompose my goal but cannot acquire and test its own guesses about how to reach it"}
