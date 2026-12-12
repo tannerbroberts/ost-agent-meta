@@ -35039,3 +35039,13 @@
 {"ts":"2026-12-12T18:43:44.196Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":113,"session":"mcp-ef7d0583-192f-4e0f-84ad-e237f2694bf6"}
 {"ts":"2026-12-12T18:43:47.180Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-ef7d0583-192f-4e0f-84ad-e237f2694bf6"}
 {"ts":"2026-12-12T19:46:11.837Z","tool":"ost_ingest_inbox","ok":true,"ms":117,"surface":"mcp","argBytes":2,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:13.475Z","tool":"ost_next_work","ok":true,"ms":202,"surface":"mcp","argBytes":2,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:21.444Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":108,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:27.117Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":64,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:27.445Z","tool":"ost_read_tree","ok":true,"ms":73,"surface":"mcp","argBytes":103,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:31.140Z","tool":"ost_read_tree","ok":true,"ms":77,"surface":"mcp","argBytes":105,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:35.213Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:35.651Z","tool":"ost_next_work","ok":true,"ms":45,"surface":"mcp","argBytes":62,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:45.846Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":88,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T19:46:46.154Z","tool":"ost_read_tree","ok":true,"ms":73,"surface":"mcp","argBytes":113,"session":"mcp-8808294f-66c4-4910-8b67-fbf8a9c1b8bd"}
+{"ts":"2026-12-12T20:49:16.618Z","tool":"ost_ingest_inbox","ok":true,"ms":122,"surface":"mcp","argBytes":2,"session":"mcp-f7869f5f-9d6a-4c67-ab54-b72fd99f6cd6"}
