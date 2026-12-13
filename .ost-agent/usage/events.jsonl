@@ -35078,3 +35078,13 @@
 {"ts":"2026-12-12T23:57:49.451Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":113,"session":"mcp-241b2abf-0e4e-4515-98df-6e9b6eeb8068"}
 {"ts":"2026-12-12T23:57:51.202Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-241b2abf-0e4e-4515-98df-6e9b6eeb8068"}
 {"ts":"2026-12-13T01:00:17.019Z","tool":"ost_ingest_inbox","ok":true,"ms":114,"surface":"mcp","argBytes":2,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:19.194Z","tool":"ost_next_work","ok":true,"ms":210,"surface":"mcp","argBytes":2,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:24.712Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":108,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:24.914Z","tool":"ost_read_tree","ok":true,"ms":75,"surface":"mcp","argBytes":80,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:30.961Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":113,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:31.120Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":2,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:33.198Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:36.776Z","tool":"ost_next_work","ok":true,"ms":50,"surface":"mcp","argBytes":62,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:39.226Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":31,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:43.417Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":90,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d"}
+{"ts":"2026-12-13T01:00:55.358Z","tool":"ost_append_to_node","ok":true,"ms":26,"surface":"mcp","argBytes":1536,"session":"mcp-7dd43af0-ec2e-445c-8a35-1bc923929d6d","touched":["The pass never says it is done, so I can't tell when to stop paying for compute.md"]}

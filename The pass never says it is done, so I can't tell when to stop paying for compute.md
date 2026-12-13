@@ -229,3 +229,17 @@ _Source: `USAGE:2026-10-21` and `TRANSCRIPT:e0107c65-d184-4c03-8711-767957195e6c
 This is the second full day in the series with no structural write. Over 16 days the evidence bucket grew by 340, about 21 a day. `src/eval/buildable.ts` is still 23,611 bytes (size probe this firing), unchanged since 2026-10-11, so the lane exclusion has probably still not landed. As before, that is a behavioural reading only. None of the three remedies from the 2026-09-28 section (`dispose` on the held opportunity, `lane --set`, many-to-one mapping) has been applied. The two head-of-queue records this firing read, `TRANSCRIPT:00032886-…` (brace in a Grep glob) and `TRANSCRIPT:004a28b8-…` (look-around rejected by ripgrep, plus 11 `retry` re-reads), both repeat shapes already recorded on "A string I meant literally is read as syntax, so the command fails instead of searching".
 
 _Source: `USAGE:2026-11-05`, read in full via `ost_next_work({evidence})`, plus one `ost_read_repo` size probe. Machine-recorded and MCP-only, so harness reads are not counted. Nothing was executed, no rung moved, and no node was created. `ost_check` is withheld on this surface, so this write is unverified by design._
+
+## 2026-12-12: one more row, 37 days later
+
+| | 2026-11-05 | 2026-12-12 |
+|---|---|---|
+| Sessions | 16 | 23 |
+| MCP calls | 162 (0 failed) | 194 (0 failed) |
+| Structural writes | 0 | **0** (`read_tree` 84, `next_work` 66, `ingest_inbox` 26, `read_repo` 18) |
+| Nodes created | 0 | 0 |
+| Stop condition | `go`: 1529 evidence, 1 under-served, 70 instruments | `go`: 2332 evidence, 1 under-served, 70 instruments |
+
+Same reading as the previous rows. Over 37 days the evidence bucket grew by 803, about 22 a day. That is still about one record per paid firing. `src/eval/buildable.ts` is still 23,611 bytes (size probe this firing). The instrument bucket has stayed at 70 since 2026-11-05. None of the three remedies from the 2026-09-28 section has been applied: `dispose` on the held opportunity, `lane --set`, and many-to-one mapping. This firing's own friction record, `TRANSCRIPT:85222a39-…`, is two `retry` re-reads. One is of the held opportunity and one is of an evidence id an earlier firing had already read. So the loop is still mostly reading itself.
+
+_Source: `USAGE:2026-12-12` and `TRANSCRIPT:85222a39-13ce-4bdd-9539-3c6902b74aed`, both read in full via `ost_next_work({evidence})`, plus one `ost_read_repo` size probe. The data is machine-recorded and MCP-only. Nothing was executed, no rung moved, and no node was created. `ost_check` is withheld on this surface, so this write is unverified by design._
