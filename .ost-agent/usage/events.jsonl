@@ -35211,3 +35211,4 @@
 {"ts":"2026-12-13T14:39:35.099Z","tool":"ost_next_work","ok":true,"ms":50,"surface":"mcp","argBytes":62,"session":"mcp-24e1da88-85a4-4916-be8d-f9f30118a543"}
 {"ts":"2026-12-13T14:39:35.598Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-24e1da88-85a4-4916-be8d-f9f30118a543"}
 {"ts":"2026-12-13T14:39:37.707Z","tool":"ost_ingest_inbox","ok":true,"ms":22,"surface":"mcp","argBytes":2,"session":"mcp-24e1da88-85a4-4916-be8d-f9f30118a543"}
+{"ts":"2026-12-13T15:42:05.923Z","tool":"ost_ingest_inbox","ok":true,"ms":120,"surface":"mcp","argBytes":2,"session":"mcp-789fffc8-2249-4784-b18c-58520c4d896c"}
