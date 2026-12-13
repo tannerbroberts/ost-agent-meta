@@ -35222,3 +35222,4 @@
 {"ts":"2026-12-13T15:42:35.606Z","tool":"ost_read_tree","ok":true,"ms":75,"surface":"mcp","argBytes":103,"session":"mcp-789fffc8-2249-4784-b18c-58520c4d896c"}
 {"ts":"2026-12-13T15:42:37.941Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-789fffc8-2249-4784-b18c-58520c4d896c"}
 {"ts":"2026-12-13T15:42:42.436Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-789fffc8-2249-4784-b18c-58520c4d896c"}
+{"ts":"2026-12-13T16:45:09.458Z","tool":"ost_ingest_inbox","ok":true,"ms":122,"surface":"mcp","argBytes":2,"session":"mcp-0c87ec85-53f0-48d0-ad84-736ba7a477ea"}
