@@ -35388,3 +35388,4 @@
 {"ts":"2026-12-14T11:38:09.319Z","tool":"ost_next_work","ok":true,"ms":47,"surface":"mcp","argBytes":62,"session":"mcp-5d26f3b6-0dff-42b3-ad51-e34dfd1121ce"}
 {"ts":"2026-12-14T11:38:14.806Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":115,"session":"mcp-5d26f3b6-0dff-42b3-ad51-e34dfd1121ce"}
 {"ts":"2026-12-14T11:38:17.929Z","tool":"ost_ingest_inbox","ok":true,"ms":24,"surface":"mcp","argBytes":2,"session":"mcp-5d26f3b6-0dff-42b3-ad51-e34dfd1121ce"}
+{"ts":"2026-12-14T12:40:44.572Z","tool":"ost_ingest_inbox","ok":true,"ms":113,"surface":"mcp","argBytes":2,"session":"mcp-8dba48f9-a640-437f-a5a8-dd37bab79bdd"}
