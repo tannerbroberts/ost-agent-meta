@@ -309,3 +309,9 @@ Repeat cost paid again: three listed bodies (`00032886…`, `02326b78…`, `0095
 Unmapped 2266. Captured `TRANSCRIPT:baaed284-0a8a-43a1-9617-9c1204a3814b`: 5 argued reads filed as `retry` (the held opportunity, the routing solution, two evidence ids, one repo listing), the shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"; no `tool_error`, no new shape. Shown 25 unchanged against the read-first list; `src/eval/buildable.ts` probed at 23,611 bytes; `solutionsMissingInstruments` 70; `withheldByDisposition` `[]`; no `INBOX:` id heads the list.
 
 For a human or attended pass: the trend rows dated 2026-12-09 exceed the ten-row fold threshold in item 5 of the read-first section. This firing did not fold them, because folding means re-emitting this 51KB body unattended. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-14
+
+Unmapped 2371 (+105 since the 2266 row of 2026-12-10, about 26 a day). Captured `TRANSCRIPT:c54fb7c1-fac7-4da7-8a69-e2e1de1ed363`: 7 argued reads filed as `retry` (the held opportunity, one evidence id, five `solutionsMissingInstruments` nodes). No `tool_error` and no new shape. The shown 25 are unchanged against the read-first list. `src/eval/buildable.ts` probes at 23,611 bytes, `solutionsMissingInstruments` is 70, `withheldByDisposition` is `[]`, and no `INBOX:` id heads the list.
+
+New this firing, for a human: `ost_read_tree` on this node now returns 50,000 of 52,269 prose characters. That hides every trend row from mid-2026-12-09 onward, so an agent reading through the tool can't see the newest rows. Only a ranged `Read` of the vault file reaches them, and this firing used one. That makes the overdue fold (item 5) more urgent. This firing opened `00418fa2…` before the read-first section, which is the repeat cost the section warns about. Unverified by design (`ost_check` withheld).
