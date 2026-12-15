@@ -333,3 +333,7 @@ For a human: this node's prose is now 54,340 characters, and `ost_read_tree` ser
 Unmapped 2379 (+125 since the last row, 2254 on 2026-12-09; no rows were written between). Captured `TRANSCRIPT:600f8ed4-4996-4e5a-89fe-87e8b4eccc47`: 5 argued reads filed as `retry`, the shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not". No new shape.
 
 **Shown page changed by one.** `02373021…` (session dated 2026-12-14) sorted into the page and pushed `026cb2bb…` off it. It was read in full: 2 argued reads filed as `retry` (the held opportunity and `00418fa2…`), same shape. Add it to the read-first list; all 25 shown ids now carry a verdict. `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` 70, `withheldByDisposition` `[]`, no `INBOX:` id at the head of the list. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-14
+
+Unmapped 2380. Captured `TRANSCRIPT:0b902ad2-ee94-4217-a61d-06ea8f8f9892`: 5 argued reads by the previous firing filed as `retry`, held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not". The shown page has one id that is not in the read-first list, `02373021…`. It was read in full and has the same shape: 2 argued reads filed as `retry`, no `tool_error`. Add it to that list. `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` was 70, `withheldByDisposition` was `[]`, and no `INBOX:` id headed the list. Unverified by design (`ost_check` withheld).
