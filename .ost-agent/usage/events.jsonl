@@ -35499,3 +35499,4 @@
 {"ts":"2026-12-15T00:14:49.618Z","tool":"ost_next_work","ok":true,"ms":52,"surface":"mcp","argBytes":62,"session":"mcp-57b74cff-2424-4e29-81f1-629ac807afec"}
 {"ts":"2026-12-15T00:14:50.077Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":134,"session":"mcp-57b74cff-2424-4e29-81f1-629ac807afec"}
 {"ts":"2026-12-15T00:14:55.666Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-57b74cff-2424-4e29-81f1-629ac807afec"}
+{"ts":"2026-12-15T01:17:21.972Z","tool":"ost_ingest_inbox","ok":true,"ms":113,"surface":"mcp","argBytes":2,"session":"mcp-c3685fbe-6394-4f82-bfde-167f9c3f1d0a"}
