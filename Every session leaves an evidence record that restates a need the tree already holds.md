@@ -327,3 +327,9 @@ For a human: the node read now serves 50,000 of 53,298 prose characters, so the 
 Unmapped 2373. Captured `TRANSCRIPT:16852def-7c13-44c6-965a-fc23f3b62e73`: 5 `retry`, all of them the previous firing's argued reads plus its no-argument ingest. No `tool_error` and no new shape. One id is new to the shown page and should be added to the read-first list: `02373021…` has 2 argued reads filed as `retry` and shows the same shape. It was read in full on 2026-12-14. `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` 70, `withheldByDisposition` `[]`, and no `INBOX:` id heads the list.
 
 For a human: this node's prose is now 54,340 characters, and `ost_read_tree` serves only the first 50,000. Ten or more trend rows are waiting to be folded, but a fold through `ost_edit_node` cannot be composed safely here because the last 4,340 characters were never shown to this firing. A fold now needs a surface that can read the whole file. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-14
+
+Unmapped 2379 (+125 since the last row, 2254 on 2026-12-09; no rows were written between). Captured `TRANSCRIPT:600f8ed4-4996-4e5a-89fe-87e8b4eccc47`: 5 argued reads filed as `retry`, the shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not". No new shape.
+
+**Shown page changed by one.** `02373021…` (session dated 2026-12-14) sorted into the page and pushed `026cb2bb…` off it. It was read in full: 2 argued reads filed as `retry` (the held opportunity and `00418fa2…`), same shape. Add it to the read-first list; all 25 shown ids now carry a verdict. `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` 70, `withheldByDisposition` `[]`, no `INBOX:` id at the head of the list. Unverified by design (`ost_check` withheld).
