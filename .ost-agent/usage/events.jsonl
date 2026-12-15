@@ -35596,3 +35596,10 @@
 {"ts":"2026-12-15T09:43:46.310Z","tool":"ost_next_work","ok":true,"ms":57,"surface":"mcp","argBytes":62,"session":"mcp-3af31eca-3fbf-42e8-a93b-167f7fc5f492"}
 {"ts":"2026-12-15T09:43:50.569Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-3af31eca-3fbf-42e8-a93b-167f7fc5f492"}
 {"ts":"2026-12-15T10:46:18.454Z","tool":"ost_ingest_inbox","ok":true,"ms":112,"surface":"mcp","argBytes":2,"session":"mcp-56ad4960-cf8a-45fe-8e81-01307701dad3"}
+{"ts":"2026-12-15T10:46:19.786Z","tool":"ost_next_work","ok":true,"ms":207,"surface":"mcp","argBytes":2,"session":"mcp-56ad4960-cf8a-45fe-8e81-01307701dad3"}
+{"ts":"2026-12-15T10:46:27.238Z","tool":"ost_next_work","ok":true,"ms":51,"surface":"mcp","argBytes":62,"session":"mcp-56ad4960-cf8a-45fe-8e81-01307701dad3"}
+{"ts":"2026-12-15T10:46:27.604Z","tool":"ost_next_work","ok":true,"ms":48,"surface":"mcp","argBytes":62,"session":"mcp-56ad4960-cf8a-45fe-8e81-01307701dad3"}
+{"ts":"2026-12-15T10:46:32.100Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":108,"session":"mcp-56ad4960-cf8a-45fe-8e81-01307701dad3"}
+{"ts":"2026-12-15T10:46:36.094Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":113,"session":"mcp-56ad4960-cf8a-45fe-8e81-01307701dad3"}
+{"ts":"2026-12-15T10:46:38.629Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-56ad4960-cf8a-45fe-8e81-01307701dad3"}
+{"ts":"2026-12-15T11:49:11.137Z","tool":"ost_ingest_inbox","ok":true,"ms":114,"surface":"mcp","argBytes":2,"session":"mcp-9c8e1ed5-5135-4fba-a22b-38178e0e61c0"}
