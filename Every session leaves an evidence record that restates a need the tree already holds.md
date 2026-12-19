@@ -345,3 +345,7 @@ Unmapped 2381 (+2 since the 2379 row). Captured `TRANSCRIPT:7fb3892a-2453-45d2-9
 ## Trend row — 2026-12-14
 
 Unmapped 2383. Captured `TRANSCRIPT:322cfc7a-ba66-4bf6-a4c5-0d0575c4aeaa`: 9 argued reads filed as `retry`, the shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"; no `tool_error`, no new shape. The shown page changed by one: `02373021…` has replaced `026cb2bb…`. It was read in full and holds 2 argued reads filed as `retry`, a known shape, so add it to the read-first list at the next fold. `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` 70, `withheldByDisposition` `[]`, no `INBOX:` id heading the list. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-19
+
+Unmapped 2476 (about 22 a day since 2026-12-09). Captured `TRANSCRIPT:cf8a56c6-8a6b-4fab-92e8-5a7539692dc8`: 3 argued reads filed as `retry`. Two ids that had sorted into the shown page since the read-first list was written were read, and both are the same shape: `01b5b021…` (4 argued reads) and `02373021…` (2). **Add both to the read-first list:** 27 ids now carry a verdict. `src/eval/buildable.ts` probed at 23,611 bytes; `solutionsMissingInstruments` 70; `withheldByDisposition` `[]`; no `INBOX:` id heads the list. Unverified by design (`ost_check` withheld).
