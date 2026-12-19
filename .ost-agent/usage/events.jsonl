@@ -36366,3 +36366,14 @@
 {"ts":"2026-12-19T04:24:54.331Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":116,"session":"mcp-4d177829-22c5-49be-99a4-a3156daa177c"}
 {"ts":"2026-12-19T04:24:59.046Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-4d177829-22c5-49be-99a4-a3156daa177c"}
 {"ts":"2026-12-19T05:27:27.707Z","tool":"ost_ingest_inbox","ok":true,"ms":116,"surface":"mcp","argBytes":2,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:29.056Z","tool":"ost_next_work","ok":true,"ms":213,"surface":"mcp","argBytes":2,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:36.756Z","tool":"ost_read_tree","ok":true,"ms":86,"surface":"mcp","argBytes":108,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:37.221Z","tool":"ost_next_work","ok":true,"ms":53,"surface":"mcp","argBytes":62,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:42.302Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":98,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:42.875Z","tool":"ost_read_tree","ok":true,"ms":86,"surface":"mcp","argBytes":113,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:43.116Z","tool":"ost_read_tree","ok":true,"ms":77,"surface":"mcp","argBytes":104,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:45.472Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:50.434Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:27:50.860Z","tool":"ost_next_work","ok":true,"ms":49,"surface":"mcp","argBytes":62,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T05:28:00.795Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":116,"session":"mcp-d6959ff5-4c5c-4108-8dcd-06758bc4e650"}
+{"ts":"2026-12-19T06:30:30.710Z","tool":"ost_ingest_inbox","ok":true,"ms":121,"surface":"mcp","argBytes":2,"session":"mcp-e0210eae-a6e5-495f-baf2-85dcd4308cd7"}
