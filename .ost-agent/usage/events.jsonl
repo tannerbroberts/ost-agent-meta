@@ -36666,3 +36666,4 @@
 {"ts":"2026-12-20T14:00:53.659Z","tool":"ost_next_work","ok":true,"ms":52,"surface":"mcp","argBytes":62,"session":"mcp-4247da4c-3841-4388-be0a-4c0e1a926cd9"}
 {"ts":"2026-12-20T14:00:55.959Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":94,"session":"mcp-4247da4c-3841-4388-be0a-4c0e1a926cd9"}
 {"ts":"2026-12-20T14:01:20.239Z","tool":"ost_ingest_inbox","ok":true,"ms":23,"surface":"mcp","argBytes":2,"session":"mcp-4247da4c-3841-4388-be0a-4c0e1a926cd9"}
+{"ts":"2026-12-20T15:03:49.919Z","tool":"ost_ingest_inbox","ok":true,"ms":120,"surface":"mcp","argBytes":2,"session":"mcp-39b19c0b-0b0f-418b-a565-056a5f4fe39c"}
