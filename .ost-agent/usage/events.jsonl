@@ -36729,3 +36729,13 @@
 {"ts":"2026-12-20T21:22:05.502Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":113,"session":"mcp-b9091e0b-e3b3-4839-bfd2-aeebdeadd241"}
 {"ts":"2026-12-20T21:22:08.341Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-b9091e0b-e3b3-4839-bfd2-aeebdeadd241"}
 {"ts":"2026-12-20T22:24:38.756Z","tool":"ost_ingest_inbox","ok":true,"ms":113,"surface":"mcp","argBytes":2,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:24:40.070Z","tool":"ost_next_work","ok":true,"ms":215,"surface":"mcp","argBytes":2,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:24:46.547Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":108,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:24:51.312Z","tool":"ost_read_tree","ok":true,"ms":88,"surface":"mcp","argBytes":113,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:24:51.622Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":98,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:24:54.310Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:24:57.724Z","tool":"ost_next_work","ok":true,"ms":74,"surface":"mcp","argBytes":62,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:25:01.572Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":94,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:25:12.501Z","tool":"ost_next_work","ok":true,"ms":53,"surface":"mcp","argBytes":62,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:25:13.077Z","tool":"ost_next_work","ok":true,"ms":50,"surface":"mcp","argBytes":62,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7"}
+{"ts":"2026-12-20T22:25:25.088Z","tool":"ost_append_to_node","ok":true,"ms":27,"surface":"mcp","argBytes":1029,"session":"mcp-8ff6465a-d4db-4751-b3b6-e60e789473d7","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
