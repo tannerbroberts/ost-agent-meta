@@ -36568,3 +36568,4 @@
 {"ts":"2026-12-20T02:28:15.012Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-5ac5c2c9-dca1-4709-9640-8624e8017e75"}
 {"ts":"2026-12-20T02:28:17.267Z","tool":"ost_next_work","ok":true,"ms":64,"surface":"mcp","argBytes":62,"session":"mcp-5ac5c2c9-dca1-4709-9640-8624e8017e75"}
 {"ts":"2026-12-20T02:28:20.994Z","tool":"ost_ingest_inbox","ok":true,"ms":21,"surface":"mcp","argBytes":2,"session":"mcp-5ac5c2c9-dca1-4709-9640-8624e8017e75"}
+{"ts":"2026-12-20T03:30:51.922Z","tool":"ost_ingest_inbox","ok":true,"ms":120,"surface":"mcp","argBytes":2,"session":"mcp-012a6864-ffc1-48c6-ae0f-af8a56f16ef8"}
