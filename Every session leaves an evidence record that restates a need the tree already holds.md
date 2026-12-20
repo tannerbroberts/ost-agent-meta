@@ -359,3 +359,9 @@ Unmapped 2477. Captured `TRANSCRIPT:533209cc-64ca-47e8-be1b-dc8d80288d41`: 3 × 
 ## Trend row — 2026-12-20
 
 Unmapped 2511 (+257 since the 2026-12-09 tenth row, about 23 a day over eleven days with no row between). Captured `TRANSCRIPT:ad666427-fbf5-4c10-b3bf-7094a6635ac9`: 7 argued reads filed as `retry`. Two ids had sorted into the shown page since the read-first list was written and were read in full: `01b5b021…` (4 argued reads) and `02373021…` (2). Same shape for all three, held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not". **Add `01b5b021…` and `02373021…` to the read-first list.** `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` 70, `withheldByDisposition` `[]`, no `INBOX:` id heading the list. Ten-plus rows have built up since the 2026-12-08 fold, so a fold is due. Not attempted unattended because it means re-emitting a 60KB body. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-20
+
+Unmapped 2512 (+258 since the 2254 row of 2026-12-09). Captured `TRANSCRIPT:8a09bc5b-f196-43ff-a5fd-d60ae43ff8ba`: 6 argued reads by the previous firing filed as `retry` (shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"). Two ids have sorted into the shown page since the read-first list was written, both read this firing and both the same shape: `01b5b021…` (4 argued reads), `02373021…` (2). Add them to the list at the next fold. `src/eval/buildable.ts` probed at 23,611 bytes; `solutionsMissingInstruments` 70; `withheldByDisposition` `[]`; no `INBOX:` id heads the list.
+
+For a human: this node's prose is now 60,767 characters, and `ost_read_tree` serves only the first 50,000, so the last ~10.7K, which holds the newest trend rows, cannot be seen through the tool. This row may repeat a figure that is already in that tail. Unverified by design (`ost_check` withheld).
