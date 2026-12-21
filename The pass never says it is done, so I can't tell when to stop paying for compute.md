@@ -243,3 +243,17 @@ _Source: `USAGE:2026-11-05`, read in full via `ost_next_work({evidence})`, plus 
 Same reading as the previous rows. Over 37 days the evidence bucket grew by 803, about 22 a day. That is still about one record per paid firing. `src/eval/buildable.ts` is still 23,611 bytes (size probe this firing). The instrument bucket has stayed at 70 since 2026-11-05. None of the three remedies from the 2026-09-28 section has been applied: `dispose` on the held opportunity, `lane --set`, and many-to-one mapping. This firing's own friction record, `TRANSCRIPT:85222a39-…`, is two `retry` re-reads. One is of the held opportunity and one is of an evidence id an earlier firing had already read. So the loop is still mostly reading itself.
 
 _Source: `USAGE:2026-12-12` and `TRANSCRIPT:85222a39-13ce-4bdd-9539-3c6902b74aed`, both read in full via `ost_next_work({evidence})`, plus one `ost_read_repo` size probe. The data is machine-recorded and MCP-only. Nothing was executed, no rung moved, and no node was created. `ost_check` is withheld on this surface, so this write is unverified by design._
+
+## 2026-12-20: one more row, eight days later
+
+| | 2026-12-12 | 2026-12-20 |
+|---|---|---|
+| Sessions | 23 | 23 |
+| MCP calls | 194 (0 failed) | 213 (0 failed) |
+| Structural writes | 0 | **2** (`append_to_node`) |
+| Nodes created | 0 | 0 |
+| Stop condition | `go`: 2332 evidence, 1 under-served, 70 instruments | `go`: 2514 evidence, 1 under-served, 70 instruments |
+
+Same reading as the earlier rows. The evidence bucket grew by 182 in 8 days, about 23 a day, which is still about one record per paid firing. `src/eval/buildable.ts` is still 23,611 bytes (size probe this firing). The instrument bucket has been at 70 since 2026-11-05. None of the three remedies from the 2026-09-28 section has been applied (`dispose` on the held opportunity, `lane --set`, many-to-one mapping). This firing's ingest captured `TRANSCRIPT:300229c1-…`: five `retry` events, made up of four parallel re-reads and the prescribed ingest repeat. It is the shape already recorded on "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not", and the next sweep listed the same alphabetical-head evidence ids (`00032886-…`, `004a28b8-…`) that earlier firings had already read.
+
+_Source: `USAGE:2026-12-20` and `TRANSCRIPT:300229c1-7ba1-465a-9266-f73d31e00ea7`, both read in full via `ost_next_work({evidence})`, plus one `ost_read_repo` size probe. Machine-recorded and MCP-only. Nothing was executed, no rung moved, and no node was created. `ost_check` is withheld on this surface, so this write is unverified by design._
