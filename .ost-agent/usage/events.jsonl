@@ -36938,3 +36938,4 @@
 {"ts":"2026-12-21T21:32:40.778Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":113,"session":"mcp-1621aec6-00c4-4470-8409-1adc7d05029d"}
 {"ts":"2026-12-21T21:32:43.894Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-1621aec6-00c4-4470-8409-1adc7d05029d"}
 {"ts":"2026-12-21T21:32:49.056Z","tool":"ost_ingest_inbox","ok":true,"ms":21,"surface":"mcp","argBytes":2,"session":"mcp-1621aec6-00c4-4470-8409-1adc7d05029d"}
+{"ts":"2026-12-21T22:35:22.896Z","tool":"ost_ingest_inbox","ok":true,"ms":123,"surface":"mcp","argBytes":2,"session":"mcp-4d13b78d-f7db-4d8d-947d-94e4c3bb5ab6"}
