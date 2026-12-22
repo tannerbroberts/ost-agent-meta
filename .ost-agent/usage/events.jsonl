@@ -36987,3 +36987,4 @@
 {"ts":"2026-12-22T02:47:55.654Z","tool":"ost_next_work","ok":true,"ms":52,"surface":"mcp","argBytes":62,"session":"mcp-a8bab750-5d18-4255-99a2-97b0500a7605"}
 {"ts":"2026-12-22T02:48:00.201Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":93,"session":"mcp-a8bab750-5d18-4255-99a2-97b0500a7605"}
 {"ts":"2026-12-22T02:48:11.947Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1213,"session":"mcp-a8bab750-5d18-4255-99a2-97b0500a7605","touched":["Maintain a running per-item task list the next pass reads before reconstructing state itself.md"]}
+{"ts":"2026-12-22T02:48:13.309Z","tool":"ost_ingest_inbox","ok":true,"ms":21,"surface":"mcp","argBytes":2,"session":"mcp-a8bab750-5d18-4255-99a2-97b0500a7605"}
