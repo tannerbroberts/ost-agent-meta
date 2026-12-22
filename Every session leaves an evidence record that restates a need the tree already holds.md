@@ -365,3 +365,9 @@ Unmapped 2511 (+257 since the 2026-12-09 tenth row, about 23 a day over eleven d
 Unmapped 2512 (+258 since the 2254 row of 2026-12-09). Captured `TRANSCRIPT:8a09bc5b-f196-43ff-a5fd-d60ae43ff8ba`: 6 argued reads by the previous firing filed as `retry` (shape held by "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not"). Two ids have sorted into the shown page since the read-first list was written, both read this firing and both the same shape: `01b5b021…` (4 argued reads), `02373021…` (2). Add them to the list at the next fold. `src/eval/buildable.ts` probed at 23,611 bytes; `solutionsMissingInstruments` 70; `withheldByDisposition` `[]`; no `INBOX:` id heads the list.
 
 For a human: this node's prose is now 60,767 characters, and `ost_read_tree` serves only the first 50,000, so the last ~10.7K, which holds the newest trend rows, cannot be seen through the tool. This row may repeat a figure that is already in that tail. Unverified by design (`ost_check` withheld).
+
+## Trend row — 2026-12-22
+
+Unmapped 2544. Captured `TRANSCRIPT:0fc76e39-28a3-467a-8a2f-f24f8a1f5e72`: 19 × `retry`, every one an argued read or Grep by the previous firing, plus one no-path `ost_read_repo` listing. No `tool_error`, no new shape. `src/eval/buildable.ts` probed at 23,611 bytes, `solutionsMissingInstruments` 70, `withheldByDisposition` `[]`, no `INBOX:` id heading the list.
+
+**Read-first list addendum.** Two more shown ids are missing from step 1 above and were read in full: `002e6017…` (9 reads filed as `retry`) and `018d0245…` (7, the same). Treat both as carrying a verdict. With `01b5b021…` from the 2026-12-19 row, all 25 shown ids are covered again. Unverified by design (`ost_check` withheld).
