@@ -4,6 +4,7 @@ status: shipped
 source: 'TRANSCRIPT:89ac8277-29ce-4d80-827e-cefea0bebabf'
 created: '2026-08-06'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[Every channel can name a per-item source, not just a per-channel one]]
@@ -63,3 +64,17 @@ Provenance: this pass, 2026-08-06, first-party — the ingest and the cleared ch
 
 ## History
 - 2026-08-21 status: shipped → shipped — Promotion to shipped recorded with reasoning so trustsShippedStatus (src/eval/shipped-audit.ts) stops reporting this node as instrument debt; its History carried no promotion line. Verified against the repository this pass via ost_read_repo directory listings: every file this node names outside a code fence exists — test/adapters/transcript.test.ts, test/runner/context.test.ts and src/loop/corrections.ts — which is the path-resolution half of the shipped audit (auditShippedSolutions), and the per-item `actor` stamp the idea describes is live in src/processes/tree.ts (writeEvidence takes `actor` as a separate argument and readEvidenceScan fails closed to `unknown`). The fenced test/adapters/source-attribution.test.ts is a definition of done for a follow-on and is excluded from the audit by design; it also exists now. Read, not run: the spec files were listed, not executed; no result recorded, not a validation.
+
+## 2026-12-22: the shipped label describes the directory, not the session, and two records contradict it
+
+**What was observed.** `TRANSCRIPT:32cac6f7-618f-480a-9954-3b08b1e9a7ea` and `TRANSCRIPT:768f36cf-a860-4353-b789-9643cd30397a` both open with "this vault's own unattended firings — nobody was watching". Each also contains a **permission_denied** (Bash) event whose text begins "The user doesn't want to proceed with this tool use". The adapter's own comment on the patterns that match that text says it means "a human said no". So the header and an event in the same record disagree about whether a person was there.
+
+**Why it can happen.** In `src/adapters/transcript.ts`, `origin` is a field of `TranscriptDir`. Every session file in a directory gets that directory's phrase, and `renderBody` prints it without looking at the events. A person who opens a session in the vault's folder therefore gets the unattended label. This node says the tree "should never have to guess which it is holding". The label is present on every item, but it is an inference from the working directory.
+
+**How common it is.** One grep over the evidence store for records with the "nobody was watching" header whose summary counts a `permission_denied`, `interruption` or `clarifying_question` returned three. Two are the records above. The third, `TRANSCRIPT:2a4bcf6e-89c7-4507-a9ea-1d1ec200fe23`, holds only a clarifying question, which shows the agent asked and not that anyone was present. Two is a floor: an attended session in which the person never refused or interrupted anything leaves no such mark.
+
+**What it affects.** Counts of unattended failures taken from this header may include some attended sessions. On this evidence the known error is very small next to the size of the store.
+
+**A possible repair, for a human to weigh.** Print the directory as a fact ("run in the vault's folder") and claim that nobody was watching only when no event in the session shows a person acting. This has not been made into a node or an instrument, because two records may not justify the work.
+
+**Limits.** The source was read and not run. That the refusal text always comes from a person is the adapter's assumption; whether the host can emit it with nobody present was not checked. Both records date from 2026-08-06 and 2026-08-07 by their timestamps, so nothing here shows it still happens. No status, rung, lane or instrument was changed. `ost_check` is withheld on this surface, so this write is unverified by design.
