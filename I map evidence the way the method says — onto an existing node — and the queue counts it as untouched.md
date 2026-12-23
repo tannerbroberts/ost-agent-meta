@@ -158,3 +158,13 @@ Added under this node's own rule (a line only when the growth rate changes).
 **For the operator.** The exits haven't changed and each one is yours: choose a candidate under this node or set `evidence.ageOutDays`; dispose of or lift the hold on "The agent can decompose my goal but cannot acquire and test its own guesses about how to reach it"; land the lane branch in `src/eval/buildable.ts` or run `ost-agent lane --set` per test. Until one of them happens, the loop's `go` costs about 22 read-only sessions a day.
 
 **Limits.** Two counts taken at unrecorded times of day; two usage records a month apart. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-23 — correction: what `evidence.ageOutDays` would do is already recorded elsewhere, and its reach has changed
+
+The 2026-12-05 section asks whether "already cited" reads prose or only `source:`, and guesses that a `source:`-only rule "would retire almost nothing here, because a record that is some node's `source:` has already drained". **That guess is wrong.** The spec was read on 2026-08-29 and the finding is on "An unmapped item ages out of the queue into a standing backlog line": redundancy is matched on a record's **signature**, not its id. In the fixture, one record is cited as a node's `source:`, and twenty other old records with the same signature collapse while an equally old novel one stays listed. So uncited records can retire, if they look like a cited one.
+
+**Its reach here has flipped.** That node's 2026-08-31 section warned the key could touch at most a fifth of the queue, because ageing reads the capture stamp and 392 of 494 records had none. Today it is the same 392, out of 2575. So 2183 records (about 85%) now carry the stamp, and the undated ones are a fixed remainder.
+
+**What still limits it.** Records whose signature no node cites stay listed at any age. "Adopt the age-out mechanism already built here and widen only its redundancy predicate to count uncited repeats" argues that most of this queue is that kind, and proposes the fix. Nobody has measured the share. For the operator: setting the key is a cheap partial exit, not a sure one, and the count it leaves behind would be that measurement.
+
+**Limits.** This rests on those two nodes' readings of the spec and on this firing's sweep response. The predicate in `src/mcp/next-work.ts` was not read. How it treats a record with no stamp is still unknown. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
