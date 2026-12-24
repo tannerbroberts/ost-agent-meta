@@ -91,3 +91,25 @@ This firing reproduced the refusal by accident and got a contrast the 2026-10-06
 **What it adds.** The 2026-10-06 section put the cause in the Grep wrapper's handling of its `glob` argument, not in ripgrep's dialect, and this result agrees with that. Glob-pattern syntax as such is not the problem, because a sibling tool on the same harness takes it. So the sentence a caller needs is specific to one argument of one tool ("Grep's `glob` is split on whitespace"), and upstream documentation cannot supply it. A caller who learned brace syntax from the Glob tool would carry it to Grep and be refused. That moves this candidate further from its bought-vs-built position.
 
 **Limits.** One pair of calls. The Glob tool may not be backed by ripgrep at all, so this shows the two tools differ but does not say how either is implemented. Nothing executed beyond those two calls, no rung moved, no instrument set. Unverified by design (`ost_check` withheld).
+
+## 2026-12-24 — the missing sentence now exists in the harness, so the test below this candidate has a start date
+
+**What was observed.** The 2026-10-06 section said the sentence a caller needs is a built one, about the wrapper and not the engine. This firing's own Grep tool description carries it. Its `glob` parameter reads: "Spaces, and commas outside braces, separate patterns: write ? for one in a name." The tool's general description also says "Rust regex syntax" and "Ripgrep, not grep". It does not mention look-around, so the pattern half of the original evidence is only partly covered.
+
+No earlier note in this vault's Markdown quotes that sentence. **2026-12-24 is therefore the first date it is known to have been present, not the date it shipped.**
+
+**A baseline to compare against.** Session records in `.ost-agent/evidence/`, by session date:
+
+| Month | Records | Records with any Grep friction event | Records with a brace-in-glob refusal |
+|---|---|---|---|
+| October | 598 | 197 | 44 |
+| November | 690 | 190 | 13 |
+| December, to the 24th | 486 | 108 | 8 |
+
+The rate fell between October and November and has been roughly flat since. The latest refusal is dated 2026-12-23T10:34Z (glob cut at `'{A'`), one day before this note.
+
+**What this does not show.** It does not show that the sentence worked. The ship date is unknown, so the October-to-November fall cannot be credited to it, and the 2026-12-23 refusal may fall on either side of it. Fewer refusals could also mean fewer batched filename globs being attempted.
+
+**What a human could do with it.** The test "Add the dialect sentence, then count unsupported-construct refusals over the following twenty sessions" no longer needs anybody to add the glob sentence. Count from 2026-12-24. At December's rate (8 in 486) twenty sessions would be expected to hold about 0.3 refusals, so a clean twenty would say almost nothing; the window needs to be several hundred sessions, or restricted to sessions that passed a multi-word glob.
+
+**Limits.** Counts are text matches over records, not a reading of each one, and records show only friction, so successful Grep calls are not in any denominator. This is one agent on one vault: usability evidence, not demand. No result was recorded and no instrument, lane, rung or status changed. `ost_check` is withheld here, so this write is unverified by design.
