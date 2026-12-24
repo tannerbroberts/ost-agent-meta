@@ -37888,3 +37888,4 @@
 {"ts":"2026-12-24T10:55:22.747Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-cf91003c-7578-4814-9adf-a39ddd0e377f"}
 {"ts":"2026-12-24T10:55:23.303Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":116,"session":"mcp-cf91003c-7578-4814-9adf-a39ddd0e377f"}
 {"ts":"2026-12-24T10:55:35.007Z","tool":"ost_ingest_inbox","ok":true,"ms":22,"surface":"mcp","argBytes":2,"session":"mcp-cf91003c-7578-4814-9adf-a39ddd0e377f"}
+{"ts":"2026-12-24T11:58:08.135Z","tool":"ost_ingest_inbox","ok":true,"ms":128,"surface":"mcp","argBytes":2,"session":"mcp-a0a4eb46-e8e7-485d-b7d1-233152c2901e"}
