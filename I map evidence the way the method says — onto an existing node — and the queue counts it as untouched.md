@@ -168,3 +168,22 @@ The 2026-12-05 section asks whether "already cited" reads prose or only `source:
 **What still limits it.** Records whose signature no node cites stay listed at any age. "Adopt the age-out mechanism already built here and widen only its redundancy predicate to count uncited repeats" argues that most of this queue is that kind, and proposes the fix. Nobody has measured the share. For the operator: setting the key is a cheap partial exit, not a sure one, and the count it leaves behind would be that measurement.
 
 **Limits.** This rests on those two nodes' readings of the spec and on this firing's sweep response. The predicate in `src/mcp/next-work.ts` was not read. How it treats a record with no stamp is still unknown. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-25 — the "no harness tool" gap in the error-signature sample is closed: still nothing new
+
+The standing measurement's Limits say the 2026-11-10 error-signature Grep "covered this product's tools and no harness tool". This firing ran that other half: one Grep over every evidence file for `tool_error` lines from Read, Glob, Monitor, ScheduleWakeup, Workflow and the other non-shell harness tools.
+
+**Result: 0 new needs.** The shapes, and a node that already holds each:
+
+| Shape | Already held by |
+|---|---|
+| Glob or Read refused on the product-repo path (by far the most common) | "The agent has to guess what resources it's actually working with" |
+| Read input "could not be parsed as JSON"; ScheduleWakeup missing `prompt`; an invented parameter (`head_limit`, `limit`, `timeout`) | "Two thirds of my calls failed, and each one only told me after I made it" |
+| Monitor refusing compound commands, expansions, or files outside the working directory | "The Monitor tool refuses the exact commands an unattended run needs to check on its own background work" |
+| Workflow script rejected as not plain JavaScript (2 records, the same 2 already cited) | "I compose a hundred and seventy lines before the surface tells me it does not accept that dialect" |
+| Read over the token cap | "I only find out an artifact is too big to read after the read has already cost me the turn" |
+| Read or Glob on a path that does not exist | "I probe for files that were never there, because nothing hands me the layout of the workspace I am in" (matched by title, body not opened) |
+
+**For the next firing.** Position samples and both halves of the signature sample now agree, so a further sample of the existing records is unlikely to pay. The count is 2614, still about 20 a day.
+
+**Limits.** Matched on error text, not by reading each record. The listing was capped, so rows were read by shape and not counted. Grep, Edit, Write and Bash errors were not part of this query. `retry` events, which hold no error text, were not sampled. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
