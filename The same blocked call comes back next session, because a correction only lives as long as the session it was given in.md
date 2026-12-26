@@ -61,3 +61,26 @@ The corrections ledger in this firing's prompt still carries only two entries: s
 **What this adds.** The repeat has a stable cause, so it is not random. When `ost_read_repo` truncates a file, the natural next move is a harness Grep on the same path, and that move is always denied. A ledger entry would stop the repeat. Naming the truncation limit next to an alternative that does work would stop the first reach as well. Today no permitted tool searches a file beyond the read cap.
 
 _Method: one evidence body read via `ost_next_work({evidence})`, plus this firing's own refused call. This is observed behaviour of this agent's surface. It grounds usability, not desirability. Nothing was executed, and no rung, lane or instrument changed. `ost_check` is withheld here, so this write is unverified by design._
+
+## 2026-12-26: the two repeats described above have mostly stopped, and the ledger never carried either one
+
+The dated sections above present two live repeats that the corrections ledger misses. Counting both by session date over the whole transcript corpus shows that neither is live at that rate any more.
+
+**1. Harness Grep/Glob/Read refused on the product repo's path** ("requested permissions to read from /Users/tanner/dev/OST-Agent…"):
+
+| Session date | Sessions with the refusal | Records in the period |
+|---|---|---|
+| July to September | 225 | 828 |
+| October | 119 | 598 |
+| November | 6 | 690 |
+| December, to the 26th | 4 | about 490 |
+
+October was already falling: 71 sessions on the 1st to 15th, 31 on the 16th to 23rd, 17 on the 24th to 31st.
+
+**2. Guessed source directories.** All ten `src/instruments` misses are dated 2026-08-22 to 2026-09-17, and all five `src/evidence` misses 2026-08-22 to 2026-09-12. The 2026-10-17 section counted them correctly but gave no dates, so it reads as a current problem. The last one was a month old when it was written. No later session repeats either guess.
+
+**What this changes.** The ledger text in this firing's prompt still has the same two entries (sleep-polling, and Bash not enabled), so the ledger did not cause either fall. For these two refusals, "it comes back every session" described August to October, not now. A before-and-after count for any candidate below needs a baseline from November or later; measured against October, a candidate that did nothing would look like it worked.
+
+**What it does not explain.** The cause is unknown. A changed prompt, a changed model, or firings reading these notes on the nodes would all fit, and nothing here separates them. It also says nothing about the sleep-polling refusal this node was written from, which was not recounted.
+
+**Limits.** These are text matches over harvested friction records, one agent on one vault. The refusal wording was the same in the November and December records, so the fall is not a change of message. October, November and December record totals come from the 2026-12-24 note on "Name the engine's published dialect in the tool description and build no validator of our own" and may include a few non-transcript records. This grounds usability, not desirability. Nothing was executed, and no status, rung, lane or instrument changed. `ost_check` is withheld on this surface, so this write is unverified by design.
