@@ -38805,3 +38805,4 @@
 {"ts":"2026-12-26T14:18:59.190Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":92,"session":"mcp-5648d3ae-45b1-4c8b-b7d0-c425211f80ba"}
 {"ts":"2026-12-26T14:19:11.397Z","tool":"ost_append_to_node","ok":true,"ms":29,"surface":"mcp","argBytes":2626,"session":"mcp-5648d3ae-45b1-4c8b-b7d0-c425211f80ba","touched":["The same blocked call comes back next session, because a correction only lives as long as the session it was given in.md"]}
 {"ts":"2026-12-26T14:19:11.907Z","tool":"ost_ingest_inbox","ok":true,"ms":21,"surface":"mcp","argBytes":2,"session":"mcp-5648d3ae-45b1-4c8b-b7d0-c425211f80ba"}
+{"ts":"2026-12-26T15:21:58.506Z","tool":"ost_ingest_inbox","ok":true,"ms":124,"surface":"mcp","argBytes":2,"session":"mcp-3b0564c3-8457-4560-9cb1-01e8615a8eec"}
