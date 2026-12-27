@@ -4,6 +4,7 @@ status: unvalidated
 source: 'TRANSCRIPT:5bbed804-1d15-44bd-8751-e1c0a87aed12'
 created: '2026-08-02'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[I repeat one shell mistake five times in a session, because the first failure never said it was a class]]
@@ -11,6 +12,9 @@ evidence: observed
 [[The second identical failure is answered differently from the first]]
 [[Refusals the tool can prevent become refusals the tool never issues]]
 [[The corrections that would save me most are the ones my own tool issues, and those are the only ones nothing remembers]]
+[[A corrections ledger in the workspace that every session reads before it composes]]
+[[The guard turns each correction into a workspace constraint, so the wrong call stops being expressible]]
+[[Offer the permitted form at the moment of reach, so the wrong reflex is never the cheapest thing to write]]
 
 Across many separate captured sessions the agent reached for the same shape — wait a while, then check on something — by writing `sleep 45` followed by a status command. Every time, the call was refused with the same message pointing at the right affordance. Every time, the agent adapted within the session. Every time, the next session started over and made the identical call.
 
@@ -77,6 +81,29 @@ The three candidate solutions beneath this node were re-parented onto the child 
 - 2026-08-05 **Resolved by consolidation.** The prior entry here recorded that this node carried five (then six) sections making substantially the same census across four passes, called it the clearest instance in the vault of the accumulation the rollup was introduced to stop, and said it wanted one consolidated census done by someone who could check nothing distinct was lost — explicitly not another append. That consolidation is the body above. The blocker it named (`ost_edit_node` unavailable, and re-authoring five overlapping sections risking prose only git would hold) no longer applies: the tool exists on the unattended surface, and the full prior body was read before the rewrite. Every session id from all six sections is in the census table, and the four distinct analytic points are kept under "What the volume establishes". Recovery of the prior wording, if any of this is judged wrong, is `git show` on the commit before this edit.
 - 2026-08-05 Standing note for future passes — a finding recorded on "Evidence that fits no layer keeps coming back, so the pass never runs out of work" applies here: citing an evidence id in a body does **not** clear that item from `ost_next_work`. Several of the transcript ids in the census above therefore remain listed as unmapped evidence forever, because counting an item as corroboration of an existing need has no representation in the sweep. That is a tooling gap, not a reason to create a duplicate opportunity for each one, and it is the reason this node accumulated six censuses in the first place. The tooling gap now has an opportunity of its own — "Evidence that only confirms a need I already recorded still arrives as work I have to clear" — with three candidate solutions beneath it as of 2026-08-07.
 
+### Merged from "The same blocked call comes back next session, because a correction only lives as long as the session it was given in" — 2026-12-27
+
+**A corrections ledger has since shipped, and it has a blind spot (2026-10-07 to 10-20).** Firings now open with "CORRECTIONS ALREADY ISSUED IN THIS WORKSPACE", which carries the sleep-then-poll correction. It records only refusals that name their own remedy. A permission denial says "not granted" and never "use `ost_read_repo`", so it is dropped. Firings on 2026-10-09 and 2026-10-20 had the ledger in their prompt and still made the denied Grep on the product repo's path. The usual trigger was `ost_read_repo` truncating a file, after which a harness Grep on the same path is the natural next move.
+
+**One wrong path, guessed fresh in ten sessions (counted 2026-10-17).** `ost_read_repo` refused a non-existent path 27 times across 26 sessions: `src/instruments` in 10, `src/evidence` in 5, `src/ost/verify.ts` in 2, and ten others once each. Each refusal listed what `src/` really holds. 16 of the 27 are a `test/` directory name guessed under `src/`, so naming the source layout up front would stop the first guess, where remembering corrections only stops the repeats.
+
+**Both of those repeats have mostly stopped (counted 2026-12-26).** Sessions with a harness Grep, Glob or Read refused on the product repo's path:
+
+| Session date | Sessions refused | Records in the period |
+|---|---|---|
+| July to September | 225 | 828 |
+| October | 119 | 598 |
+| November | 6 | 690 |
+| December, to the 26th | 4 | about 490 |
+
+The `src/instruments` and `src/evidence` guesses all fall between 2026-08-22 and 2026-09-17. The ledger carried neither, so it did not cause either fall, and the cause is unknown. A before-and-after count for any candidate here needs a baseline from November or later; measured against October, a candidate that did nothing would look like it worked. The sleep-then-poll refusal was not recounted.
+
+**Limits of those counts.** They are text matches over harvested friction records from one agent on one vault, and they ground usability, not desirability. The October to December record totals may include a few non-transcript records.
+
+**For a human to review.** This node now holds six candidates, three from each original, ideated separately. "Refusals are written back as a standing corrections file every session reads first" and "A corrections ledger in the workspace that every session reads before it composes" look like one idea, and `src/loop/corrections.ts` already ships a form of it. They were not merged, because each has its own test: one measures whether the file fits, the other whether every refusal is delivered.
+
+**The gate question in Issues is not settled by this merge.** The merged node sat under "What the agent learns doesn't accumulate over time", the evidence-gated lane. The survivor sits under "What the agent struggles with every session disappears".
+
 ## History
 - 2026-08-05 body edited — Correcting the previous edit, which included the two child wikilinks at the top of the prose. `ost_edit_node` reattaches the tag-and-links header itself, so those lines appeared twice and would have failed the single-backlink invariant in `ost_check`. Prose is otherwise byte-identical to the consolidation committed moments earlier; only the two duplicated link lines are removed.
 
@@ -87,3 +114,4 @@ The three candidate solutions beneath this node were re-parented onto the child 
 - 2026-08-06 unlinked "Waiting on a slow external check burns the session, because every obvious way to wait is refused" — Detached ahead of folding this node into "My loop spends its time waiting for a check it cannot subscribe to". Its own Issues section (2026-08-06) concluded that its only distinguishing content — the rediscovery cost — is what THIS parent already holds, leaving it carrying the intersection of two needs the tree keeps separately. Detaching first so the merge does not hand the survivor a second parent and break single-parent.
 - 2026-08-07 carried across from "A correction lives only as long as the session it was given in", folded in here on this date: *2026-08-05 evidence: observed → assertion — this node's provenance is the restructure that created it, which supports the floor rung only.* Reinstated verbatim rather than re-performed; it records the folded node's own rung history and is the reason this merge ran in the direction it did.
 - 2026-08-07 merged "A correction lives only as long as the session it was given in" into this node and deleted its file — Both state one need: a lesson learned in one session does not survive into the next, so the same correction is paid for repeatedly. The 2026-08-07 pass annotated them as near-duplicates and proposed this merge but could not execute it, because `ost_merge_nodes` needs the survivor's full body and that pass had no way to read one. This pass read both files in full first, so that blocker is gone. DIRECTION DELIBERATELY REVERSED from that annotation's recommendation, and the reason is not preference: the folded node rests on `assertion` with `source: tree-restructure:2026-08-05`, while this node rests on `observed` with a TRANSCRIPT provenance and carries the consolidated four-class census. `ost_set_evidence` caps `observed` on provenance that is itself a recording, so had the census been folded into the other node its rung could not have been restored afterwards by any call on this surface — the merge would have silently demoted the best-evidenced opportunity in this branch. The annotation's stated reason for its direction was that the other node held the three solutions; merging repoints edges either way, so those solutions arrive here regardless and this node stops reading as under-served. The folded node's two sentences and its History line are carried below. Its edge from this node was detached first, so no self-link is unioned in.
+- 2026-12-27 merged "The same blocked call comes back next session, because a correction only lives as long as the session it was given in" into this node and deleted its file — Same claim in two phrasings: a correction given in one session does not reach the next. Both rest on the same blocked sleep-then-poll, and all seven sessions the merged node cites are already in this node's census. No solution could address one without the other. They sat under different categories, so a sibling comparison would not have paired them.
