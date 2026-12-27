@@ -9,6 +9,9 @@ authorship: machine
 [[Remove the wait have the work the firing started announce its own completion]]
 [[The wait reports expiry as its own outcome, and says whether the condition was moving]]
 [[Adopt timeout(1)'s settled expiry convention instead of inventing a private one]]
+[[The waited-on process reports its own last state, so the expiry carries a gradient instead of a verdict]]
+[[A repeated wait on the same condition resumes and doubles its budget automatically, up to a ceiling set once by hand]]
+[[Buy the answer from the operator once and print it on expiry, rather than building any way to infer it]]
 
 **The need (operator's voice):** "My unattended run waited, gave up, and told me the same thing it would have told me if the thing I was waiting for were never going to happen. So it waited again. Twenty minutes of a firing I am paying for went into learning nothing."
 
@@ -72,3 +75,20 @@ _Method: four `Grep` counts over every `TRANSCRIPT_*.md` in this vault's evidenc
 **What it does not establish.** Whether the two waits were on the same condition — the friction record carries the message and not the command, so a repeat of one wait and two unrelated waits look the same here. That distinction is the whole of this node's need, and this record demonstrates the gap rather than closing it.
 
 _Source: `TRANSCRIPT:fb9ff385-b77f-4210-a84a-b64a8f04be6b` — observed behavior, captured mechanically from the agent's own transcript. Grounds usability, not desirability. The two `File has not been read yet` errors in the same record belong to "The file changed after I read it, and the failed edit is how I find out" and are noted here only because they share the session, not because this node claims them._
+
+### Merged from "A wait that gave up tells me nothing about whether waiting longer would have worked" — 2026-12-27
+
+**A further instance.** Session `TRANSCRIPT:8910f58f-ee8e-443a-84c9-a9eaf1d18b8f` (2026-08-29, unattended) recorded repeated 300s expiries on a full-suite wait, with two identical re-issues in between. The caller had put `timeout: 400000` on the invoking tool.
+
+**Lengthening the ceiling would not meet this need.** It would have changed that run's outcome, but any ceiling can expire, and the message would still not say how close the condition got, whether it was moving, or whether the job was alive.
+
+**Two directions not listed above.** A wait whose budget escalates on re-invocation instead of resetting. A caller-side rule that refuses a second identical wait and demands a changed budget or condition.
+
+**Two boundaries.** "A budget that fails to reach the shim announces itself instead of silently reverting to the constant" is about a missing or malformed budget; fixing it leaves this need open. "A never-true condition exits with the reserved expiry status while a condition failing on its own merits keeps its own" separates which kind of failure occurred, not what the caller should do after a genuine expiry.
+
+**One claim not carried over because it was wrong.** The merged node said the wait helper is supplied by the harness and is not in the product repository. The first-party read above places it in `src/loop/wait.ts`, so these directions are reachable from there.
+
+**For a human to review.** This node now holds six candidates, three from each original, ideated separately. Some overlap and none was merged or ranked. "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" also overlaps in its liveness half. It was left separate because its other half is about the caller never being shown that the bound can be set.
+
+## History
+- 2026-12-27 merged "A wait that gave up tells me nothing about whether waiting longer would have worked" into this node and deleted its file — Same claim in two phrasings: an expired wait does not say whether waiting longer would have worked. Same helper, same error line, same day. No solution could address one without the other. They sat under different categories, so a sibling comparison would not have paired them.
