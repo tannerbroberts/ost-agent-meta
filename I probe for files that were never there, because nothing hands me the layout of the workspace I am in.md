@@ -3,11 +3,15 @@ type: Opportunity
 source: 'TRANSCRIPT:0d27cebf-9b5d-4cff-906c-0134512573bc'
 created: '2026-08-03'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[Hand the run a layout of the workspace before it takes its first action]]
 [[A failed path lookup answers with the nearest thing that does exist]]
 [[Resolve every path against a declared root, so a wrong prefix cannot be constructed]]
+[[The run is handed the workspace layout at startup, before it composes anything]]
+[[Require a path to have been observed this session before a command may address it]]
+[[A path failure answers with the layout it was addressed against, not with the path that was missing]]
 
 I start work in a directory and immediately begin guessing at it — reaching for a path that sounds right, being told it does not exist, reaching for the next one. The guesses are not wild; they are the paths this project has had at some point, or has on another machine, or that a sibling project has. Nothing at the start of the run told me which of those is true here.
 
@@ -59,3 +63,18 @@ The distinction matters because the remedies differ. A workspace map — the thi
 **The recovery is cheap and identical every time,** which is what makes the repetition wasteful rather than dangerous: every one of these failures is followed immediately by an `ls`, and the `ls` output is right there in the same record. The information was one call away and no call announced it.
 
 _Provenance: six friction records from the transcript adapter, machine-captured, no narrator. Observed behavior of this product's own agent; grounds usability, not desirability. Unvalidated — for human review._
+
+### Merged from "Commands are composed against a repo layout nobody checked, so the first thing that runs is a path that isn't there" — 2026-12-27
+
+**Two misses not listed above.** `ls: test/adapters/transcript-model-reader.test.ts: No such file or directory`, and `(eval):1: no matches found: test/tmp*`. In both, the command was well-formed and addressed a file the agent believed existed.
+
+**The same gap spoils instruments.** An instrument written against a guessed path fails only because nothing is at that path. That is the weakest reason a command can fail, and it tells a builder only "create this file".
+
+**For a human to review.** This node now holds six candidates, three from each original, ideated separately. Two pairs look like the same idea:
+- "Hand the run a layout of the workspace before it takes its first action" and "The run is handed the workspace layout at startup, before it composes anything". Each has its own test, with different size bars (2,000 characters against 4,000 tokens) and different coverage bars (70% of failed lookups against every failed path's parent directory).
+- "A failed path lookup answers with the nearest thing that does exist" and "A path failure answers with the layout it was addressed against, not with the path that was missing". The second also covers permission denials and `git` run outside a repository.
+
+Neither pair was merged, because each half carries its own test and choosing between the bars is a judgement about what would count as success.
+
+## History
+- 2026-12-27 merged "Commands are composed against a repo layout nobody checked, so the first thing that runs is a path that isn't there" into this node and deleted its file — Same claim in two phrasings under the same parent: the agent addresses paths it believes in because nothing told it the layout. They share a source session (748498c4), and no solution could address one without the other: both sets of candidates open with handing the run a layout at startup.
