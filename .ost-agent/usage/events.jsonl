@@ -39137,3 +39137,5 @@
 {"ts":"2026-12-27T07:09:21.520Z","tool":"ost_merge_nodes","ok":true,"ms":112,"surface":"mcp","argBytes":2871,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35","touched":["Work I already finished keeps coming back in the queue, so the pass can never say it is done.md","The pass never says it is done, so I can't tell when to stop paying for compute.md"]}
 {"ts":"2026-12-27T07:09:27.177Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1305,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-27T07:09:27.629Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:09:29.714Z","tool":"ost_next_work","ok":true,"ms":211,"surface":"mcp","argBytes":2,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T08:12:07.178Z","tool":"ost_ingest_inbox","ok":true,"ms":129,"surface":"mcp","argBytes":2,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24"}
