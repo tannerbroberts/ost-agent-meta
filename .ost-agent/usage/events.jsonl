@@ -39566,3 +39566,5 @@
 {"ts":"2026-12-27T21:59:52.119Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":3575,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7","touched":["The tree never revisits itself, so old nodes rot and tried things get tried again.md"]}
 {"ts":"2026-12-27T21:59:54.358Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":718,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-27T21:59:54.798Z","tool":"ost_ingest_inbox","ok":true,"ms":23,"surface":"mcp","argBytes":2,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7"}
+{"ts":"2026-12-27T21:59:56.460Z","tool":"ost_next_work","ok":true,"ms":207,"surface":"mcp","argBytes":2,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7"}
+{"ts":"2026-12-27T23:02:34.828Z","tool":"ost_ingest_inbox","ok":true,"ms":124,"surface":"mcp","argBytes":2,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
