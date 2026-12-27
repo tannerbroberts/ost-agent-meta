@@ -3,9 +3,11 @@ type: Solution
 source: 'agent-run:autonomous-loop-2026-08-06'
 created: '2026-08-06'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[Many records from one self-observing actor will not inflate a node's believability]]
+[[Corroboration can be recorded without asserting a new need]]
 
 **The idea.** An evidence record can be attached to an opportunity that already exists, as an additional source, without creating anything. The record leaves `unmappedEvidence`; the opportunity's source count goes up by one; nothing new is written to the tree but a line in the opportunity's History.
 
@@ -36,3 +38,24 @@ The test title is quoted rather than linked because it is already wikilinked onc
 
 ## Issues
 - 2026-08-22 2026-08-22 (unattended sweep, repo sight held) — THIS APPEARS TO BE BUILT, essentially as specified. `src/knowledge/dispositions.ts` carries a typed verdict vocabulary `corroborates` / `no-genuine-need`, and a `corroborates` entry is REQUIRED to name the node the item was counted toward (`appendDisposition` throws without it) — the pointer this candidate argued for. `corroborationsFor(ledger, node)` reads back every live acknowledgement counted toward a node. The design explicitly protects the failure this candidate risked: `test/evidence/corroborate-disposition.test.ts` files thirty transcript ids against one opportunity and asserts the node's `evidence:` rung and the rollup's `corroborators` count are UNCHANGED — because `corroborators` counts distinct node `source:` values and a ledger filing never writes one. So thirty recordings of one channel stay one channel observed thirty times, rather than inflating into thirty voices. Reached via the human CLI `ost-agent dispose --verdict corroborates --node "<title>"`, not from any agent surface. Status NOT changed by this pass (gate effect via `trustsShippedStatus`; nothing was executed). A human should confirm and promote.
+
+### Merged from "An evidence item can be filed as corroboration of a node that already exists" — 2026-12-27
+
+From "An evidence item can be filed as corroboration of a node that already exists" (agent-ideated 2026-08-07), what it adds:
+
+**The failure it names that this node does not: hidden novelty.** An item that looks like a known friction but carries a new one is discharged and never read again. Its mitigation is that corroboration is recorded reversibly and the item stays readable, so nothing is consumed.
+
+**Who may file is a separate question from how.** An unattended pass filing its own observations as corroboration of its own earlier ones is a loop grading itself. That is a permission decision, not a mechanism.
+
+**Second definition of done, carried across with its assumption and test**
+
+"Filing corroboration clears the item and moves no rung"
+
+```
+npx vitest run test/evidence/corroborate-disposition.test.ts
+```
+
+The rung assertion is the load-bearing one: thirty recordings of one channel must not read as thirty sources. This is the spec the 2026-08-22 issue above cites as already in the repository, so whether this solution is shipped is waiting on a human to confirm and promote.
+
+## History
+- 2026-12-27 merged "An evidence item can be filed as corroboration of a node that already exists" into this node and deleted its file — Same mechanism stated twice: an evidence record is attached to an existing opportunity, leaves unmappedEvidence, and raises that node's count without creating a node. Both bodies were read; they take no differing position on who does it, when, or where. They became siblings when their parent opportunities were merged today.
