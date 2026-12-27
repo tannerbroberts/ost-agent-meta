@@ -14,7 +14,6 @@ authorship: machine
 [[An unmapped item ages out of the queue into a standing backlog line]]
 [[One human dismissal can name a class of evidence rather than a single id]]
 [[A node may cite many sources, so one distillation discharges the whole cluster]]
-[[The transcript adapter rolls near-identical sessions into one record before storing them]]
 
 **The need.** Self-observation was turned on so the agent's own usage would improve the tool. What it produces is a queue that grows daily, where nearly every record restates a need the tree already holds. The only way the agent can take an item off that queue is to create a node citing it, so honest maintenance would make the tree worse, and every pass chooses between minting a near-duplicate and leaving the item outstanding.
 
@@ -159,6 +158,7 @@ From "Near-identical evidence can only be discharged by giving each copy its own
 - 2026-12-27 merged "Evidence that only confirms a need I already recorded still arrives as work I have to clear" into this node and deleted its file — Same claim, same parent, same rung: a record that restates a held need can only leave the queue by creating a node, so each pass chooses between a near-duplicate and an item left outstanding. No solution would serve one and not the other; both already held a corroboration candidate and a group-by-signature candidate. Its source record is still the source: of five other nodes, so it does not return to the queue. (carried 1 reserved section(s) across)
 - 2026-12-27 merged "Near-identical evidence can only be discharged by giving each copy its own node" into this node and deleted its file — Same claim: records that restate one fact can each be discharged only by a node of their own. Every candidate under either node (class dismissal, multi-source nodes, rolling up at the adapter, corroboration) serves both. The survivor holds the higher rung (observed against assertion) and the read-first guidance. The source record is still the source: of its solutions, so it does not return to the queue. (carried 1 reserved section(s) across)
 - 2026-12-27 link "An evidence item can be filed as corroboration of a node that already exists" repointed to "Let a friction record corroborate an existing opportunity instead of demanding a new node" — that node was merged away
+- 2026-12-27 link "The transcript adapter rolls near-identical sessions into one record before storing them" repointed to "Cluster friction records by signature before the queue sees them" — that node was merged away
 
 ## History
 

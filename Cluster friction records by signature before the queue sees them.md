@@ -3,9 +3,11 @@ type: Solution
 source: 'agent-run:autonomous-loop-2026-08-06'
 created: '2026-08-06'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[A mechanical signature groups the redundant records without burying the singleton]]
+[[A signature can group the friction records without collapsing distinctions that matter]]
 
 **The idea.** The transcript harvester stops emitting one record per session. It groups friction events by signature — tool name plus error class, so "permission denied on a declared MCP tool" is one signature however many sessions hit it — and emits one record per signature, carrying the count and the contributing session ids.
 
@@ -45,3 +47,37 @@ The test title is quoted rather than linked because it is already wikilinked onc
 ## Evidence — queue now 317 records deep (unattended sweep, 2026-08-19)
 
 `ost_next_work` reports 317 unmapped evidence items this pass, up from 290 on 2026-08-18 and 234 on 2026-08-17 — roughly 27-56 new records per day, almost entirely self-generated `TRANSCRIPT:<session-id>` friction records this solution targets. Same decision as the two prior passes: not duplicating them into individual Opportunities. This pass also confirmed directly (via a denied `Glob` on the product repo, see "The agent's repo sight fails mid-pass...") that this unattended surface cannot write or run the instrument above even if it wanted to — building this solution needs an attended session with repo write access, not another discovery pass. The backlog will keep growing at this rate until either this solution ships or a human decides to stop ingesting individual friction transcripts as separately-trackable evidence.
+
+### Merged from "The transcript adapter rolls near-identical sessions into one record before storing them" — 2026-12-27
+
+From "The transcript adapter rolls near-identical sessions into one record before storing them" (source `TRANSCRIPT:3b9eaea5-d098-4f47-ad0a-65871012d639`), what it adds:
+
+**The change lands in `adapters/transcript.ts`,** keyed on tool name plus error class, one record per signature per window. The window is a second arbitrary choice: an event straddling it appears twice with two partial counts.
+
+**The loss is chosen by whoever writes the signature.** Two denials of one tool, one a misconfiguration and one a real capability gap, collapse before any reader sees them. One record per session is crude but faithful.
+
+**It does nothing for records already stored,** which were written under the old scheme.
+
+**The count, totalled on 2026-08-28 over 458 stored records** (literal substring counts, no code run; record shares overlap and do not sum):
+
+| Friction shape | Events | Records | Share of corpus |
+|---|---|---|---|
+| "File has not been read yet" | 374 | 206 | 45% |
+| "but you haven't granted it yet" | 209 | 110 | 24% |
+| "Blocked: sleep" | 35 | 32 | 7% |
+| "could not be parsed as JSON" | 24 | 19 | 4% |
+
+These four are 642 of 1,064 tool errors (60%), which supports the claim that many records are one observation. It does not show these shapes are the right grouping: the denial family is where a careless signature destroys meaning. "The queue groups identical friction shapes into one item with a count" refers to this distribution by the merged node's title.
+
+**Second definition of done, carried across with its assumption and test**
+
+"Feed the signature two denials of one tool and two different error classes and require two groups not one"
+
+```
+npx vitest run test/adapters/transcript-rollup.test.ts
+```
+
+Recorded as `no-spec` when written; not re-checked at the merge. Write the separating assertion first: a permission denial and an `InputValidationError` on the same tool must not merge. Both strings exist in the stored corpus, so the fixture can be transcribed.
+
+## History
+- 2026-12-27 merged "The transcript adapter rolls near-identical sessions into one record before storing them" into this node and deleted its file — Same mechanism stated twice: the transcript harvester stops writing one record per session and writes one per signature (tool name plus error class) carrying a count and the contributing session ids. Both bodies were read; same place, same key, same output. They became siblings when their parent opportunities were merged today.
