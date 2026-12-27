@@ -10,7 +10,6 @@ authorship: machine
 [[Cluster friction records by signature before the queue sees them]]
 [[Record a read-and-skipped judgement so the queue drains without a write]]
 [[Have the transcript adapter emit one rolling record per friction shape instead of one per session]]
-[[The queue groups identical friction shapes into one item with a count]]
 [[An unmapped item ages out of the queue into a standing backlog line]]
 [[One human dismissal can name a class of evidence rather than a single id]]
 [[A node may cite many sources, so one distillation discharges the whole cluster]]
@@ -159,6 +158,7 @@ From "Near-identical evidence can only be discharged by giving each copy its own
 - 2026-12-27 merged "Near-identical evidence can only be discharged by giving each copy its own node" into this node and deleted its file — Same claim: records that restate one fact can each be discharged only by a node of their own. Every candidate under either node (class dismissal, multi-source nodes, rolling up at the adapter, corroboration) serves both. The survivor holds the higher rung (observed against assertion) and the read-first guidance. The source record is still the source: of its solutions, so it does not return to the queue. (carried 1 reserved section(s) across)
 - 2026-12-27 link "An evidence item can be filed as corroboration of a node that already exists" repointed to "Let a friction record corroborate an existing opportunity instead of demanding a new node" — that node was merged away
 - 2026-12-27 link "The transcript adapter rolls near-identical sessions into one record before storing them" repointed to "Cluster friction records by signature before the queue sees them" — that node was merged away
+- 2026-12-27 link "The queue groups identical friction shapes into one item with a count" repointed to "Cluster friction records by signature before the queue sees them" — that node was merged away
 
 ## History
 

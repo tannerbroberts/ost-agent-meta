@@ -8,6 +8,7 @@ authorship: machine
 #Solution #unvalidated #evidence/assertion
 [[A mechanical signature groups the redundant records without burying the singleton]]
 [[A signature can group the friction records without collapsing distinctions that matter]]
+[[Friction shapes are separable by a mechanical signature]]
 
 **The idea.** The transcript harvester stops emitting one record per session. It groups friction events by signature — tool name plus error class, so "permission denied on a declared MCP tool" is one signature however many sessions hit it — and emits one record per signature, carrying the count and the contributing session ids.
 
@@ -79,5 +80,28 @@ npx vitest run test/adapters/transcript-rollup.test.ts
 
 Recorded as `no-spec` when written; not re-checked at the merge. Write the separating assertion first: a permission denial and an `InputValidationError` on the same tool must not merge. Both strings exist in the stored corpus, so the fixture can be transcribed.
 
+### Merged from "The queue groups identical friction shapes into one item with a count" — 2026-12-27
+
+From "The queue groups identical friction shapes into one item with a count" (agent-ideated 2026-08-07), what it adds:
+
+**The signature is stated more exactly:** tool name plus the normalised refusal text, with paths and ids stripped. It claims only that two near-identical refusals are the same observation. It says nothing about needs.
+
+**It does not clear the backlog.** Grouped items are still unmapped items, so corroboration still has nowhere to go. The count is also visible only while the entry is unmapped, a weaker place for it than on the opportunity itself.
+
+**Real fixture strings, located 2026-08-28 in 458 stored records.** The collapse half: "File has not been read yet. Read it first before writing to it.", which arrives from both Write and Edit. The keep-apart half: "Claude requested permissions to use X, but you haven't granted it yet", where X takes at least eight values (`ost_check`, `ost_status`, `ost_debt`, `ost_flag_humans_required`, `ost_ingest_inbox`, `ost_next_work`, `WebFetch`, `WebSearch`). The hardest neighbour is "requested permissions to read from …", which a normaliser that strips paths could fold into that family. This shows the fixture can be built, not that a correct normaliser exists.
+
+**Third definition of done, carried across with its assumption and test**
+
+"One normaliser collapses the read-before-write family and keeps three permission denials apart"
+
+```
+npx vitest run test/adapters/friction-signature.test.ts
+```
+
+It was written without sight of the repository, so its first red was an absent file. Not re-checked at the merge.
+
+**For a human or a builder:** this node now holds three feasibility beliefs about one signature function, each with its own spec path. They pull against each other on one point. "A mechanical signature groups the redundant records without burying the singleton" counts denials split by tool name as too fine, while "Friction shapes are separable by a mechanical signature" requires them kept apart. Settle that before writing any of the specs.
+
 ## History
 - 2026-12-27 merged "The transcript adapter rolls near-identical sessions into one record before storing them" into this node and deleted its file — Same mechanism stated twice: the transcript harvester stops writing one record per session and writes one per signature (tool name plus error class) carrying a count and the contributing session ids. Both bodies were read; same place, same key, same output. They became siblings when their parent opportunities were merged today.
+- 2026-12-27 merged "The queue groups identical friction shapes into one item with a count" into this node and deleted its file — Same mechanism: at ingest, friction events are keyed on tool name plus normalised error, and one entry per key carries the count and contributing sessions. Same parent, and both rest on whether one signature can collapse repeats without merging different refusals. Both bodies and their assumptions were read.
