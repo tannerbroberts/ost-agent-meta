@@ -12,7 +12,6 @@ authorship: machine
 [[One red run is all I get, and nothing in it separates noise from a real break]]
 [[A perf gate reports its measurement next to the number the criterion recorded]]
 [[Three gates fired correctly in one session and every one of them read as noise first]]
-[[State timing gates as work completed rather than wall-clock, so a busy machine cannot fail one]]
 [[A refusal names a field that was fine, so the retry fixes the wrong thing]]
 [[When a wait gives up, I can't tell whether it was nearly there or never going to happen]]
 
@@ -64,3 +63,4 @@ _Source: `TRANSCRIPT:09ec7cd2-2b93-4f4a-8942-319456e8ce11` — observed behavior
 - 2026-08-05 unlinked "Assert on work units instead of milliseconds" — re-parented under "One red run is all I get, and nothing in it separates noise from a real break" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Re-run once and report the disagreement rather than the first result" — re-parented under "One red run is all I get, and nothing in it separates noise from a real break" — this solution answers that need, not the categories beside it
 - 2026-08-26 body edited — The 503 corroboration from TRANSCRIPT:09ec7cd2 was recorded twice — once under "## Corroboration — a transient upstream 503 read the same as a real failure (unattended sweep, 2026-08-17)" and again, with no additional fact, under "## Additional observed instance". Two headings asserting one observation inflates the node's apparent corroboration count: a reader skimming section headings sees two independent instances where there is one session. Folding into the single richer section; nothing is dropped, and the shorter section contributed no claim the longer one lacked. Also closing an unterminated italic marker on that section's Source line, which was swallowing the following heading into the emphasis run.
+- 2026-12-27 unlinked "State timing gates as work completed rather than wall-clock, so a busy machine cannot fail one" — A merge gave this solution two parents. It stays under "One red run is all I get, and nothing in it separates noise from a real break", the specific need the merged duplicate served, and not directly on the category.
