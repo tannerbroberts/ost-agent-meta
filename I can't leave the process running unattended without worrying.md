@@ -21,7 +21,6 @@ evidence: assertion
 [[The wait stops at its own default while the call I made still had time left]]
 [[I changed the source and ran the tool, and a module-not-found is how I learn nothing compiled it]]
 [[I can't tell a loop that stopped from a loop with nothing to do]]
-[[My unattended run stops at a prompt that assumes a person is sitting there]]
 
 **The need (customer's voice):** "If I hand a goal and some compute to an autonomous agent and walk away, I need to come back to a system that is still running and still pointed at the same goal — and if I stop it or it crashes mid-step, I need to be able to start it again without wondering what got half-written."
 
@@ -62,3 +61,4 @@ The boundary, in one line each:
 - 2026-12-27 unlinked "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" — Detached ahead of folding it into its sibling "The wait stops at its own default while the call I made still had time left". Detaching first keeps a single edge from this parent.
 - 2026-12-27 link "A backgrounded session leaves no marker of what it finished versus abandoned" repointed to "An interrupted run leaves no trustworthy account of what it completed" — that node was merged away
 - 2026-12-27 link "A command stops to ask a yes no question and the unattended run has nobody to answer it" repointed to "My unattended run stops at a prompt that assumes a person is sitting there" — that node was merged away
+- 2026-12-27 unlinked "My unattended run stops at a prompt that assumes a person is sitting there" — Extra parent edge left by merging "A command stops to ask a yes no question and the unattended run has nobody to answer it" into this child. It keeps its existing parent, "The whole loop waits on one human command, and nobody is told it is waiting".
