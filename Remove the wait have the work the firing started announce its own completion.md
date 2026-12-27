@@ -7,6 +7,7 @@ authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[Most of the waits this loop actually performs are on work the firing itself started]]
+[[Most of what this loop waits on is work the harness tracks, not shell-backgrounded jobs it started itself]]
 
 **Variation dimension: who-does-the-work. Position taken: nobody — the waiting step is removed rather than reassigned.**
 
@@ -33,3 +34,22 @@ npx vitest run test/loop/wait-producer-census.test.ts
 Note the order this candidate is gated in: the census is a **go/no-go on the candidate itself**, not a definition of done for building it. It settles whether the belief beneath this solution — that most waits are on self-started work — holds over all eight recorded sightings. If it comes back refuted, this candidate covers a minority of the catalogued cases and the two siblings are the load-bearing ones. Build the announcement mechanism after that number exists, not before.
 
 The red is a `no-spec` red, and the test node says so: the file does not exist, so it fails today for a reason any question written on that path would produce. The specific work is named there — `WaitingCase` in `src/loop/wait.ts` has no field recording who started the work, and that field is what has to be added before the assertion can even be written.
+
+### Merged from "Delete the wait let harness-tracked work announce its own completion instead of being polled" — 2026-12-27
+
+**The mechanism is already on the surface.** The `ScheduleWakeup` description says that when harness-tracked work finishes, the session is re-invoked automatically, so polling is wasted.
+
+**A narrower reach than "work the firing started".** The notification covers only work the harness tracks. A job backgrounded inside a shell command was started by the firing and still announces nothing, so it must first be started through a tracked channel.
+
+**What it also gives up.** Progress visibility. A poll that greps a log can report at 30s; a completion notice is silent until the end, so healthy and dead look the same in between.
+
+**A second need it serves.** With no poll there is no hidden 300s default, which also answers "The wait stops at its own default while the call I made still had time left".
+
+**A second go/no-go census:** "Classify every waiting case in the corrections corpus by whether its target was harness-tracked"
+
+`npx vitest run test/loop/wait-target-census.test.ts`
+
+The bar is at least 50% of classified cases targeting harness-tracked work. When written, the spec file did not exist, so the red was `no-spec`. The four cases visible then all looked shell-backgrounded or external, so be prepared for the census to retire this candidate.
+
+## History
+- 2026-12-27 merged "Delete the wait let harness-tracked work announce its own completion instead of being polled" into this node and deleted its file — Same candidate in two wordings: stop polling and let completion be reported to the firing. Same variation dimension, same position, same source sweep. They differ only in which share of waits they expect to cover, and each keeps its own test for that.

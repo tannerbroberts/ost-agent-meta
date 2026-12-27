@@ -9,8 +9,8 @@ authorship: machine
 [[Show the bound in the affordance so the composer names their own number every time]]
 [[The shim inherits the caller's remaining budget instead of a constant nobody chose]]
 [[Carry no bound of its own and let the caller's timeout be the only clock]]
-[[Delete the wait let harness-tracked work announce its own completion instead of being polled]]
 [[Adopt the platform's own job-control wait instead of maintaining a bespoke shell helper]]
+[[Remove the wait have the work the firing started announce its own completion]]
 
 **The need, in the composer's voice:** "I told the call how long it had. The helper stopped somewhere else, and never told me the number it was actually using."
 
@@ -57,3 +57,4 @@ Four lines. A second first-party instance of the mechanism this node already des
 ## History
 - 2026-12-27 merged "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" into this node and deleted its file — After its own 2026-08-28 correction, the merged node made two claims, and a sibling already held each. Its cause (the bound can be set but is never shown) is this node's claim, down to the same function and constant. Its liveness half belongs to the give-up node, noted here so it is not lost.
 - 2026-12-27 unlinked "Automate the liveness verdict, leave the spend ceiling to the caller" — Moving it under "When a wait gives up, I can't tell whether it was nearly there or never going to happen". Its caller-set ceiling already ships, so what remains is the liveness verdict, which is that node's need.
+- 2026-12-27 link "Delete the wait let harness-tracked work announce its own completion instead of being polled" repointed to "Remove the wait have the work the firing started announce its own completion" — that node was merged away
