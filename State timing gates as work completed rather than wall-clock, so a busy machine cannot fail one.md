@@ -7,6 +7,7 @@ authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[The timing criteria that flake can be re-stated as operation counts without losing what they were guarding]]
+[[Work count tracks elapsed time closely enough to catch the regressions a clock would]]
 
 The two existing candidates under this opportunity both work after the fact: report the measurement next to the criterion, or learn to read a correct firing as signal rather than noise. Both leave the ambiguity in place and help the operator resolve it faster.
 
@@ -44,3 +45,19 @@ The Issues note above says the Definition of done's command names "no `test/gate
 **What a human may want to do with that, and it is not this surface's call.** By its own Definition of done this solution reads as built. Its `status` is still unset, and no result is recorded on its test. Whether to mark it `shipped`, and whether to record the green as a result with `ost-agent result`, belong to a person. Note also that the spec's own header keeps `test/mcp/wall-clock-budget.test.ts` as a deliberate complement: a per-operation slowdown is invisible to an operation budget by construction.
 
 **Limits.** The spec was read, not run. The green is taken from the recorded exit code, not observed again. Nothing was executed, no status changed, no rung moved, no instrument set. `ost_check` is withheld on this surface, so this write has not been checked.
+
+### Merged from "Assert on work units instead of milliseconds" — 2026-12-27
+
+**The objection this node did not state.** An operator cares about time, not file reads. A work ceiling can stay green while an operation gets slower for reasons that are not work count: a pathological regex, an accidental quadratic loop over nodes already loaded, a call that blocks. The candidate is only sound where work count is a fair proxy for time.
+
+**A cheaper form.** Gate on the work count and print elapsed time as advisory output. The gate stops flaking, and the number a person cares about stays visible for drift.
+
+**A second definition of done, for the proxy question:** "Measure whether work count actually tracks elapsed time across vault sizes"
+
+`npx vitest run test/telemetry/work-units-vs-elapsed.test.ts`
+
+Green when work units correlate with elapsed time across vault sizes above a committed bound, and are identical across repeated runs of one fixture. It cannot see a change that makes each unit slower.
+
+## History
+- 2026-08-05 unlinked "Measure whether work count actually tracks elapsed time across vault sizes" — moved under "Work count tracks elapsed time closely enough to catch the regressions a clock would" — the belief this test measures now has a node of its own
+- 2026-12-27 merged "Assert on work units instead of milliseconds" into this node and deleted its file — Same candidate in two wordings: gate on counted operations instead of elapsed time, so load cannot change the verdict. No build would deliver one and not the other. The survivor holds the later findings about the shipped spec. (carried 1 reserved section(s) across)
