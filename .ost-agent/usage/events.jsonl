@@ -39568,3 +39568,19 @@
 {"ts":"2026-12-27T21:59:54.798Z","tool":"ost_ingest_inbox","ok":true,"ms":23,"surface":"mcp","argBytes":2,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7"}
 {"ts":"2026-12-27T21:59:56.460Z","tool":"ost_next_work","ok":true,"ms":207,"surface":"mcp","argBytes":2,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7"}
 {"ts":"2026-12-27T23:02:34.828Z","tool":"ost_ingest_inbox","ok":true,"ms":124,"surface":"mcp","argBytes":2,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:37.505Z","tool":"ost_next_work","ok":true,"ms":226,"surface":"mcp","argBytes":2,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:43.697Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":108,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:44.181Z","tool":"ost_read_tree","ok":true,"ms":86,"surface":"mcp","argBytes":80,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:44.715Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":116,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:45.339Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:45.866Z","tool":"ost_next_work","ok":true,"ms":54,"surface":"mcp","argBytes":62,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:46.346Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:46.886Z","tool":"ost_next_work","ok":true,"ms":54,"surface":"mcp","argBytes":62,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:47.416Z","tool":"ost_next_work","ok":true,"ms":55,"surface":"mcp","argBytes":62,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:48.108Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":64,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:48.341Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":113,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:48.785Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":104,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:49.099Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":103,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:56.228Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:02:56.695Z","tool":"ost_read_tree","ok":true,"ms":88,"surface":"mcp","argBytes":94,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:03:42.158Z","tool":"ost_edit_node","ok":true,"ms":31,"surface":"mcp","argBytes":18665,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
