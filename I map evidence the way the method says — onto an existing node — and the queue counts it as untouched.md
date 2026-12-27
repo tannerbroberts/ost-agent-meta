@@ -254,3 +254,18 @@ Unverified by design (`ost_check` is withheld on this surface).
 **Close by title, bodies not compared:** "The friction I hit leaves no record behind, so nothing can be learned from it", "The friction that matters leaves no error behind" and "What I actually do with the tool is never recorded, so improving it runs on memory"; "The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first" with "Every precondition is discovered by violating it, so a pass pays a turn per rule it did not know".
 
 Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (fifth firing) — the "bodies not compared" list above is settled: no merges
+
+All read in full except where noted. Each pair has a solution that serves one node and not the other.
+
+- "The friction I hit leaves no record behind, so nothing can be learned from it" and "What I actually do with the tool is never recorded, so improving it runs on memory" are the closest pair. Kept apart: filing friction as it happens records only the painful moments, while an invocation trace records ordinary use too.
+- "The friction that matters leaves no error behind" is about conceptual dead ends that a mechanical harvest cannot see, so harvesting errors serves the first node above and not this one.
+- "The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first" is one instance of "Every precondition is discovered by violating it, so a pass pays a turn per rule it did not know". Auto-reading the file fixes only the first. Whether it should hang beneath the second is a human's call; it was not moved.
+- "Improvements I ship never reach the agents already running" is already a child of "A change I ship can only reach the agent by stopping it first".
+- "The build loop re-selects a solution I already marked deferred and re-derives the same disproven result" and "A build that refutes my idea looks, to the loop, exactly like a build that is not finished yet" share one incident. The first is a recorded status being ignored; the second is a refutation that never gets recorded.
+- "Work I already decided needs a person comes back every pass as work I failed to do" and "The biggest queue on my report is one the surface reading it to me has no tool to clear" were ruled not duplicates on 2026-09-02 according to a heading on the second. Only headings were read this firing.
+
+**The queue.** 2667. This firing's ingest captured `TRANSCRIPT:29bb01f6-31d3-4cca-99de-dff77f22d927`, the previous firing: 43 `retry` events, of which the 25 it shows are reads and searches. No need the tree lacks.
+
+Unverified by design (`ost_check` is withheld on this surface).
