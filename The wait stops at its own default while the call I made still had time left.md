@@ -9,6 +9,9 @@ authorship: machine
 [[Show the bound in the affordance so the composer names their own number every time]]
 [[The shim inherits the caller's remaining budget instead of a constant nobody chose]]
 [[Carry no bound of its own and let the caller's timeout be the only clock]]
+[[Delete the wait let harness-tracked work announce its own completion instead of being polled]]
+[[Automate the liveness verdict, leave the spend ceiling to the caller]]
+[[Adopt the platform's own job-control wait instead of maintaining a bespoke shell helper]]
 
 **The need, in the composer's voice:** "I told the call how long it had. The helper stopped somewhere else, and never told me the number it was actually using."
 
@@ -37,3 +40,20 @@ Four lines. A second first-party instance of the mechanism this node already des
 **Why this is worth one section and not a new node.** It changes no claim here and proposes no solution. What it adds is that the need is standing rather than a single session's bad luck: two unattended firings, nine days apart, on different suites, each burning roughly half an hour re-arming a wait by hand, with the stated-versus-actual bound diverging further in the later one. The three solutions already hanging beneath this node are untouched and none was ideated or re-ranked by this pass.
 
 **Limits.** One session record, read first-party through `ost_next_work({evidence})`; the 300s figure is this node's own prior read of `src/loop/wait.ts` and was not re-read this pass. It grounds usability, not desirability — the agent's own use of the product, not an outside party's demand. Nothing was executed, no result recorded, no rung moved, no status changed.
+
+### Merged from "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" — 2026-12-27
+
+**An earlier and costlier instance.** `TRANSCRIPT:2a686fb9-1bf7-4f01-b2f9-b66c8aea20ef` (2026-08-28, unattended) recorded nine `await: gave up after 300s` expiries, each waiting on a full vitest suite to write its output, for roughly forty-five minutes of wall clock. Four were re-issued with `timeout: 500000` on the Bash call, which changed nothing. With the two sessions above, that is three unattended firings in ten days hitting the same undisclosed bound.
+
+**The gap is disclosure, not a missing feature.** The give-up bound is already an argument. A caller who wrote `await '<condition>' 5 1200` would have had twenty minutes. The session raised the only limit it could see. The merged node first said the waiter "cannot express how long its work needs", then corrected that against `src/loop/wait.ts`.
+
+**An instrument trap.** A spec asserting that the ceiling can be set would pass today and measure nothing.
+
+**Distinct from the Monitor refusals.** "The Monitor tool refuses the exact commands an unattended run needs to check on its own background work" is about commands rejected when composed. Here the command was accepted and ran as designed, and `await` is the correction issued for those refusals. Fixing every Monitor refusal would leave these expiries in place.
+
+**Where the liveness half went.** The merged node also said an expiry cannot tell a running job from a dead one. That is the claim of "When a wait gives up, I can't tell whether it was nearly there or never going to happen", so its candidate "Automate the liveness verdict, leave the spend ceiling to the caller" moves there.
+
+**For a human to review.** Two of the merged node's candidates now sit here: "Delete the wait let harness-tracked work announce its own completion instead of being polled" and "Adopt the platform's own job-control wait instead of maintaining a bespoke shell helper". Both remove the helper, and its hidden default with it. The first closely resembles "Remove the wait have the work the firing started announce its own completion" under the give-up node. They were not merged.
+
+## History
+- 2026-12-27 merged "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" into this node and deleted its file — After its own 2026-08-28 correction, the merged node made two claims, and a sibling already held each. Its cause (the bound can be set but is never shown) is this node's claim, down to the same function and constant. Its liveness half belongs to the give-up node, noted here so it is not lost.
