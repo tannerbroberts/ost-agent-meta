@@ -8,7 +8,6 @@ authorship: machine
 ---
 #Opportunity #unvalidated #evidence/assertion
 [[The same agent has a different tool surface on every surface I run it on]]
-[[Two thirds of my calls failed, and each one only told me after I made it]]
 [[I probe for files that were never there, because nothing hands me the layout of the workspace I am in]]
 [[I call a symbol I never wrote, and a whole-project typecheck at the end of the batch is what tells me]]
 [[I run git in a folder that was never initialised, and exit 128 is how I learn it]]
@@ -45,6 +44,7 @@ Evidence: founder statement in conversation, 2026-07-25.
 - 2026-08-05 unlinked "Constraint profile mined from what actually blocked the loop" — re-parented under "Nothing declares what I have to work with, so every plan is built on a guess" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Expiring resource questions asked at a fixed cadence" — re-parented under "Nothing declares what I have to work with, so every plan is built on a guess" — this solution answers that need, not the categories beside it
 - 2026-12-27 unlinked "Commands are composed against a repo layout nobody checked, so the first thing that runs is a path that isn't there" — Detached ahead of folding it into its sibling "I probe for files that were never there, because nothing hands me the layout of the workspace I am in", which makes the same claim. Detaching first keeps a single edge from this parent.
+- 2026-12-27 link "Two thirds of my calls failed, and each one only told me after I made it" repointed to "Every precondition is discovered by violating it, so a pass pays a turn per rule it did not know" — that node was merged away
 
 ## Corroboration — session 0d27cebf (2026-08-02)
 

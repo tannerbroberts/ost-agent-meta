@@ -4,12 +4,16 @@ status: unvalidated
 source: 'TRANSCRIPT:fe671285-5ba3-422e-9cbe-2ea1ac7e3714'
 created: '2026-08-06'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[A preflight manifest states every tool precondition before the pass composes its first call]]
 [[The surface satisfies a precondition it could have satisfied itself]]
 [[Every response that can be refused for size states its size first]]
 [[A call with several defects is refused one defect at a time, so I pay a turn per objection]]
+[[Publish the preconditions of every call so they can be checked before it is made]]
+[[The refusal states the value that would have worked, not just the one that did not]]
+[[A cheap validating call the caller may make before committing to the real one]]
 
 When I hand a run a file to change, it does not fail because the change was wrong. It fails because it did not know it had to read the file first — and the only way it learned that was by trying to write.
 
@@ -61,3 +65,33 @@ Two separate preconditions were each paid for by tripping them:
 Same disease, one layer in: the contract exists, the caller is willing to honour it, and the only channel that communicates it is the failure. It is also the cheapest instance to fix on record — both facts are already in the vault, and neither is in the response that sends a pass to look.
 
 _Source: `TRANSCRIPT:14f184b4-6ca1-41d3-bf1f-b9e036b2a1a0`, read in full this pass; grammar and metacharacter claims verified first-party against `src/knowledge/instruments.ts` with repo sight. `TRANSCRIPT:1329bda4-c23b-427a-aeab-9536c1d87cf9` adds two more of the general form the same week — three consecutive `Read` calls refused for unparseable JSON, and a `ScheduleWakeup` refused with "`prompt` is required when `stop` is not true". Observed behavior from the agent's own transcripts; grounds usability, not desirability. Corroboration only — the node's rung is unchanged._
+
+### Merged from "Two thirds of my calls failed, and each one only told me after I made it" — 2026-12-27
+
+Merged from "Two thirds of my calls failed, and each one only told me after I made it" (source `USAGE:2026-07-26`). What it held that this node did not:
+
+**The need includes facts about the tree, not only tool rules.** On 2026-07-26, 62 of 93 calls failed, many of them `no such node: probe` and similar: the agent was asking what exists by calling and reading the refusal.
+
+**That day was an outlier.** Calls and failures from the machine-counted usage traces:
+
+| Day | Calls | Failed |
+|---|---|---|
+| 2026-07-25 | 108 | 0 |
+| 2026-07-26 | 93 | 62 |
+| 2026-07-27 | 16 | 0 |
+| 2026-08-02 | 240 | 5 |
+| 2026-08-19 | 319 | 1 |
+| 2026-09-09 | 399 | 0 |
+
+The three 2026-08-02 failures shown in that trace, and the one on 2026-08-19, were the same rule: a node declaring an evidence rung above what its source has earned. A day with no failures reveals no need, so clean usage records are left unmapped on purpose.
+
+**Much of the cost is outside this product.** Refusals from the surrounding harness (Monitor, Workflow, Read, ScheduleWakeup) do not appear in the usage traces, and nothing this product publishes about its own tools would prevent them. By 2026-08-20 the Read "could not be parsed as JSON" refusal alone stood at 24 occurrences across 19 sessions.
+
+**Malformed calls belong here (ruled 2026-08-10).** Unparseable arguments and calls to tools that are not enabled were read as this need, not a separate one. A human may reopen that; the shape would be an opportunity about composing calls without schemas in hand.
+
+**One case separates the solutions.** In `TRANSCRIPT:1d62c716-4c49-40ec-84fe-2c849012d3f2` and `TRANSCRIPT:eb79e44d-cc05-4ef4-b492-53d50d2c51a5` the caller knew the tool name and emitted a corrupted copy of it. Publishing the rules could not have helped. Only "The refusal states the value that would have worked, not just the one that did not" reaches that case.
+
+**Open question for a human (2026-08-02).** A `USAGE:` record is a machine count with no narrator, yet it cannot support the `observed` rung, while a `TRANSCRIPT:` record can. If that is wrong, the fix is in the ceiling rule.
+
+## History
+- 2026-12-27 merged "Two thirds of my calls failed, and each one only told me after I made it" into this node and deleted its file — Same need: a rule or fact the caller could have known is communicated only by the refusal. Same parent, overlapping cited sessions and refusals (read-before-write, unparseable Read JSON, ScheduleWakeup without prompt), and each held a solution that publishes the preconditions before the first call. The survivor rests on observed, the merged node on assertion.
