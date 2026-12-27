@@ -166,3 +166,7 @@ From "Near-identical evidence can only be discharged by giving each copy its own
 
 ## History
 - 2026-08-10 body edited — The first wording claimed the tree offers exactly one way to take an evidence record off the outstanding list. That is false and this pass verified it false: `ost-agent dispose --kind evidence` ships, pinned by `test/cli/dispose.test.ts`, which dismisses an evidence id with an author, a reason and a one-command reversal. Leaving the overstatement in would have sent a reader to build an escape hatch that already exists. The need survives the correction and is sharper for it — the escape is per-record and human-only, so the cost is linear in a stream that grows from being worked.
+
+## Addition to the step 1 id list — 2026-12-27
+
+`005ca37f` is back on the shown page because a merge removed the node that cited it as `source:`. Read in full: rows 1 and 6, plus an unquoted `===` expanded by zsh and a git pathspec that matched no file. The first three are already homed above; the pathspec miss is one occurrence of a wrong path, held by "I probe for files that were never there, because nothing hands me the layout of the workspace I am in" (matched by title). No need to open it again.
