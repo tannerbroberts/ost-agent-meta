@@ -39372,3 +39372,5 @@
 {"ts":"2026-12-27T12:30:37.489Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":1364,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd","touched":["Drop shipped solutions from the instrument queue.md"]}
 {"ts":"2026-12-27T12:30:39.401Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":639,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd","touched":["A shipped solution leaves the instruments queue, because built behaviour cannot carry a red-now command.md"]}
 {"ts":"2026-12-27T12:30:43.759Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":1801,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
+{"ts":"2026-12-27T12:30:44.169Z","tool":"ost_next_work","ok":true,"ms":200,"surface":"mcp","argBytes":2,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T13:33:22.137Z","tool":"ost_ingest_inbox","ok":true,"ms":133,"surface":"mcp","argBytes":2,"session":"mcp-7c9de109-8c63-4b10-be85-e5b9202428ce"}
