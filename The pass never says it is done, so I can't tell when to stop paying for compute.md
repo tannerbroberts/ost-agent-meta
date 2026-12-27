@@ -17,7 +17,6 @@ authorship: machine
 [[Most of my backlog has never been read once, because every firing is shown the same alphabetical first 25]]
 [[The biggest queue on my report is one the surface reading it to me has no tool to clear]]
 [[Work I already decided needs a person comes back every pass as work I failed to do]]
-[[Every session leaves an evidence record that restates a need the tree already holds]]
 
 **Customer need (operator's perspective):** "Set-it-and-forget-it means I need to know when forgetting it is still buying me something. Right now it never finishes, and I can't tell the difference between working and idling."
 
@@ -51,6 +50,7 @@ _Provenance: `.ost-agent/state/mapped.json` behaviour in this vault (confirmed i
 - 2026-08-05 unlinked "Let a pass mark evidence acknowledged, with a reason, without inventing an opportunity" — re-parented under "Evidence that fits no layer keeps coming back, so the pass never runs out of work" — this solution answers that need, not the categories beside it
 - 2026-12-27 link "Work a previous pass settled comes back on the next list, so I pay to re-decide it" repointed to "Work I already finished keeps coming back in the queue, so the pass can never say it is done" — that node was merged away
 - 2026-12-27 link "Near-identical evidence can only be discharged by giving each copy its own node" repointed to "Every session leaves an evidence record that restates a need the tree already holds" — that node was merged away
+- 2026-12-27 unlinked "Every session leaves an evidence record that restates a need the tree already holds" — Merging "Near-identical evidence can only be discharged by giving each copy its own node" repointed this edge at the survivor, which already sits under "I want my usage to automatically feed into and make the OST-Agent better". A node has one parent; the original one is kept because the need is about what self-observation produces.
 
 ## Two more mechanisms, observed live (2026-07-25, twenty-passes run)
 
