@@ -39369,3 +39369,4 @@
 {"ts":"2026-12-27T12:30:09.123Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":48,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
 {"ts":"2026-12-27T12:30:31.044Z","tool":"ost_append_to_node","ok":true,"ms":29,"surface":"mcp","argBytes":4066,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd","touched":["A measured bar is only re-taken when a pass feels like it, so a fix reads as working long after it stopped.md"]}
 {"ts":"2026-12-27T12:30:34.000Z","tool":"ost_append_to_node","ok":true,"ms":23,"surface":"mcp","argBytes":1050,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd","touched":["Cluster friction records by signature before the queue sees them.md"]}
+{"ts":"2026-12-27T12:30:37.489Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":1364,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd","touched":["Drop shipped solutions from the instrument queue.md"]}

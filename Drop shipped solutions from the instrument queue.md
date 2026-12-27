@@ -3,6 +3,7 @@ type: Solution
 source: 'agent-run:autonomous-loop-2026-08-06'
 created: '2026-08-06'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[Status alone decides what belongs in the instrument queue]]
@@ -32,3 +33,13 @@ npx vitest run test/ost/instrument-queue-excludes-shipped.test.ts
 Red today: this pass observed five `status: shipped` solutions sitting in the live `solutionsMissingInstruments` queue, so the exclusion is demonstrably absent. Green when `computeNextWork` filters them out and the survivors are entries a spec could settle.
 
 The test title is quoted rather than linked because it is already wikilinked once by its parent Assumption, and a second link would fail `check`'s single-backlink rule.
+
+## 2026-12-27 — this exclusion is live, and the definition of done above is out of date
+
+"Red today" no longer holds. `solutionsMissingInstruments` drops a solution marked `shipped` when its `## History` gives a reason for the promotion (`trustsShippedStatus` in `src/eval/shipped-audit.ts`). A bare status change stays in the queue, which answers the risk named above that the status would be trusted completely. The spec is `test/ost/shipped-status-audit.test.ts`, read in full this firing and not run.
+
+The command above names `test/ost/instrument-queue-excludes-shipped.test.ts`. It was logged green on 2026-08-18 and is not in the repository now.
+
+**For a human:** decide whether this node should be marked `shipped`. Its test also asks that at most 10% of what remains be unsatisfiable by any spec, and that half is not met: the notes on "Route the humans-required solution into the ask queue instead of dropping it from the instrument queue" found none of the 25 shown entries instrumentable.
+
+"A shipped solution leaves the instruments queue, because built behaviour cannot carry a red-now command" is the same mechanism under a different need. It was not merged, because that would leave "Each pass leaves me more to check than it started with" with two solutions.
