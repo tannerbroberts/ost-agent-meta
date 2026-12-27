@@ -269,3 +269,19 @@ All read in full except where noted. Each pair has a solution that serves one no
 **The queue.** 2667. This firing's ingest captured `TRANSCRIPT:29bb01f6-31d3-4cca-99de-dff77f22d927`, the previous firing: 43 `retry` events, of which the 25 it shows are reads and searches. No need the tree lacks.
 
 Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (sixth firing) — one more duplicate pair merged, and two pairs compared
+
+**Merged, both bodies read:**
+- "Two thirds of my calls failed, and each one only told me after I made it" into "Every precondition is discovered by violating it, so a pass pays a turn per rule it did not know". Other nodes still name the old title in plain text; read it as the survivor.
+- Beneath them, "Publish the preconditions of every call so they can be checked before it is made" into "A preflight manifest states every tool precondition before the pass composes its first call". Both tests are kept.
+
+`USAGE:2026-07-26` was the first merged node's `source:` and is no other node's, so expect it back in the queue. Its need is held by the survivor.
+
+**Compared, not merged, for a human:** "My performance gate is an absolute number, so a busy machine alone can fail it" and "One red run is all I get, and nothing in it separates noise from a real break". The needs differ: re-running a failure helps any flaky test, while a load-adjusted bar helps only timed ones. But "Budget against a same-run baseline instead of against the clock" and "Gate on a ratio against a calibration run taken on the same machine at the same time" are the same idea. Merging them would leave one of the two needs with fewer than three solutions, so the choice is whether to fold the needs together as well.
+
+**Compared and kept apart:** "My unattended runs recover from tool errors and retries I never find out about" and "I cannot see what the agent did while I was away, so walking away is a leap". A friction summary serves the first and says little about what changed in the tree.
+
+**This firing's captured record.** `TRANSCRIPT:c551b87c-2acd-4d7f-8a89-aea8f96994dc`, the previous firing: 31 events (29 `retry`, 2 `tool_error`). Of the 25 it shows, the one error is the brace-in-a-Grep-glob refusal already on the tree. No need the tree lacks.
+
+Unverified by design (`ost_check` is withheld on this surface).
