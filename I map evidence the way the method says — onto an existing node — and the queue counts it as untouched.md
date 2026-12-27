@@ -244,3 +244,13 @@ Unverified by design (`ost_check` is withheld on this surface).
 **Compared and kept apart:** "A scheduled run finds out its tools are missing only after it has started" (tools absent) and "The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time" (tools present but denied). Deriving the allowlist fixes only the second; falling back to the command line fixes only the first.
 
 Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (fourth firing) — more titles compared, so the next firing does not repeat them
+
+**Merged:** "A backgrounded session leaves no marker of what it finished versus abandoned" into "An interrupted run leaves no trustworthy account of what it completed"; "A command stops to ask a yes no question and the unattended run has nobody to answer it" into "My unattended run stops at a prompt that assumes a person is sitting there", with two matching pairs of solutions beneath them. One record, `TRANSCRIPT:005ca37f-b0fc-4ddf-b8b6-971bc90384e1`, went back in the queue because of it (2665 to 2666). Its need is held by the second survivor.
+
+**Compared and kept apart:** "A run that dies while I am away stays dead, and nothing says where it stopped" (needs a restart, not only an account), and "A build that is finished and waiting in an open PR is picked as a target again, because selection reads only the tree" (a real subset of its parent).
+
+**Close by title, bodies not compared:** "The friction I hit leaves no record behind, so nothing can be learned from it", "The friction that matters leaves no error behind" and "What I actually do with the tool is never recorded, so improving it runs on memory"; "The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first" with "Every precondition is discovered by violating it, so a pass pays a turn per rule it did not know".
+
+Unverified by design (`ost_check` is withheld on this surface).
