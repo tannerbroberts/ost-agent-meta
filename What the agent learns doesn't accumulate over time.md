@@ -7,7 +7,6 @@ evidence: assertion
 ---
 #Opportunity #unvalidated #needs-customer-interview #evidence/assertion
 [[A third of my calls go on re-asking what is outstanding]]
-[[The same blocked call comes back next session, because a correction only lives as long as the session it was given in]]
 [[The tree never revisits itself, so old nodes rot and tried things get tried again]]
 
 **The need (customer's voice):** "It is good at finishing a task today and useless at being smarter about my product six months from now. Every run starts over — I am the only thing carrying continuity, and I forget."
@@ -28,3 +27,4 @@ Evidence: `INBOX:2026-07-24-founder-theory-compression.md`
 - 2026-08-05 unlinked "Scheduled re-synthesis of the whole tree" — re-parented under "The tree never revisits itself, so old nodes rot and tried things get tried again" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Staleness decay that surfaces nodes for refresh" — re-parented under "The tree never revisits itself, so old nodes rot and tried things get tried again" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Attempt ledger of what was already tried" — re-parented under "The tree never revisits itself, so old nodes rot and tried things get tried again" — this solution answers that need, not the categories beside it
+- 2026-12-27 unlinked "The same blocked call comes back next session, because a correction only lives as long as the session it was given in" — Detached ahead of folding it into "The same refusal is rediscovered every session, because nothing carries the lesson forward", which makes the same claim under another category. Detaching first stops the survivor gaining a second parent.

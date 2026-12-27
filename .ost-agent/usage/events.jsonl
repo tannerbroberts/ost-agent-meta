@@ -39101,3 +39101,4 @@
 {"ts":"2026-12-27T06:04:57.977Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":61,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1"}
 {"ts":"2026-12-27T06:04:58.160Z","tool":"ost_read_tree","ok":true,"ms":75,"surface":"mcp","argBytes":65,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1"}
 {"ts":"2026-12-27T06:05:01.095Z","tool":"ost_detach_nodes","ok":true,"ms":4,"surface":"mcp","argBytes":446,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1","touched":["The agent has to guess what resources it's actually working with.md"]}
+{"ts":"2026-12-27T06:05:02.114Z","tool":"ost_detach_nodes","ok":true,"ms":1,"surface":"mcp","argBytes":440,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1","touched":["What the agent learns doesn't accumulate over time.md"]}
