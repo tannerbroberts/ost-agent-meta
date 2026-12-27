@@ -297,3 +297,15 @@ Unverified by design (`ost_check` is withheld on this surface).
 **What paid better:** checking a recorded claim against the repository. 52 of the 267 greens name a spec that is not there. The list is on "A measured bar is only re-taken when a pass feels like it, so a fix reads as working long after it stopped". It needs a human with git, so do not recount it.
 
 **The queue.** 2670. This firing's captured record, `TRANSCRIPT:1c7a6083-0ab3-43ff-b506-5b8298622c44`, is 37 `retry` events; the 25 it shows are the previous firing's reads. No need the tree lacks.
+
+## 2026-12-27 (eighth firing) — the "bodies not compared" solution pairs above are settled
+
+All seven bodies were read.
+
+- **Merged:** "Assert on work units instead of milliseconds" into "State timing gates as work completed rather than wall-clock, so a busy machine cannot fail one", now under "One red run is all I get, and nothing in it separates noise from a real break".
+- **Merged:** "Delete the wait let harness-tracked work announce its own completion instead of being polled" into "Remove the wait have the work the firing started announce its own completion", under "When a wait gives up, I can't tell whether it was nearly there or never going to happen".
+- **Same mechanism, not merged, for a human:** "A run declares the tools it needs and halts loudly when they are absent", "A pass declares the tools it needs before it starts, and refuses to begin without them" and "Declare the tool surface a pass requires and abort in the first second if it is absent". All three are a preflight that stops the run. Their three assumptions differ and are worth keeping. The three needs above them also overlap, so the real choice is whether those needs are one.
+
+Other nodes still name the two merged titles in plain text; read them as the survivors.
+
+Unverified by design (`ost_check` is withheld on this surface).
