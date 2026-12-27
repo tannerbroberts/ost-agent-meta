@@ -12,6 +12,7 @@ authorship: machine
 [[The waited-on process reports its own last state, so the expiry carries a gradient instead of a verdict]]
 [[A repeated wait on the same condition resumes and doubles its budget automatically, up to a ceiling set once by hand]]
 [[Buy the answer from the operator once and print it on expiry, rather than building any way to infer it]]
+[[Automate the liveness verdict, leave the spend ceiling to the caller]]
 
 **The need (operator's voice):** "My unattended run waited, gave up, and told me the same thing it would have told me if the thing I was waiting for were never going to happen. So it waited again. Twenty minutes of a firing I am paying for went into learning nothing."
 
