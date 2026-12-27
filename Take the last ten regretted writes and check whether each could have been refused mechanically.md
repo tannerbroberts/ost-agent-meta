@@ -5,6 +5,7 @@ created: '2026-08-03'
 evidence: assertion
 threshold: At least 6 of 10 have a check expressible without a model's judgement.
 instrument: npx vitest run test/ost/regretted-write-invariants.test.ts
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -24,3 +25,16 @@ The assumption is that regretted writes are mostly mechanically detectable — t
 ## Instrument Log
 - 2026-08-06 **red** (exit 1) `npx vitest run test/ost/regretted-write-invariants.test.ts` — No test files found, exiting with code 1
 - 2026-08-20 **green** (exit 0) `npx vitest run test/ost/regretted-write-invariants.test.ts` — Duration  638ms (transform 219ms, setup 0ms, collect 370ms, tests 34ms, environment 0ms, prepare 31ms)
+
+## 2026-12-27 — read this before recording a result: the green does not measure the 6-in-10 bar
+
+The spec was read in full, not run. Its eight replays are real: each makes the regretted call, or one like it, and would fail if the guard were removed. The rate is the weak part.
+
+- **The threshold check cannot fail.** The last test sets `mechanicallyCaught = 8` and `totalFixtures = 10` by hand, then asserts 8 >= 6 and 10 = 10. Nothing counts the replays.
+- **The ten are not "the last ten writes a human considered mistakes".** By the spec's own comments, regrets 5 to 8 come from source comments and another spec's notes about defects that already had a guard. A case found through its guard will always count as caught. Regret 8 is described as an injection route found by reviewers, not as a write someone regretted.
+- **Regrets 1 and 2 are nearly one case:** both are empty or `undefined` content refused by the same check.
+- **The two misses were chosen on purpose,** as the spec says, so 8 of 10 is a result of the selection.
+
+**What would answer the question.** List regretted writes from this vault's Issues and History sections in date order, take the last ten without looking at whether a guard exists, and only then mark each one. That is the design this node already describes.
+
+**Limits.** The provenance of each regret is taken from the spec's comments and was not traced back. No instrument, result, rung or status changed.
