@@ -285,3 +285,15 @@ Unverified by design (`ost_check` is withheld on this surface).
 **This firing's captured record.** `TRANSCRIPT:c551b87c-2acd-4d7f-8a89-aea8f96994dc`, the previous firing: 31 events (29 `retry`, 2 `tool_error`). Of the 25 it shows, the one error is the brace-in-a-Grep-glob refusal already on the tree. No need the tree lacks.
 
 Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (seventh firing) — Solution titles compared, and a check that paid better
+
+**Merged:** "The queue groups identical friction shapes into one item with a count" into "Cluster friction records by signature before the queue sees them".
+
+**Same mechanism, not merged because they serve different needs:** "Drop shipped solutions from the instrument queue" and "A shipped solution leaves the instruments queue, because built behaviour cannot carry a red-now command".
+
+**Same-sounding titles under different needs, bodies not compared:** "Assert on work units instead of milliseconds" with "State timing gates as work completed rather than wall-clock, so a busy machine cannot fail one"; "Remove the wait have the work the firing started announce its own completion" with "Delete the wait let harness-tracked work announce its own completion instead of being polled"; and "A run declares the tools it needs and halts loudly when they are absent", "A pass declares the tools it needs before it starts, and refuses to begin without them" and "Declare the tool surface a pass requires and abort in the first second if it is absent".
+
+**What paid better:** checking a recorded claim against the repository. 52 of the 267 greens name a spec that is not there. The list is on "A measured bar is only re-taken when a pass feels like it, so a fix reads as working long after it stopped". It needs a human with git, so do not recount it.
+
+**The queue.** 2670. This firing's captured record, `TRANSCRIPT:1c7a6083-0ab3-43ff-b506-5b8298622c44`, is 37 `retry` events; the 25 it shows are the previous firing's reads. No need the tree lacks.
