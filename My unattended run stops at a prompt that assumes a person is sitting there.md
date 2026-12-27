@@ -9,7 +9,6 @@ authorship: machine
 [[Non-interactive is the default, and any tool that would prompt is made to fail loudly instead]]
 [[Settle the standing answers once, in committed configuration the run inherits]]
 [[Detect that no terminal is attached and answer the prompt from a stated policy]]
-[[Run every unattended firing with no controlling terminal, so prompting tools take their non-interactive branch]]
 [[Adopt each tool's own documented non-interactive flag, and refuse an automation command that omits it]]
 
 When I hand work to a run that is meant to finish on its own, it does not fail — it stops, mid-command, at a question a tool asked expecting a human at a keyboard. Nothing about the stop announces itself as a stop. The run is simply still there, holding, until I happen to look.
@@ -121,3 +120,4 @@ _Source: `TRANSCRIPT:5de6e49b-…`, read in full this pass — the only one of t
 ## History
 - 2026-12-27 merged "A command stops to ask a yes no question and the unattended run has nobody to answer it" into this node and deleted its file — Same need at the same `observed` rung: a tool prompt with a predetermined answer stalls or silently defaults because nobody is present. Both cite the same cp overwrite failure, and two of the three candidates under each match one for one.
 - 2026-12-27 link "A prompt-answer policy the operator writes, and a shim that answers from it while the run is away" repointed to "Detect that no terminal is attached and answer the prompt from a stated policy" — that node was merged away
+- 2026-12-27 link "Run every unattended firing with no controlling terminal, so prompting tools take their non-interactive branch" repointed to "Non-interactive is the default, and any tool that would prompt is made to fail loudly instead" — that node was merged away
