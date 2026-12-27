@@ -15,7 +15,6 @@ evidence: assertion
 [[A change I ship can only reach the agent by stopping it first]]
 [[The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first]]
 [[Merging a build branch conflicts on the compiled dist file from a concurrent firing, stalling the run]]
-[[A backgrounded session leaves no marker of what it finished versus abandoned]]
 [[The Monitor tool refuses the exact commands an unattended run needs to check on its own background work]]
 [[The build loop re-selects a solution I already marked deferred and re-derives the same disproven result]]
 [[A probe I write outside the repo can't import the repo's modules, and only running it says so]]
@@ -61,3 +60,4 @@ The boundary, in one line each:
 - 2026-08-22 body edited — The 2026-07-25 flag asked a merge-or-rename question that has sat undecided for four weeks while the node's prose said nothing about what separates it from its near-synonym sibling — so every reader and every sweep re-derived the boundary from the children. Adding the differentia the flag says is missing, and recording that the merge half of the question was tested against Torres's test this pass and fails. No prior claim removed; the original flag is preserved verbatim with a dated sub-bullet.
 - 2026-12-27 unlinked "A wait that gave up tells me nothing about whether waiting longer would have worked" — Duplicate of "When a wait gives up, I can't tell whether it was nearly there or never going to happen", which sits under another category. Detached immediately before merging into it, so the survivor keeps exactly one parent.
 - 2026-12-27 unlinked "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" — Detached ahead of folding it into its sibling "The wait stops at its own default while the call I made still had time left". Detaching first keeps a single edge from this parent.
+- 2026-12-27 link "A backgrounded session leaves no marker of what it finished versus abandoned" repointed to "An interrupted run leaves no trustworthy account of what it completed" — that node was merged away
