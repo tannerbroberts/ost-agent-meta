@@ -4,6 +4,7 @@ status: unvalidated
 source: 'INBOX:2026-07-24-external-review-five-dimension.md'
 created: '2026-07-25'
 evidence: assertion
+authorship: machine
 ---
 #Opportunity #unvalidated #needs-customer-interview #evidence/assertion
 [[The buyer is the solo builder with no research function and no one to argue with]]
@@ -32,3 +33,4 @@ evidence: assertion
 - 2026-08-21 subset evidence extent: every record this rests on (1) is part of what sibling "I can't say why anyone wouldn't just do this by hand with Claude and Obsidian" rests on (2) — a subset extent is a child, not a sibling; consider re-hanging it beneath "I can't say why anyone wouldn't just do this by hand with Claude and Obsidian", or cite the evidence that makes it a genuinely separate need
 - 2026-08-21 subset evidence extent: every record this rests on (1) is part of what sibling "I have a tree full of unvalidated nodes and no idea which one to pick up" rests on (2) — a subset extent is a child, not a sibling; consider re-hanging it beneath "I have a tree full of unvalidated nodes and no idea which one to pick up", or cite the evidence that makes it a genuinely separate need
 - 2026-08-21 subset evidence extent: every record this rests on (1) is part of what sibling "The pass never says it is done, so I can't tell when to stop paying for compute" rests on (5) — a subset extent is a child, not a sibling; consider re-hanging it beneath "The pass never says it is done, so I can't tell when to stop paying for compute", or cite the evidence that makes it a genuinely separate need
+- 2026-12-27 subset evidence extent: every record this rests on (1) is part of what sibling "The pass never says it is done, so I can't tell when to stop paying for compute" rests on (4) — a subset extent is a child, not a sibling; consider re-hanging it beneath "The pass never says it is done, so I can't tell when to stop paying for compute", or cite the evidence that makes it a genuinely separate need

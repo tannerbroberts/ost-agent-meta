@@ -39179,3 +39179,8 @@
 {"ts":"2026-12-27T08:13:51.595Z","tool":"ost_next_work","ok":true,"ms":206,"surface":"mcp","argBytes":2,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24"}
 {"ts":"2026-12-27T08:13:56.326Z","tool":"ost_detach_nodes","ok":true,"ms":1,"surface":"mcp","argBytes":532,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24","touched":["The pass never says it is done, so I can't tell when to stop paying for compute.md"]}
 {"ts":"2026-12-27T08:14:03.849Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1541,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
+{"ts":"2026-12-27T08:14:04.269Z","tool":"ost_next_work","ok":true,"ms":189,"surface":"mcp","argBytes":2,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24"}
+{"ts":"2026-12-27T08:14:08.037Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":53,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24"}
+{"ts":"2026-12-27T08:14:08.650Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":90,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24"}
+{"ts":"2026-12-27T08:14:09.974Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":127,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24"}
+{"ts":"2026-12-27T08:14:14.143Z","tool":"ost_annotate","ok":true,"ms":28,"surface":"mcp","argBytes":464,"session":"mcp-fe33b298-d832-4acb-9228-9c93698e0a24","touched":["I don't know who this is for beyond myself.md"]}
