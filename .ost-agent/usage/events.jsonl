@@ -39520,3 +39520,6 @@
 {"ts":"2026-12-27T20:55:01.066Z","tool":"ost_detach_nodes","ok":true,"ms":0,"surface":"mcp","argBytes":428,"session":"mcp-8c958ad1-3b86-42bb-a4e6-8a2f99154056","touched":["The wait stops at its own default while the call I made still had time left.md"]}
 {"ts":"2026-12-27T20:55:04.546Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1479,"session":"mcp-8c958ad1-3b86-42bb-a4e6-8a2f99154056","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-27T20:55:04.990Z","tool":"ost_ingest_inbox","ok":true,"ms":21,"surface":"mcp","argBytes":2,"session":"mcp-8c958ad1-3b86-42bb-a4e6-8a2f99154056"}
+{"ts":"2026-12-27T20:55:06.898Z","tool":"ost_next_work","ok":true,"ms":213,"surface":"mcp","argBytes":2,"session":"mcp-8c958ad1-3b86-42bb-a4e6-8a2f99154056"}
+{"ts":"2026-12-27T20:55:07.475Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":105,"session":"mcp-8c958ad1-3b86-42bb-a4e6-8a2f99154056"}
+{"ts":"2026-12-27T21:57:48.515Z","tool":"ost_ingest_inbox","ok":true,"ms":143,"surface":"mcp","argBytes":2,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7"}
