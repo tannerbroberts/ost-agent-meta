@@ -39319,3 +39319,12 @@
 {"ts":"2026-12-27T12:28:45.337Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":92,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
 {"ts":"2026-12-27T12:28:45.732Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":97,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
 {"ts":"2026-12-27T12:28:57.319Z","tool":"ost_merge_nodes","ok":true,"ms":112,"surface":"mcp","argBytes":2553,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd","touched":["Cluster friction records by signature before the queue sees them.md","Every session leaves an evidence record that restates a need the tree already holds.md"]}
+{"ts":"2026-12-27T12:28:58.840Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":103,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:28:59.265Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":59,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:28:59.823Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":114,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:29:00.035Z","tool":"ost_read_tree","ok":true,"ms":76,"surface":"mcp","argBytes":65,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:29:04.742Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":76,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:29:05.293Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":92,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:29:05.909Z","tool":"ost_read_repo","ok":false,"ms":3,"surface":"mcp","argBytes":61,"err":"\"test/ost/instrument-queue-excludes-shipped.test.ts\" does not exist in OST-Agent — OST-Agent/test/ost exists and contains accounting-reconstruction.test.ts, acknowledge-evidence.test.ts, authorship-marker.test.ts, backlog-ageing-rule.test.ts, blind-sweep-replay.test.ts, census-drop-history.test.ts, ","session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:29:06.102Z","tool":"ost_read_repo","ok":true,"ms":2,"surface":"mcp","argBytes":48,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
+{"ts":"2026-12-27T12:29:06.266Z","tool":"ost_ingest_inbox","ok":true,"ms":22,"surface":"mcp","argBytes":2,"session":"mcp-1b11dc44-9c32-478c-8b2c-7eca76f0abcd"}
