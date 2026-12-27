@@ -221,3 +221,14 @@ So the queue penalises merging as well as corroborating: minting a node drains a
 **Correction to the section above.** It says thirteen listed records were read. It was twelve from the listed page, plus the one this firing captured.
 
 **Limits.** The cause is inferred from the matching count and a Grep of `source:` fields. The merge code was not read.
+
+## 2026-12-27 (later firing) — the two title-only pairs above are settled
+
+- **Merged.** "Work a previous pass settled comes back on the next list, so I pay to re-decide it" went into "Work I already finished keeps coming back in the queue, so the pass can never say it is done". Both bodies were read. They cited the same run and the same causes.
+- **Kept apart.** "I write a valid pattern and the tool rejects it, because it speaks a narrower regex than the one I know" and "A string I meant literally is read as syntax, so the command fails instead of searching" are different needs. Publishing the regex dialect does nothing for a brace in a title, and quoting does nothing for look-around.
+
+**The queue.** This firing's ingest captured `TRANSCRIPT:8e1add1a-5699-4221-9be5-b1f4cd704465`, the previous firing: 59 `retry` events, the largest record noted here. The 25 it shows are reads and searches. It holds no need the tree lacks.
+
+**Still a human's call:** which survives of this node and "Evidence that only confirms a need I already recorded still arrives as work I have to clear".
+
+Unverified by design (`ost_check` is withheld on this surface).
