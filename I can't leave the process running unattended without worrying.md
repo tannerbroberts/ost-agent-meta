@@ -20,7 +20,6 @@ evidence: assertion
 [[The build loop re-selects a solution I already marked deferred and re-derives the same disproven result]]
 [[A probe I write outside the repo can't import the repo's modules, and only running it says so]]
 [[A command stops to ask a yes no question and the unattended run has nobody to answer it]]
-[[My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy]]
 [[The wait stops at its own default while the call I made still had time left]]
 [[I changed the source and ran the tool, and a module-not-found is how I learn nothing compiled it]]
 [[I can't tell a loop that stopped from a loop with nothing to do]]
@@ -61,3 +60,4 @@ The boundary, in one line each:
 - 2026-08-09 link "Improving how the agent works means interrupting it" repointed to "A change I ship can only reach the agent by stopping it first" — that node was merged away
 - 2026-08-22 body edited — The 2026-07-25 flag asked a merge-or-rename question that has sat undecided for four weeks while the node's prose said nothing about what separates it from its near-synonym sibling — so every reader and every sweep re-derived the boundary from the children. Adding the differentia the flag says is missing, and recording that the merge half of the question was tested against Torres's test this pass and fails. No prior claim removed; the original flag is preserved verbatim with a dated sub-bullet.
 - 2026-12-27 unlinked "A wait that gave up tells me nothing about whether waiting longer would have worked" — Duplicate of "When a wait gives up, I can't tell whether it was nearly there or never going to happen", which sits under another category. Detached immediately before merging into it, so the survivor keeps exactly one parent.
+- 2026-12-27 unlinked "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" — Detached ahead of folding it into its sibling "The wait stops at its own default while the call I made still had time left". Detaching first keeps a single edge from this parent.
