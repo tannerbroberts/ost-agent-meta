@@ -3,11 +3,15 @@ type: Opportunity
 source: 'TRANSCRIPT:06eba571-9780-458a-b384-da5abe101e6f'
 created: '2026-08-03'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[Non-interactive is the default, and any tool that would prompt is made to fail loudly instead]]
 [[Settle the standing answers once, in committed configuration the run inherits]]
 [[Detect that no terminal is attached and answer the prompt from a stated policy]]
+[[Run every unattended firing with no controlling terminal, so prompting tools take their non-interactive branch]]
+[[A prompt-answer policy the operator writes, and a shim that answers from it while the run is away]]
+[[Adopt each tool's own documented non-interactive flag, and refuse an automation command that omits it]]
 
 When I hand work to a run that is meant to finish on its own, it does not fail — it stops, mid-command, at a question a tool asked expecting a human at a keyboard. Nothing about the stop announces itself as a stop. The run is simply still there, holding, until I happen to look.
 
@@ -108,3 +112,12 @@ Three things distinguish it from the eleven above.
 **Consequence for reading this node.** Any candidate here that promises to eliminate blocking should now be read against a three-way split, not two: taste (irreducible), policy (defaultable), and *correct refusals* (must not be defaulted, and want a parking mechanism instead). The third category is the one where a default-and-proceed design does active harm, and it had no instance in the corpus until now.
 
 _Source: `TRANSCRIPT:5de6e49b-…`, read in full this pass — the only one of the sweep's 18 unmapped items not already cited in some node's body. Observed behavior from the agent's own transcript; grounds usability, not demand. Corroboration only, and a new category rather than another tally mark; the node's rung is unchanged._
+
+### Merged from "A command stops to ask a yes no question and the unattended run has nobody to answer it" — 2026-12-27
+
+**A second instance of the overwrite prompt.** `TRANSCRIPT:005ca37f-b0fc-4ddf-b8b6-971bc90384e1` recorded `overwrite src/cli/index.ts? (y/n [n]) not overwritten`, exit 1. The file was not written.
+
+**What separates this from a missing permission.** "The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time" is about a grant, and its denial is legible as one. Here there is nothing to grant: the tool worked as designed, and the result looks like an ordinary command failure. A shim that answers prompts fixes this and not that; a wider grant does the reverse.
+
+## History
+- 2026-12-27 merged "A command stops to ask a yes no question and the unattended run has nobody to answer it" into this node and deleted its file — Same need at the same `observed` rung: a tool prompt with a predetermined answer stalls or silently defaults because nobody is present. Both cite the same cp overwrite failure, and two of the three candidates under each match one for one.
