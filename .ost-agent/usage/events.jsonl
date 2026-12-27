@@ -39056,3 +39056,4 @@
 {"ts":"2026-12-27T05:00:57.036Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":86,"session":"mcp-0024cb35-8f10-4d81-8bde-009960e2f097"}
 {"ts":"2026-12-27T05:01:08.485Z","tool":"ost_detach_nodes","ok":true,"ms":3,"surface":"mcp","argBytes":404,"session":"mcp-0024cb35-8f10-4d81-8bde-009960e2f097","touched":["I can't leave the process running unattended without worrying.md"]}
 {"ts":"2026-12-27T05:01:16.523Z","tool":"ost_merge_nodes","ok":true,"ms":106,"surface":"mcp","argBytes":2311,"session":"mcp-0024cb35-8f10-4d81-8bde-009960e2f097","touched":["When a wait gives up, I can't tell whether it was nearly there or never going to happen.md"]}
+{"ts":"2026-12-27T05:01:24.997Z","tool":"ost_append_to_node","ok":true,"ms":27,"surface":"mcp","argBytes":1315,"session":"mcp-0024cb35-8f10-4d81-8bde-009960e2f097","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}

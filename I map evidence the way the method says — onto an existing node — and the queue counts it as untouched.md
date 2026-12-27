@@ -187,3 +187,11 @@ The standing measurement's Limits say the 2026-11-10 error-signature Grep "cover
 **For the next firing.** Position samples and both halves of the signature sample now agree, so a further sample of the existing records is unlikely to pay. The count is 2614, still about 20 a day.
 
 **Limits.** Matched on error text, not by reading each record. The listing was capped, so rows were read by shape and not counted. Grep, Edit, Write and Bash errors were not part of this query. `retry` events, which hold no error text, were not sampled. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-26 — Bash, Edit and Write errors sampled too: nothing new, but the lookup exposed a duplicate
+
+The 2026-12-25 section left Grep, Edit, Write and Bash errors out. This firing listed the first 110 Bash, Edit and Write error lines from a filename-filtered part of the evidence folder and found no need the tree lacks. Most are "File has not been read yet". The two shapes that looked new, `await` giving up at 300s and GitHub returning HTTP 503, both turned up in existing node bodies.
+
+**What did pay.** Searching node bodies for the `await` line showed two Opportunities making the same claim under different categories. They were merged into "When a wait gives up, I can't tell whether it was nearly there or never going to happen". The sweep had reported no hygiene issues. Comparing similar titles across categories may be a better use of a firing than sampling this queue again.
+
+**Limits.** The listing was capped and covers roughly the first fifth of the id range, so it is not a full census. Grep errors were not sampled. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
