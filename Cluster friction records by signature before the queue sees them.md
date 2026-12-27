@@ -105,3 +105,11 @@ It was written without sight of the repository, so its first red was an absent f
 ## History
 - 2026-12-27 merged "The transcript adapter rolls near-identical sessions into one record before storing them" into this node and deleted its file — Same mechanism stated twice: the transcript harvester stops writing one record per session and writes one per signature (tool name plus error class) carrying a count and the contributing session ids. Both bodies were read; same place, same key, same output. They became siblings when their parent opportunities were merged today.
 - 2026-12-27 merged "The queue groups identical friction shapes into one item with a count" into this node and deleted its file — Same mechanism: at ingest, friction events are keyed on tool name plus normalised error, and one entry per key carries the count and contributing sessions. Same parent, and both rest on whether one signature can collapse repeats without merging different refusals. Both bodies and their assumptions were read.
+
+## 2026-12-27 — correction: two of the three specs here once ran green, and neither is in the repository now
+
+The merge note above says `test/adapters/friction-signature.test.ts` was red on an absent file and was not re-checked. That is out of date. The Instrument Logs beneath this node record `friction-signature-clustering` green on 2026-08-17 and `friction-signature` green on 2026-09-02. So the "Red today" line in the first definition of done is out of date too.
+
+Neither spec is in the product repository's `test/adapters/`, no module in `src/adapters/` is named for a signature, and `ost_ingest_inbox` still captures one record per session. `transcript-rollup.test.ts` is not there either.
+
+**For a builder:** look for this work on an unmerged branch before writing it again. The wider count, 52 greens whose spec is missing, is on "A measured bar is only re-taken when a pass feels like it, so a fix reads as working long after it stopped".
