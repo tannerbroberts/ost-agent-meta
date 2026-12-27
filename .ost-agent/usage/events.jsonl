@@ -39114,3 +39114,24 @@
 {"ts":"2026-12-27T06:05:47.100Z","tool":"ost_next_work","ok":true,"ms":215,"surface":"mcp","argBytes":2,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1"}
 {"ts":"2026-12-27T06:05:57.908Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":1273,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-27T07:08:35.297Z","tool":"ost_ingest_inbox","ok":true,"ms":136,"surface":"mcp","argBytes":2,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:37.313Z","tool":"ost_next_work","ok":true,"ms":225,"surface":"mcp","argBytes":2,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:44.678Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":108,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:45.192Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":116,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:45.736Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":116,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:45.987Z","tool":"ost_next_work","ok":true,"ms":55,"surface":"mcp","argBytes":62,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:46.555Z","tool":"ost_next_work","ok":true,"ms":55,"surface":"mcp","argBytes":62,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:47.123Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:47.692Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:48.272Z","tool":"ost_next_work","ok":true,"ms":57,"surface":"mcp","argBytes":62,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:48.412Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":2,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:52.057Z","tool":"ost_read_tree","ok":true,"ms":85,"surface":"mcp","argBytes":113,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:52.664Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:52.749Z","tool":"ost_read_tree","ok":true,"ms":81,"surface":"mcp","argBytes":93,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:53.286Z","tool":"ost_read_tree","ok":true,"ms":87,"surface":"mcp","argBytes":103,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:53.817Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":114,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:08:54.132Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":98,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:09:05.577Z","tool":"ost_read_tree","ok":true,"ms":87,"surface":"mcp","argBytes":78,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:09:06.075Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":94,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:09:06.538Z","tool":"ost_read_tree","ok":true,"ms":89,"surface":"mcp","argBytes":59,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:09:06.779Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":70,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35"}
+{"ts":"2026-12-27T07:09:21.520Z","tool":"ost_merge_nodes","ok":true,"ms":112,"surface":"mcp","argBytes":2871,"session":"mcp-7c6de7d9-176b-44a2-8315-da301a22dc35","touched":["Work I already finished keeps coming back in the queue, so the pass can never say it is done.md","The pass never says it is done, so I can't tell when to stop paying for compute.md"]}

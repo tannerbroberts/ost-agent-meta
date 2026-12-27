@@ -12,6 +12,9 @@ authorship: machine
 [[Withhold deferred opportunities from the under-served count]]
 [[A flag I already judged false comes back every pass, because the clear is keyed to wording nothing told me to repeat]]
 [[I map evidence the way the method says — onto an existing node — and the queue counts it as untouched]]
+[[Every work bucket excludes nodes whose own frontmatter already says they are closed]]
+[[An opportunity counts as served when its subtree has solutions, not only its direct children]]
+[[A disposition record every bucket consults before it lists anything]]
 
 **The need.** When I finish a piece of work and record it as finished, the queue should stop asking me for it. Right now it does not, so every pass re-reads the same items, and the pass cannot reach `done` no matter how much real work gets done.
 
@@ -167,3 +170,24 @@ Four lines, per this node's convention. Only what is new: the 2026-08-31 entry c
 **Limits, and one of them matters.** The absence of the lane check inside `solutionsMissingInstruments` itself is **carried from the 2026-08-21 read, not re-confirmed today**: `src/eval/buildable.ts` is now 23,611 bytes and `ost_read_repo` truncates at roughly 20,000 characters — the cut lands in that function's own docstring, so the body is unreachable from this surface. What was re-confirmed is the sibling function's line and the missing spec file. The 67/381/67 split is computed from vault frontmatter and assumes no node carries both an instrument and a lane; spot checks found none, but it was not verified across all 515. Nothing was executed, no rung moved, no instrument set, no status changed, no node created.
 
 _Method: `Grep` over this vault's own frontmatter (`^type: AssumptionTest` 515, `^instrument:` 381, `^lane: humans-required` 67, the three permissive lanes 0); `ost_read_repo` full read of `src/eval/buildable.ts` (truncated) and a listing of `test/eval`; bucket total from this pass's own `ost_next_work`. Observed behaviour of this product's own code and stored nodes — grounds feasibility, silent on demand._
+
+### Merged from "Work a previous pass settled comes back on the next list, so I pay to re-decide it" — 2026-12-27
+
+Folded in from "Work a previous pass settled comes back on the next list, so I pay to re-decide it". Only what this node did not already say.
+
+**A wider statement of the need.** "Settled" is broader than "finished". It includes work a pass correctly *declined*. A decline written in prose is invisible to the counter: a solution with a recorded reason why no honest instrument exists looks the same as one nobody has opened. What is wanted is a state the counter can read, not another paragraph.
+
+**The bucket penalises the right action.** On 2026-08-06, creating one correctly labelled human-lane test took `solutionsMissingInstruments` from 64 to 65. Writing a bogus command would have shrunk it.
+
+**Census of declines.** Across two firings (2026-08-26 and 2026-08-28), 17 of the 25 shown solutions were read, chosen because they looked most mechanical. All 17 were correct declines.
+
+**A second mechanism besides `ost-agent dispose`.** `src/knowledge/suppressions.ts` (read in full 2026-08-28) suppresses the *demand* for an item while a machine-checkable condition holds, and revives it when the condition flips. Two of its condition kinds, `status-is` and `lane-unlabelled`, match causes recorded here. The sweep already reads it (`suppressedByCondition`). Two things were open at that date:
+- Whether an `ost-agent suppress` command exists. `src/cli/index.ts` was too large to read. Running `ost-agent suppress --help` settles it.
+- The module had no spec of its own in `test/knowledge/` or `test/cli/`. A spec should assert that: a prose condition is refused; a condition naming a title not on the tree evaluates false; a damaged ledger line suppresses nothing and is counted; and every item dropped is disclosed.
+
+**Not the same need as** "Evidence that fits no layer keeps coming back, so the pass never runs out of work". There, nothing on disk records the settlement. Here the fact is usually already on the node and the bucket does not read it.
+
+**Candidates now overlapping, for a human.** The merge brings three solutions under this node. "Every work bucket excludes nodes whose own frontmatter already says they are closed" covers what "Drop shipped solutions from the instrument queue" and "Withhold deferred opportunities from the under-served count" each do for one status. They were left separate because each has its own test and command.
+
+## History
+- 2026-12-27 merged "Work a previous pass settled comes back on the next list, so I pay to re-decide it" into this node and deleted its file — Same need, same source run (2026-08-06), same causes enumerated in both: shipped solutions, parent/category opportunities, and human-lane tests all re-listed by ost_next_work. No solution could serve one and not the other, so they fail Torres's distinctness test.

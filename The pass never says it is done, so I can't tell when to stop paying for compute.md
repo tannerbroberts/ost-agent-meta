@@ -13,7 +13,6 @@ authorship: machine
 [[Nothing tells an honest loop to stop, so it either idles or invents work]]
 [[My loop spends its time waiting for a check it cannot subscribe to]]
 [[Evidence that fits no layer keeps coming back, so the pass never runs out of work]]
-[[Work a previous pass settled comes back on the next list, so I pay to re-decide it]]
 [[Work I already finished keeps coming back in the queue, so the pass can never say it is done]]
 [[Near-identical evidence can only be discharged by giving each copy its own node]]
 [[Most of my backlog has never been read once, because every firing is shown the same alphabetical first 25]]
@@ -50,6 +49,7 @@ _Provenance: `.ost-agent/state/mapped.json` behaviour in this vault (confirmed i
 - 2026-08-05 unlinked "A Context node type for evidence that is true, useful, and not a customer need" — re-parented under "Evidence that fits no layer keeps coming back, so the pass never runs out of work" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Idle down when a pass produces commentary instead of structure" — re-parented under "Evidence that fits no layer keeps coming back, so the pass never runs out of work" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Let a pass mark evidence acknowledged, with a reason, without inventing an opportunity" — re-parented under "Evidence that fits no layer keeps coming back, so the pass never runs out of work" — this solution answers that need, not the categories beside it
+- 2026-12-27 link "Work a previous pass settled comes back on the next list, so I pay to re-decide it" repointed to "Work I already finished keeps coming back in the queue, so the pass can never say it is done" — that node was merged away
 
 ## Two more mechanisms, observed live (2026-07-25, twenty-passes run)
 
