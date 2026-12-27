@@ -39557,3 +39557,4 @@
 {"ts":"2026-12-27T21:58:32.731Z","tool":"ost_read_repo","ok":true,"ms":2,"surface":"mcp","argBytes":54,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7"}
 {"ts":"2026-12-27T21:58:32.818Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":105,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7"}
 {"ts":"2026-12-27T21:58:52.335Z","tool":"ost_edit_node","ok":true,"ms":32,"surface":"mcp","argBytes":3425,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7","touched":["A retraction append that supersedes an earlier node, which every reader and gate honours.md"]}
+{"ts":"2026-12-27T21:59:00.080Z","tool":"ost_edit_node","ok":true,"ms":25,"surface":"mcp","argBytes":3529,"session":"mcp-5573a70c-933e-491d-a26f-1006b8a1e3e7","touched":["Every regretted write becomes a new pre-write invariant, so the class cannot recur.md"]}
