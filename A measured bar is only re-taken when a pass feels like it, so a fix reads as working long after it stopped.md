@@ -3,6 +3,7 @@ type: Opportunity
 source: 'TRANSCRIPT:90d8aeae-192e-4adf-9dd5-746832e3753e'
 created: '2026-08-22'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[Check each newly ingested record against the bars its own class names, at ingest rather than at review]]
@@ -28,3 +29,39 @@ I did the hard part. I fixed a bar before the fix shipped ("at most one denial p
 This is the agent's own usage of this product. It grounds usability and feasibility. **It is not evidence that anyone outside this building wants this**, and one instance is one instance — that the same shape holds for the other four censuses on that node is an inspection of the same vault by the same agent, not independent corroboration.
 
 ⚠️ Unvalidated. Distilled by an unattended sweep, 2026-08-21.
+
+## 2026-12-27 — 52 of the 267 tests counted "observed green" name a spec that is not in the repository
+
+**The instance.** The rollup reports 267 tests observed green. Each rests on a dated line in the test's Instrument Log. This firing compared the spec path in all 267 lines with the contents of the product repository's `test/` directories. **215 are there. 52 (19%) are not.** Their greens are dated 2026-08-04 to 2026-09-07, and nothing in the count shows that they can no longer be re-run.
+
+This is this node's need in its plainest form: the reading was honest when taken, its subject went away, and the number still reads as current.
+
+**The 52, by directory under `test/` (each ends `.test.ts`):**
+
+- `adapters/`: fleet-inbox-provenance, friction-recovery-rule, friction-signature, friction-signature-clustering, get-only-client
+- `cli/`: chart-cost-estimate
+- `config/`: toolless-preflight
+- `eval/`: incremental-parse, riskiest-assumption-judge
+- `git/`: conflict-mechanicality-census, dead-end-scan
+- `guards/`: stored-probes-still-agree
+- `knowledge/`: safe-form-coverage, versioned-rule-cost
+- `loop/`: attempt-ledger-repeat-rate, blocked-run-independent-work, blocker-mining-replay, blocking-wait-refusal-parity, dry-run-no-writes, free-text-answer-parsing, question-banking
+- `mcp/`: echo-written-line, edit-node-preserves-unsupplied-sections, status-answer-faithfulness, sweep-delta-consistency, sweep-version-and-delta
+- `ost/`: branch-provenance-warning, contribution-estimate, disconfirmer-ordering, factor-table-no-composite, frontier-unblocking-order, grandfathered-backlog-replay, instrument-queue-excludes-shipped, milestone-under-outcome, next-work-instrument-visibility, next-work-rollup-count, sweep-version-cost
+- `product/`: offline-trial-pass
+- `runner/`: fs-event-classification, non-interactive-honoured, scaffold-manifest-coverage, verdict-leaves-spec, write-intent-preflight-false-stop
+- `security/`: refusal-redaction
+- `telemetry/`: gate-condition-comparability, gate-signal-density, raw-event-question-coverage, rung-suggestion-reflex, transcript-trace-parity
+- `web/`: outside-in-candidate-provenance, public-movable-assumptions, research-loop-provenance
+
+**A missing spec does not say whether the behaviour is missing.** Two were checked, and they differ:
+- `git/dead-end-scan`: a build session recorded writing `src/git/dead-end-scan.ts` (`TRANSCRIPT:21d3b726-1bba-4a35-be4a-918bc3452b5c`). That module is not in `src/git/` either.
+- `ost/instrument-queue-excludes-shipped`: the behaviour is live, pinned by a different spec, `test/ost/shipped-status-audit.test.ts`.
+
+**The cause is not known.** Three candidates: built on a branch that never merged (the shape held by "A build that is finished and waiting in an open PR is picked as a target again, because selection reads only the tree"), merged and later removed or renamed, or this checkout is not on the main branch. It does not look like routine clean-up of unused code: `test/release/module-reachability.test.ts` keeps parked modules on a register, with their specs.
+
+**What would settle it, for a human with git:** in the product repository, `git log --all --oneline -- test/git/dead-end-scan.test.ts`, then the same for the other 51. A commit that is only on a side branch means finished work is waiting to be merged.
+
+**Why it matters.** A solution whose instrument went green can stop being offered as work to build. If its code never reached the main branch, it is neither shipped nor queued. Whether selection behaves that way was not checked.
+
+**Limits.** Compared by path against directory listings read through `ost_read_repo`, by eye and not by a script, so the count could be off by one or two. Which branch the checkout is on cannot be seen from this surface. No spec was run, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
