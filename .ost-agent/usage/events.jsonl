@@ -39111,3 +39111,5 @@
 {"ts":"2026-12-27T06:05:37.729Z","tool":"ost_link_nodes","ok":true,"ms":86,"surface":"mcp","argBytes":179,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1","touched":["When a wait gives up, I can't tell whether it was nearly there or never going to happen.md"]}
 {"ts":"2026-12-27T06:05:43.322Z","tool":"ost_append_to_node","ok":true,"ms":26,"surface":"mcp","argBytes":2519,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-27T06:05:43.767Z","tool":"ost_ingest_inbox","ok":true,"ms":21,"surface":"mcp","argBytes":2,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1"}
+{"ts":"2026-12-27T06:05:47.100Z","tool":"ost_next_work","ok":true,"ms":215,"surface":"mcp","argBytes":2,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1"}
+{"ts":"2026-12-27T06:05:57.908Z","tool":"ost_append_to_node","ok":true,"ms":24,"surface":"mcp","argBytes":1273,"session":"mcp-2ce54b62-f7b4-4d65-a58b-4eaf5d9dfac1","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}

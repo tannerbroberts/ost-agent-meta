@@ -211,3 +211,13 @@ This firing followed yesterday's suggestion to compare similar opportunity title
 **Pairs matched by title only, bodies not compared:** "Work a previous pass settled comes back on the next list, so I pay to re-decide it" with "Work I already finished keeps coming back in the queue, so the pass can never say it is done"; and "I write a valid pattern and the tool rejects it, because it speaks a narrower regex than the one I know" with "A string I meant literally is read as syntax, so the command fails instead of searching".
 
 **The queue itself.** 2660, still about 23 a day. Thirteen listed records were read and none held a new need. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (same firing) — merging duplicates puts evidence back in the queue
+
+After the three merges above, the queue went from 2660 to 2662 while ingest captured nothing. The two extra records are `TRANSCRIPT:470cb94a-d709-43b1-85aa-dedd917ac866` and `TRANSCRIPT:2a686fb9-1bf7-4f01-b2f9-b66c8aea20ef`. Each was the `source:` of a merged node and of no other node, so deleting that node's file un-mapped it, although the surviving node cites both in prose. The third merged node's record, `748498c4`, is still the `source:` of six other nodes and did not return.
+
+So the queue penalises merging as well as corroborating: minting a node drains a record, and folding a duplicate away can restore it. "Give a node a structured list of the sources it rests on, and a tool call to add one" would need `ost_merge_nodes` to carry the merged node's source across.
+
+**Correction to the section above.** It says thirteen listed records were read. It was twelve from the listed page, plus the one this firing captured.
+
+**Limits.** The cause is inferred from the matching count and a Grep of `source:` fields. The merge code was not read.
