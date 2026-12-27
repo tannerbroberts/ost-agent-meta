@@ -309,3 +309,13 @@ All seven bodies were read.
 Other nodes still name the two merged titles in plain text; read them as the survivors.
 
 Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (ninth firing) — what paid: solutions that say "Red today" while their test's log says green
+
+**Compared and kept apart, bodies read:** "A rule change lands on finished work, and nothing carries that work across" with "An upgrade changed what counts as done, so finished work silently reopened" (applying new rules forward only fixes the first; reading the old ledger as a fallback fixes only the second); and "The loop's highlights never reach me unless I go digging" with "Nothing brings the tree's state to me, so staying current means going and reading it" (announcing a flip serves the first; answering questions about the tree serves only the second).
+
+**What paid.** Two solutions told a builder their command was red when its Instrument Log had read green for months: "A retraction append that supersedes an earlier node, which every reader and gate honours" and "Every regretted write becomes a new pre-write invariant, so the class cannot recur". Both were corrected. **For the next firing:** 267 tests have been observed green, so more solutions probably carry the same stale line. Search solution bodies for "red today", then read each test's log and its spec.
+
+**The queue.** 2679. This firing's captured record, `TRANSCRIPT:bfb55589-c5bd-4c39-be29-36bd67638483`, is 43 `retry` events; the 25 it shows are the previous firing's reads. No need the tree lacks.
+
+Unverified by design (`ost_check` is withheld on this surface).
