@@ -3,6 +3,7 @@ type: Solution
 source: 'USAGE:2026-08-05'
 created: '2026-08-06'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[Excluding shipped solutions removes items that are genuinely done, not items being dodged]]
@@ -38,3 +39,9 @@ The 2026-08-06 sweep then ran the experiment directly. It promoted "Post-session
 So the queue's membership test does not consult `status`, and one promotion is enough to show it. Five solutions are now known to be in this state: the four from 2026-08-05 and this one.
 
 **What this does not settle.** Only that the exclusion is absent, which was never really in doubt once the four recurred — it is now observed rather than inferred. Whether the exclusion is the *right* fix is what this node's assumption test is for, and its safety edge is untouched: `status: shipped` is agent-settable, and this very entry is an agent promoting a solution and then citing the promotion. A human should check that the transcript harvester really is built before treating this as clean evidence.
+
+## 2026-12-27 — the exclusion has since shipped
+
+The section above records that the queue ignored `status` on 2026-08-06. It now reads it. `test/ost/shipped-status-audit.test.ts` (read in full, not run; logged green on 2026-08-11) requires that a shipped solution leaves the queue only when its `## History` gives a reason, and that every file a trusted node names exists. That covers the "no gate behind it" risk under "Where it fails".
+
+**For a human:** whether this node should be marked `shipped`.
