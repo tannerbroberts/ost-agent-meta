@@ -319,3 +319,9 @@ Unverified by design (`ost_check` is withheld on this surface).
 **The queue.** 2679. This firing's captured record, `TRANSCRIPT:bfb55589-c5bd-4c39-be29-36bd67638483`, is 43 `retry` events; the 25 it shows are the previous firing's reads. No need the tree lacks.
 
 Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (ninth firing, correction) — do not work through the "red today" lines one by one
+
+The section above suggests that the next firing search solution bodies for "red today" and fix them. Ignore that. The search returns 168 solution files, and each fix needs its spec read. The count, 17 known cases and two ways to stop it at the source are on "The tree never revisits itself, so old nodes rot and tried things get tried again". Correct one only if you are already reading that solution and its spec.
+
+Unverified by design (`ost_check` is withheld on this surface).
