@@ -232,3 +232,15 @@ So the queue penalises merging as well as corroborating: minting a node drains a
 **Still a human's call:** which survives of this node and "Evidence that only confirms a need I already recorded still arrives as work I have to clear".
 
 Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 (third firing) — the open merge question above now names a different node
+
+"Evidence that only confirms a need I already recorded still arrives as work I have to clear" no longer exists. It was merged into "Every session leaves an evidence record that restates a need the tree already holds", its sibling at the same `observed` rung, along with "Near-identical evidence can only be discharged by giving each copy its own node".
+
+**Still a human's call:** whether this node and "Every session leaves an evidence record that restates a need the tree already holds" are one need. The objection recorded above still applies: that node rests on `observed` and this one on `assertion`, and each holds guidance that firings look for.
+
+**For a firing that merges across categories:** `ost_merge_nodes` repoints the merged node's parent edge at the survivor, which leaves the survivor with two parents. Detach the extra edge afterwards, then re-run `ost_next_work`.
+
+**Compared and kept apart:** "A scheduled run finds out its tools are missing only after it has started" (tools absent) and "The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time" (tools present but denied). Deriving the allowlist fixes only the second; falling back to the command line fixes only the first.
+
+Unverified by design (`ost_check` is withheld on this surface).
