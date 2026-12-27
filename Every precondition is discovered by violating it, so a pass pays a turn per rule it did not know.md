@@ -11,7 +11,6 @@ authorship: machine
 [[The surface satisfies a precondition it could have satisfied itself]]
 [[Every response that can be refused for size states its size first]]
 [[A call with several defects is refused one defect at a time, so I pay a turn per objection]]
-[[Publish the preconditions of every call so they can be checked before it is made]]
 [[The refusal states the value that would have worked, not just the one that did not]]
 [[A cheap validating call the caller may make before committing to the real one]]
 
@@ -95,3 +94,4 @@ The three 2026-08-02 failures shown in that trace, and the one on 2026-08-19, we
 
 ## History
 - 2026-12-27 merged "Two thirds of my calls failed, and each one only told me after I made it" into this node and deleted its file — Same need: a rule or fact the caller could have known is communicated only by the refusal. Same parent, overlapping cited sessions and refusals (read-before-write, unparseable Read JSON, ScheduleWakeup without prompt), and each held a solution that publishes the preconditions before the first call. The survivor rests on observed, the merged node on assertion.
+- 2026-12-27 link "Publish the preconditions of every call so they can be checked before it is made" repointed to "A preflight manifest states every tool precondition before the pass composes its first call" — that node was merged away
