@@ -14,7 +14,6 @@ authorship: machine
 [[I run git in a folder that was never initialised, and exit 128 is how I learn it]]
 [[I compose a hundred and seventy lines before the surface tells me it does not accept that dialect]]
 [[Nothing declares what I have to work with, so every plan is built on a guess]]
-[[Commands are composed against a repo layout nobody checked, so the first thing that runs is a path that isn't there]]
 [[The agent's repo sight fails mid-pass, because nothing checked the product path before it was needed]]
 [[Every precondition is discovered by violating it, so a pass pays a turn per rule it did not know]]
 [[A string I meant literally is read as syntax, so the command fails instead of searching]]
@@ -45,6 +44,7 @@ Evidence: founder statement in conversation, 2026-07-25.
 - 2026-08-05 unlinked "A declared resource manifest the planner must cite before it ranks anything" — re-parented under "Nothing declares what I have to work with, so every plan is built on a guess" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Constraint profile mined from what actually blocked the loop" — re-parented under "Nothing declares what I have to work with, so every plan is built on a guess" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Expiring resource questions asked at a fixed cadence" — re-parented under "Nothing declares what I have to work with, so every plan is built on a guess" — this solution answers that need, not the categories beside it
+- 2026-12-27 unlinked "Commands are composed against a repo layout nobody checked, so the first thing that runs is a path that isn't there" — Detached ahead of folding it into its sibling "I probe for files that were never there, because nothing hands me the layout of the workspace I am in", which makes the same claim. Detaching first keeps a single edge from this parent.
 
 ## Corroboration — session 0d27cebf (2026-08-02)
 
