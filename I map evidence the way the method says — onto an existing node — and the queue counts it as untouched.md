@@ -195,3 +195,19 @@ The 2026-12-25 section left Grep, Edit, Write and Bash errors out. This firing l
 **What did pay.** Searching node bodies for the `await` line showed two Opportunities making the same claim under different categories. They were merged into "When a wait gives up, I can't tell whether it was nearly there or never going to happen". The sweep had reported no hygiene issues. Comparing similar titles across categories may be a better use of a firing than sampling this queue again.
 
 **Limits.** The listing was capped and covers roughly the first fifth of the id range, so it is not a full census. Grep errors were not sampled. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` is withheld on this surface).
+
+## 2026-12-27 — for the next firing: compare titles, not queue records
+
+This firing followed yesterday's suggestion to compare similar opportunity titles across the tree, and merged three duplicates the sweep had not flagged (`hygieneIssues` was empty):
+
+- "Commands are composed against a repo layout nobody checked, so the first thing that runs is a path that isn't there" into "I probe for files that were never there, because nothing hands me the layout of the workspace I am in"
+- "The same blocked call comes back next session, because a correction only lives as long as the session it was given in" into "The same refusal is rediscovered every session, because nothing carries the lesson forward"
+- "My bounded wait gives up before the job it is watching finishes, so the run stalls on work that was still healthy" into "The wait stops at its own default while the call I made still had time left"
+
+**Compared and left alone.** "A build that is finished and waiting in an open PR is picked as a target again, because selection reads only the tree" is a real subset of its parent. "A second process is editing the same files, and a failed string match is the only notification" already hangs beneath the stale-read node.
+
+**Not settled, and it concerns this node.** "Evidence that only confirms a need I already recorded still arrives as work I have to clear" looks like the same claim as this one, and each has a candidate for filing a record as corroboration. It was not merged: that node rests on `observed` and this one on `assertion`, so folding it in here would lose the higher rung, and folding this one in there would move the standing measurement every firing looks for. Which should survive is a human's call.
+
+**Pairs matched by title only, bodies not compared:** "Work a previous pass settled comes back on the next list, so I pay to re-decide it" with "Work I already finished keeps coming back in the queue, so the pass can never say it is done"; and "I write a valid pattern and the tool rejects it, because it speaks a narrower regex than the one I know" with "A string I meant literally is read as syntax, so the command fails instead of searching".
+
+**The queue itself.** 2660, still about 23 a day. Thirteen listed records were read and none held a new need. Unverified by design (`ost_check` is withheld on this surface).
