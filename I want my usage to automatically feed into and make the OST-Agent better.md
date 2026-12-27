@@ -12,7 +12,6 @@ evidence: assertion
 [[What I actually do with the tool is never recorded, so improving it runs on memory]]
 [[Every self-observation channel names which of its sources each item came from]]
 [[Every session leaves an evidence record that restates a need the tree already holds]]
-[[Evidence that only confirms a need I already recorded still arrives as work I have to clear]]
 [[I can't tell real friction from the loop doing exactly what I told it to do]]
 [[The evidence queue counts records, not distinct problems, so I cannot tell whether 464 items is 464 needs or five repeating]]
 [[A command whose non-zero exit was the answer I wanted is filed as something that went wrong]]
@@ -34,3 +33,4 @@ evidence: assertion
 - 2026-08-05 unlinked "Mechanical tool-invocation trace with daily evidence rollup" — re-parented under "What I actually do with the tool is never recorded, so improving it runs on memory" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Trace-vs-narrative reconciler that files disagreements as friction" — re-parented under "What I actually do with the tool is never recorded, so improving it runs on memory" — this solution answers that need, not the categories beside it
 - 2026-08-05 unlinked "Adopt session transcripts as the trace source instead of new instrumentation" — re-parented under "What I actually do with the tool is never recorded, so improving it runs on memory" — this solution answers that need, not the categories beside it
+- 2026-12-27 link "Evidence that only confirms a need I already recorded still arrives as work I have to clear" repointed to "Every session leaves an evidence record that restates a need the tree already holds" — that node was merged away
