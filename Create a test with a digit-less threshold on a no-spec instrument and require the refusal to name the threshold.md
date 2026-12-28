@@ -20,10 +20,4 @@ sight: grounded
 **What it does not settle.** Whether a better-worded refusal changes what an unattended session does with it — a session that does not read past the first line is unhelped — and nothing about the sibling candidates, which remove or relocate the check rather than rewording it.
 
 ## Instrument Log
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured
+- 2026-08-20 **no-spec** (exit none) `npx vitest run test/security/create-node-refusal-names-field.test.ts` — test/security/create-node-refusal-names-field.test.ts does not exist — no spec was collected, so nothing was measured [repeated 6 more time(s) through 2026-08-21]

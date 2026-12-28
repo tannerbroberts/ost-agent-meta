@@ -23,21 +23,4 @@ sight: grounded
 **What a green does NOT settle.** That the matcher works on these two pairs says nothing about a convention-free future branch name, nothing about whether the operator wants selection consulting the forge at all, and nothing about the stranding risk of an abandoned open branch. Feasibility of resolution only.
 
 ## Instrument Log
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured
+- 2026-08-20 **no-spec** (exit none) `npx vitest run test/loop/branch-name-resolves-target.test.ts` — test/loop/branch-name-resolves-target.test.ts does not exist — no spec was collected, so nothing was measured [repeated 17 more time(s) through 2026-08-22]

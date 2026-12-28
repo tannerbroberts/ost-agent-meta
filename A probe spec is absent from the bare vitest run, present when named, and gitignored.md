@@ -29,28 +29,4 @@ sight: grounded
 **What a green does NOT settle.** Whether a probe dressed as a spec gets committed as one by a session that forgot it was throwaway (habit, observed over firings); whether the argv gate survives the next vitest major (a future red, not today's); and whether anyone wanted the lost turn back (desirability).
 
 ## Instrument Log
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured
+- 2026-08-21 **no-spec** (exit none) `npx vitest run test/config/probe-spec-by-name-only.test.ts` — test/config/probe-spec-by-name-only.test.ts does not exist — no spec was collected, so nothing was measured [repeated 24 more time(s) through 2026-08-22]

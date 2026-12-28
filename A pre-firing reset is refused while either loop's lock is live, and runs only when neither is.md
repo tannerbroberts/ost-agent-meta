@@ -32,26 +32,4 @@ So at any moment the build loop and the discovery loop may both be running again
 ⚠️ Proposed only — the agent does not run tests or record results.
 
 ## Instrument Log
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured
+- 2026-08-22 **no-spec** (exit none) `npx vitest run test/loop/pre-firing-reset-safety.test.ts` — test/loop/pre-firing-reset-safety.test.ts does not exist — no spec was collected, so nothing was measured [repeated 22 more time(s) through 2026-08-23]
