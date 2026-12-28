@@ -39799,3 +39799,5 @@
 {"ts":"2026-12-28T11:39:36.912Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":77,"session":"mcp-d0a13f42-5a4e-4637-90fe-8b6852395796"}
 {"ts":"2026-12-28T11:39:49.634Z","tool":"ost_append_to_node","ok":true,"ms":28,"surface":"mcp","argBytes":2493,"session":"mcp-d0a13f42-5a4e-4637-90fe-8b6852395796","touched":["A caller reads a tool's stated dialect before composing against it.md"]}
 {"ts":"2026-12-28T11:39:50.067Z","tool":"ost_ingest_inbox","ok":true,"ms":20,"surface":"mcp","argBytes":2,"session":"mcp-d0a13f42-5a4e-4637-90fe-8b6852395796"}
+{"ts":"2026-12-28T11:39:52.536Z","tool":"ost_next_work","ok":true,"ms":213,"surface":"mcp","argBytes":2,"session":"mcp-d0a13f42-5a4e-4637-90fe-8b6852395796"}
+{"ts":"2026-12-28T12:42:34.077Z","tool":"ost_ingest_inbox","ok":true,"ms":125,"surface":"mcp","argBytes":2,"session":"mcp-037e7d86-ba00-4f2b-bf0c-162a461c8e4b"}
