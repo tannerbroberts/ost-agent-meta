@@ -39585,3 +39585,5 @@
 {"ts":"2026-12-27T23:02:56.695Z","tool":"ost_read_tree","ok":true,"ms":88,"surface":"mcp","argBytes":94,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
 {"ts":"2026-12-27T23:03:42.158Z","tool":"ost_edit_node","ok":true,"ms":31,"surface":"mcp","argBytes":18665,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-27T23:03:44.741Z","tool":"ost_ingest_inbox","ok":true,"ms":23,"surface":"mcp","argBytes":2,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-27T23:03:45.200Z","tool":"ost_next_work","ok":true,"ms":209,"surface":"mcp","argBytes":2,"session":"mcp-4fe2ad33-e67f-4ea4-8c98-a8ab5a9470fa"}
+{"ts":"2026-12-28T00:06:23.756Z","tool":"ost_ingest_inbox","ok":true,"ms":130,"surface":"mcp","argBytes":2,"session":"mcp-0bf0921e-72ac-45e0-8e46-6f5613e02a9c"}
