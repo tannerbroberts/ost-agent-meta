@@ -26,42 +26,4 @@ authorship: machine
 **Category:** feasibility, probing a potential-harm boundary.
 
 ## Instrument Log
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-23 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-24 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-24 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-25 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-26 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-26 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-26 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-27 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-27 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-27 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-27 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-27 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured
+- 2026-08-22 **no-spec** (exit none) `npx vitest run test/security/prompt-policy-near-miss.test.ts` — test/security/prompt-policy-near-miss.test.ts does not exist — no spec was collected, so nothing was measured [repeated 38 more time(s) through 2026-08-27]
