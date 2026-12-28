@@ -39709,3 +39709,21 @@
 {"ts":"2026-12-28T06:24:16.981Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":116,"session":"mcp-0406e786-bdb9-4d77-8262-b6b47cf9d790"}
 {"ts":"2026-12-28T06:24:17.210Z","tool":"ost_read_tree","ok":true,"ms":79,"surface":"mcp","argBytes":94,"session":"mcp-0406e786-bdb9-4d77-8262-b6b47cf9d790"}
 {"ts":"2026-12-28T07:26:57.544Z","tool":"ost_ingest_inbox","ok":true,"ms":130,"surface":"mcp","argBytes":2,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:26:59.404Z","tool":"ost_next_work","ok":true,"ms":226,"surface":"mcp","argBytes":2,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:02.292Z","tool":"ost_next_work","ok":false,"ms":64,"surface":"mcp","argBytes":68,"err":"no evidence record carries that id. Ids are exact and come from this tool's own sweep — call ost_next_work with no arguments and use an `id` from `unmappedEvidence` verbatim. A record that has already been mapped is not listed there; it is cited by the node that mapped it.","session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:05.221Z","tool":"ost_read_tree","ok":true,"ms":90,"surface":"mcp","argBytes":108,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:05.647Z","tool":"ost_read_tree","ok":true,"ms":84,"surface":"mcp","argBytes":80,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:06.225Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:06.806Z","tool":"ost_next_work","ok":true,"ms":53,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:07.372Z","tool":"ost_next_work","ok":true,"ms":57,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:07.908Z","tool":"ost_next_work","ok":true,"ms":55,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:08.473Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:09.047Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:09.688Z","tool":"ost_next_work","ok":true,"ms":62,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:10.197Z","tool":"ost_next_work","ok":true,"ms":62,"surface":"mcp","argBytes":62,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:10.676Z","tool":"ost_read_tree","ok":true,"ms":88,"surface":"mcp","argBytes":116,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:10.845Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":2,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:15.127Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":32,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:18.780Z","tool":"ost_read_tree","ok":true,"ms":87,"surface":"mcp","argBytes":94,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T07:27:23.104Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-6b694d43-6d07-4581-a67b-45b52df295e7"}
+{"ts":"2026-12-28T08:30:00.801Z","tool":"ost_ingest_inbox","ok":true,"ms":127,"surface":"mcp","argBytes":2,"session":"mcp-7636bc0d-1aaa-4cfc-a785-8239b9b9ca81"}
