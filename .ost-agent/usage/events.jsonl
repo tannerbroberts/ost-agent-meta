@@ -40244,3 +40244,4 @@
 {"ts":"2026-12-29T11:52:28.643Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":94,"session":"mcp-0884f4f6-517b-4eb4-b539-9afbc87b76f6"}
 {"ts":"2026-12-29T11:52:28.805Z","tool":"ost_read_tree","ok":true,"ms":78,"surface":"mcp","argBytes":116,"session":"mcp-0884f4f6-517b-4eb4-b539-9afbc87b76f6"}
 {"ts":"2026-12-29T11:52:32.371Z","tool":"ost_ingest_inbox","ok":true,"ms":27,"surface":"mcp","argBytes":2,"session":"mcp-0884f4f6-517b-4eb4-b539-9afbc87b76f6"}
+{"ts":"2026-12-29T12:55:07.765Z","tool":"ost_ingest_inbox","ok":true,"ms":128,"surface":"mcp","argBytes":2,"session":"mcp-4728b86f-f993-49b1-9040-f5eb9601e20e"}
