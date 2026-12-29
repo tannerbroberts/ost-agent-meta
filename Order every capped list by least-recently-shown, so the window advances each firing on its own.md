@@ -29,3 +29,11 @@ npx vitest run test/mcp/window-advances-per-firing.test.ts
 ```
 
 Bar: at least 20 of the 25 members on the second call are absent from the first, stamped per firing rather than per call. The command is a no-spec red — the spec has to be written before it can fail on an assertion — because the instrument grammar rejects a `-t` selector as shell punctuation and so cannot name an assertion inside an existing file. The test node carries that account in full.
+
+## 2026-12-28: this candidate as written misses the queue that needs it most
+
+The cheapest form above changes the sort in `src/mcp/next-work.ts`. The build loop's verification queue is also capped and also frozen, but it is ordered by `testsAwaitingVerification` in `src/eval/buildable.ts` and cut at eight by `examples/automation/build-pass.sh`. Changing the sweep alone would leave it stuck.
+
+That queue may be the easier half. Each run already writes a dated Instrument Log line, so "least recently observed" can be read from the node with no new sidecar field. The weakness this candidate admits, that being shown is not being read, does not apply either, because there the item is actually run.
+
+Whether to widen this candidate or treat the verification queue separately is a human's call. The definition of done above covers only the sweep. The evidence is on the parent opportunity, "Most of my backlog has never been read once, because every firing is shown the same alphabetical first 25", dated 2026-12-28. `ost_check` is withheld here, so this write is unverified.
