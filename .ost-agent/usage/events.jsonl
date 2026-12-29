@@ -40030,3 +40030,4 @@
 {"ts":"2026-12-29T01:19:49.487Z","tool":"ost_read_tree","ok":true,"ms":80,"surface":"mcp","argBytes":93,"session":"mcp-dc370023-7862-4a68-81bb-6cdc6f6f4114"}
 {"ts":"2026-12-29T01:19:52.369Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-dc370023-7862-4a68-81bb-6cdc6f6f4114"}
 {"ts":"2026-12-29T01:19:52.456Z","tool":"ost_ingest_inbox","ok":true,"ms":21,"surface":"mcp","argBytes":2,"session":"mcp-dc370023-7862-4a68-81bb-6cdc6f6f4114"}
+{"ts":"2026-12-29T02:22:30.568Z","tool":"ost_ingest_inbox","ok":true,"ms":125,"surface":"mcp","argBytes":2,"session":"mcp-be7ebdc3-c43f-47bc-9af5-db27d4698899"}
