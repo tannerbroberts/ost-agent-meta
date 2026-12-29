@@ -40261,3 +40261,4 @@
 {"ts":"2026-12-29T12:55:25.293Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":116,"session":"mcp-4728b86f-f993-49b1-9040-f5eb9601e20e"}
 {"ts":"2026-12-29T12:55:29.832Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-4728b86f-f993-49b1-9040-f5eb9601e20e"}
 {"ts":"2026-12-29T12:55:29.918Z","tool":"ost_ingest_inbox","ok":true,"ms":22,"surface":"mcp","argBytes":2,"session":"mcp-4728b86f-f993-49b1-9040-f5eb9601e20e"}
+{"ts":"2026-12-29T13:58:05.675Z","tool":"ost_ingest_inbox","ok":true,"ms":131,"surface":"mcp","argBytes":2,"session":"mcp-39c5e36e-806f-455f-bcbc-4b305837d1a2"}
