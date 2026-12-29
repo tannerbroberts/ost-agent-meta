@@ -206,3 +206,30 @@ _Nothing was executed, no rung moved and no node was created. This write is unve
 
 ## Issues
 - 2026-11-01 2026-11-01 unattended sweep. The seven "mapping TRANSCRIPT:… No new count" sections since 2026-10-22 do not map the records they name. A note on "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not" (2026-10-18, from a read of `src/processes/tree.ts`) records the rule: evidence counts as mapped only when a node cites its id as its `source`. A mention in the body does not count. That fits what this sweep sees: `unmappedEvidence` is 1437, and the head record `004a28b8` is still listed. So writing another section here takes nothing off the queue. This firing repeated the treadmill again (the held opportunity, `004a28b8`, `030e5db3`, Route) and, as the 2026-10-29 question asks, added no section. Only a human can actually clear these records, with `ost-agent dispose --kind evidence` or `evidence.ageOutDays`.
+
+## 2026-12-28: the build loop has the same frozen window, eight wide, and 86 instrumented tests have never been run
+
+This is a new queue, not another count of the sweep's lists. Those lists only decide what a pass reads. This one decides which tests the machine ever checks.
+
+**What was observed.** Between 2026-09-10 and today, every line added to any `## Instrument Log` in this vault went to one of nine tests. That is 20,960 lines. Since 2026-10-02 it has been the same eight tests, the first eight pending ones by title, from "A blind set-instrument call is refused, while a sighted one on the same vault still writes" to "A configured evidence window selects from the whole unmapped set and reports the windowed and full totals apart". Today each of the eight gained 24 identical `no-spec` lines.
+
+**Why it never moves, read in source.**
+- `examples/automation/build-pass.sh` takes `buildable --pending` from the top and stops after `VERIFY_CAP` tests (default 8).
+- `testsAwaitingVerification` in `src/eval/buildable.ts` drops a test only once it has been observed red or green. A `no-spec` run is neither, so the test stays pending and keeps its place.
+- Eight unwritten specs at the front therefore use the whole allowance every hour.
+
+**The window recedes here too.** "A confined search returns nothing from outside the configured repos, the sidecar, or a redacted line" held the eighth slot until 2026-10-02. "A configured evidence window…" sorts just before it, took the slot, and the older test has not been checked since.
+
+**What it costs.**
+- 389 nodes carry an `instrument:` field and 303 have an Instrument Log. The other **86 have never been run once**.
+- If somebody writes the spec for a test behind the first eight, this preflight will not notice. No red is recorded, so no build permit follows.
+- No red or green has been recorded on any test since 2026-09-07.
+- The log is now 24,710 `no-spec` lines, up from 3,388 on 2026-09-07. One test's file is 684KB.
+
+**What it changes about the ranking above.** Earlier sections rank rotation as worth little for evidence and most for the instrument bucket. This queue is a stronger case than either: the hidden entries are distinct, and being hidden stops a mechanical check from happening at all.
+
+**For a human: two small repairs, not chosen here.** Order pending tests by least recently observed, or skip the cap for tests whose spec file is absent. The second looks cheap, because `runInstrument` is described elsewhere on this tree as answering that case without starting the runner. Recording `no-spec` only when it changes would stop the log growth, but would not free the window.
+
+**Limits.** The script and function were read, not run. `buildable --pending` was not called, so the full pending count is unknown. The copy of the script the operator actually runs may differ from the one in the repository, though the commits recording "8 observation(s)" match it. Most of the 86 appear to name specs nobody has written, so little finished work is likely being missed today. At least three name `test/product/repo.test.ts`, which exists. The lack of recent greens may also have other causes, such as nothing being built. No instrument, lane, rung or status changed. `ost_check` is withheld here, so this write is unverified.
+
+_Method: greps over this vault's Instrument Log lines and frontmatter, and `ost_read_repo` reads of the two files named. Observed behaviour of this product's own loop; it grounds usability, not demand._
