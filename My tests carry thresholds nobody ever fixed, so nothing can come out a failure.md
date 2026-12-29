@@ -208,3 +208,11 @@ Four lines, per this node's convention. Only what is new, and it closes a named 
 **Not acted on.** No instrument was set, no threshold changed, no lane set, no rung moved, no status changed, no node created. The missing `ost_set_threshold` sibling, the three-readers-of-`thresholdKindOf` disagreement, and the open ask about whether that omission is deliberate all stand unchanged.
 
 _Method: first-party `ost_read_repo` of `test/fixtures/instrument-red-now/PROVENANCE.md` in full and a listing of that directory, plus `src/ost/instrument.ts` and `src/knowledge/instruments.ts` in full. Read off the source and the recorded captures; nothing executed. Grounds feasibility only; rung unchanged at the floor._
+
+## 2026-12-28: correction to "waiting, not dead"
+
+The 2026-08-23 section says a `no-spec` test "is re-run every pass" and that "nothing is lost", because the next verify files a genuine red once somebody writes the spec. That holds only for the first eight pending tests by title. The build loop stops after eight (`VERIFY_CAP` in `examples/automation/build-pass.sh`), and `no-spec` tests never leave the queue, so the same eight have been re-run every firing since 2026-10-02. 86 instrumented tests have never been run at all.
+
+So a spec written for a test further back would not get its red recorded by that preflight, and no permit would follow. The evidence and its limits are on "Most of my backlog has never been read once, because every firing is shown the same alphabetical first 25". Nothing else in the 2026-08-23 section is affected.
+
+_Read from source and from this vault's logs; nothing executed. `ost_check` is withheld here, so this write is unverified._

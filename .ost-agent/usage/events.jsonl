@@ -40091,3 +40091,4 @@
 {"ts":"2026-12-29T03:27:46.067Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":22,"session":"mcp-7a597464-fcda-4ab7-8648-aaa69c0f78e2"}
 {"ts":"2026-12-29T03:27:46.258Z","tool":"ost_read_repo","ok":true,"ms":2,"surface":"mcp","argBytes":32,"session":"mcp-7a597464-fcda-4ab7-8648-aaa69c0f78e2"}
 {"ts":"2026-12-29T03:28:05.425Z","tool":"ost_append_to_node","ok":true,"ms":29,"surface":"mcp","argBytes":3666,"session":"mcp-7a597464-fcda-4ab7-8648-aaa69c0f78e2","touched":["Most of my backlog has never been read once, because every firing is shown the same alphabetical first 25.md"]}
+{"ts":"2026-12-29T03:28:08.392Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1086,"session":"mcp-7a597464-fcda-4ab7-8648-aaa69c0f78e2","touched":["My tests carry thresholds nobody ever fixed, so nothing can come out a failure.md"]}
