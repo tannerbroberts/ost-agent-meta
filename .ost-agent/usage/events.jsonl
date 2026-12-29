@@ -40169,3 +40169,5 @@
 {"ts":"2026-12-29T07:40:15.933Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-9222adb9-63ad-4bfe-ace0-3df6d40098f8"}
 {"ts":"2026-12-29T07:40:16.073Z","tool":"ost_read_tree","ok":true,"ms":82,"surface":"mcp","argBytes":116,"session":"mcp-9222adb9-63ad-4bfe-ace0-3df6d40098f8"}
 {"ts":"2026-12-29T07:40:31.372Z","tool":"ost_ingest_inbox","ok":true,"ms":27,"surface":"mcp","argBytes":2,"session":"mcp-9222adb9-63ad-4bfe-ace0-3df6d40098f8"}
+{"ts":"2026-12-29T07:40:31.834Z","tool":"ost_next_work","ok":true,"ms":196,"surface":"mcp","argBytes":2,"session":"mcp-9222adb9-63ad-4bfe-ace0-3df6d40098f8"}
+{"ts":"2026-12-29T08:43:06.987Z","tool":"ost_ingest_inbox","ok":true,"ms":198,"surface":"mcp","argBytes":2,"session":"mcp-2b0615e7-6e5e-4627-8617-c3864a37705c"}
