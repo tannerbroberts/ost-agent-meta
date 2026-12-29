@@ -40300,3 +40300,4 @@
 {"ts":"2026-12-29T15:01:25.314Z","tool":"ost_read_tree","ok":true,"ms":83,"surface":"mcp","argBytes":115,"session":"mcp-5df442e2-9667-4751-899f-4851a3816400"}
 {"ts":"2026-12-29T15:01:30.096Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":45,"session":"mcp-5df442e2-9667-4751-899f-4851a3816400"}
 {"ts":"2026-12-29T15:01:32.190Z","tool":"ost_ingest_inbox","ok":true,"ms":25,"surface":"mcp","argBytes":2,"session":"mcp-5df442e2-9667-4751-899f-4851a3816400"}
+{"ts":"2026-12-29T16:04:06.732Z","tool":"ost_ingest_inbox","ok":true,"ms":128,"surface":"mcp","argBytes":2,"session":"mcp-c41e4d97-62d0-43f7-84e3-518575ae68a6"}
