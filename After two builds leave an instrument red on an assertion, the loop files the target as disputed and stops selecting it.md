@@ -3,6 +3,7 @@ type: Solution
 source: 'agent-ideation:2026-08-20-unattended-sweep'
 created: '2026-08-20'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[The per-target attempt count survives between firings and is consulted when a target is selected]]
@@ -24,3 +25,6 @@ evidence: assertion
     npx vitest run test/loop/disputed-target-exclusion.test.ts
 
 No-spec red as of 2026-08-20: the spec is unwritten. Once written it fails genuinely — `build-pass.sh`'s preflight reads no per-target history, and the recorded third selection of 2026-08-19 is the observation the spec encodes. Green settles that exclusion is feasible; the number two, and what the disputed marker means to discovery, stay open.
+
+## Evidence
+- 2026-12-30 INBOX:2026-12-30-build-loop-stuck-a-shipped-cli-command-must-appear-in-an-automation-script-or.md — This candidate releases a target when its node's file hash changes. The builder reports that discovery's "do not build" note changed the node file and reset the loop's existing stuck counter, so a third paid build followed. The proposed release rule would let go in the same case. The counting half is not contradicted; a release rule keyed to the instrument or its bar would avoid this. [bears: contradicts]
