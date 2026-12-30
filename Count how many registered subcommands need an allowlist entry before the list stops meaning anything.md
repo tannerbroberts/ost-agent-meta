@@ -30,3 +30,4 @@ The second assertion is a threshold rather than a guard, and it is pre-committed
 ## Instrument Log
 - 2026-08-10 **no-spec** (exit none) `npx vitest run test/cli/unwired-commands.test.ts` — test/cli/unwired-commands.test.ts does not exist — no spec was collected, so nothing was measured [repeated 171 more time(s) through 2026-08-21]
 - 2026-12-30 **red** (exit 1) `npx vitest run test/cli/unwired-commands.test.ts` — ❯ test/cli/unwired-commands.test.ts (2 tests | 2 failed) 4ms [failed at 538ms, failed again at 543ms — regression, not contention; the re-run agrees and the red stands.] [spec b0222da077d5]
+- 2026-12-30 **red** (exit 1) `npx vitest run test/cli/unwired-commands.test.ts` — ❯ test/cli/unwired-commands.test.ts (2 tests | 1 failed) 5ms [failed at 801ms, failed again at 854ms — regression, not contention; the re-run agrees and the red stands.] [spec b0222da077d5]
