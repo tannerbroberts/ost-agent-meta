@@ -186,3 +186,11 @@ That section says a node carries one `source:`, so one distillation discharges e
 **Newly read, no need to open again:** `06c236d7`, an attended-style build session (Bash calls filed as `retry`, two missing-path `ls` or `grep` exits, and two `buildable: BLOCKED` exits that were the answer being asked for; that last shape is held by "A command whose non-zero exit was the answer I wanted is filed as something that went wrong"). Only its first 25 of 26 events are shown. `68de9857` is an earlier discovery firing's own reads filed as `retry`, with two errors among the 22 events the record does not show.
 
 _Correction to the paragraph above: `06c236d7` is labelled an unattended firing by its own record. "Attended-style" was my guess from its Bash calls and should be ignored. That its two `Exit code 2` errors were missing paths is also inferred from truncated output._
+
+## Correction to step 2 (2026-12-30): a build session's record can hide a result
+
+Step 2 says the newly captured record is almost always the previous firing's reads. Two of today's three were not. `62429b01` and `a89c5a6f` are build-loop sessions, and their `retry` lines hid a finished experiment: an assumption came out false, and nothing on the tree except a red instrument line said so.
+
+**What to do differently:** if a new record contains `Write` calls to `last-report.txt` or a PR body, the session built something. Read the report's visible text, find the test it names, and check that the test carries a verdict. The excerpt is cut short; a `Grep` with `-o` and a bounded match (`.{0,420}`) on that session's raw `.jsonl` returns the rest, while an unbounded match is omitted as too long.
+
+**Read, no need to open again:** `62429b01`, `a89c5a6f` (both now weighed in the verdict on "Count how many registered subcommands need an allowlist entry before the list stops meaning anything") and `960edc16` (an earlier discovery firing's reads). All 25 shown ids were on the step 1 list and the instrument bucket is still 37.
