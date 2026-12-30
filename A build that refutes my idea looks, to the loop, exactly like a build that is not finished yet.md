@@ -4,6 +4,7 @@ source: >-
   INBOX:2026-08-16-build-loop-stuck-ask-the-open-question-first-and-offer-options-only-once-the-.md
 created: '2026-08-20'
 evidence: assertion
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/assertion
 [[The builder files a structured disconfirmation that the loop carries into the tree beside the red]]
@@ -24,3 +25,13 @@ evidence: assertion
 **Litmus test (more than one way?):** Yes — let the builder file a structured disconfirmation the loop carries into the tree; have the loop count builds-attempted-while-red and propose deferral mechanically after N; classify replay-style instruments apart from permit-style ones so their red is read as a result. Distinct, with different trust assumptions. Passes.
 
 **Provenance and rung.** Source is an automated build note on the inbox channel, which the ladder caps at `assertion` (the tool refused `observed` for it this pass). Corroborated by a second identical note on 2026-08-19 and by the human's subsequent `deferred` on the solution. Observed behaviour of this loop, n=1 operator; grounds the loop's mechanics, not demand.
+
+## 2026-12-30: a second solution hit this, and writing the refutation down made it worse
+
+`INBOX:2026-12-30-build-loop-stuck-a-shipped-cli-command-must-appear-in-an-automation-script-or.md` reports the same failure on a different target, "A shipped CLI command must appear in an automation script or be declared unwired". The test had a refuted verdict and the builder says the permit still read CLEARED, so a third paid pass ran.
+
+**What is new.** In the August case the tree recorded the refutation by deferring the solution. Here it was recorded as a verdict and a "do not build" note. By the builder's account the note changed the node file, which reset the stuck counter. So explaining why not to build bought another build.
+
+**For a firing that meets a refuted target:** adding prose to the solution node can re-arm the loop. Put the finding on the test, or leave the node alone, unless its status is changing too. This pass did not touch that solution for that reason.
+
+**Limits.** One automated note. The permit half matches `src/eval/buildable.ts` as read today; the counter half was not checked, because the build script was not readable here.
