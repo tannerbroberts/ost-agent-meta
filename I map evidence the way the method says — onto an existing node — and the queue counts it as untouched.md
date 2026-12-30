@@ -153,3 +153,9 @@ Unverified by design: `ost_check` is withheld on the unattended surface, so no i
 **One detail the last node does not hold.** Of the 17 Glob refusals for an unaccepted parameter, 12 passed `head_limit`, which is a real parameter of Grep, and 5 passed `limit`, which is a real parameter of Read. The caller seems to be carrying one tool's vocabulary to its neighbour. The other Grep refusals were for `-c`, `-h`, `-l` and one malformed `-o`.
 
 **Limits.** Shapes were matched by text, not by reading each record. The permission and look-around listings were capped, so those are shapes seen, not counts. The node for the permission shape was matched by title, not re-read. Usability evidence about this vault's own agent, not demand. `ost_check` is withheld here, so this write is unverified by design.
+
+## 2026-12-30: one of the three exits has been taken
+
+The "instrument bucket" exit in the read-first list named two routes, and the first has landed: a `humans-required` test now covers its solution, and the bucket went from 70 to 37. The second route, a person running `ost-agent lane --set`, now works where it previously changed nothing, and one labelled test per solution is enough for the 37 that remain.
+
+The other two exits are unchanged: the evidence queue (2745) and the hold on the under-served opportunity.
