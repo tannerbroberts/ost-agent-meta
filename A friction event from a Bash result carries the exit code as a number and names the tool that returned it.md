@@ -25,3 +25,6 @@ The event must also carry the invoked tool's name, since a contract cannot be lo
 **Honest note on the strength of this red, written by the pass that set it.** The named spec does not exist, so today's red is a `no-spec` red and mints no build permit. It is the weakest kind of failure and it is what this surface permits: `ost_set_instrument` refuses shell punctuation, so an existing spec plus a quoted `-t` filter naming the missing assertion — the sharper form — cannot be written here. The seven fixtures and the null requirement are the design the first commit should turn into an assertion-level red.
 
 **What a green here does NOT settle.** It proves a number can be recovered from bodies of the shapes chosen above. It does not establish that the recovered number belongs to the tool whose contract gets looked up (a piped command reports its last stage), nor that enough of the real corpus comes from tools publishing a distinguishing contract to make the approach worth building — that coverage question is the solution's kill condition, and it is a count over the vault's own records rather than anything a spec can reach.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/adapters/friction-exit-code.test.ts` — test/adapters/friction-exit-code.test.ts does not exist — no spec was collected, so nothing was measured

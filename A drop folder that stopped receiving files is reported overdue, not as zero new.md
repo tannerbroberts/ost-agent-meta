@@ -30,3 +30,6 @@ authorship: machine
 **Which kind of red this is, said plainly.** The spec file does not exist yet, so today the command fails as **no-spec**. That is the weak kind of red, and it gives no build permit until the spec exists and fails on an assertion. What makes it worth more than a reserved filename: the mechanism that must change (`fetchSince`'s missing-dir branch, and a cadence field the channel config does not have) and the assertion that currently encodes the wrong answer are both named above. Writing the three cases against today's code would fail on assertions 1 and 3, not on a missing import of anything except the new config field.
 
 **What a green does not settle.** It shows the vault can *notice* a stopped export. It does not show that any external export keeps arriving, that a person reads the overdue line, or that anyone wants experiment data carried this way at all. Desirability and viability stay where they were.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/adapters/inbox-cadence.test.ts` — test/adapters/inbox-cadence.test.ts does not exist — no spec was collected, so nothing was measured

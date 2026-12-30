@@ -25,3 +25,6 @@ authorship: machine
 **What a green here does not settle, and it is most of the question.** Only that the computation is correct against a fixture. It says nothing about whether a real operator reads the line, notices it, or acts on it — that is this candidate's own kill criterion and no exit code observes it. It says nothing about desirability or viability, and nothing about whether this candidate beats either sibling. Feasibility answered mechanically leaves the other three risk categories exactly where they were.
 
 Proposed only. This pass did not run it.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/mcp/liveness-line.test.ts` — test/mcp/liveness-line.test.ts does not exist — no spec was collected, so nothing was measured
