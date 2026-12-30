@@ -40758,3 +40758,5 @@
 {"ts":"2026-12-30T16:28:49.341Z","tool":"ost_append_to_node","ok":true,"ms":92,"surface":"mcp","argBytes":653,"session":"mcp-a322179b-5bd5-44d5-a243-90ffa0f379ab","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-30T16:28:52.283Z","tool":"ost_append_to_node","ok":true,"ms":79,"surface":"mcp","argBytes":1015,"session":"mcp-a322179b-5bd5-44d5-a243-90ffa0f379ab","touched":["Work I already decided needs a person comes back every pass as work I failed to do.md"]}
 {"ts":"2026-12-30T16:28:55.243Z","tool":"ost_ingest_inbox","ok":true,"ms":54,"surface":"mcp","argBytes":2,"session":"mcp-a322179b-5bd5-44d5-a243-90ffa0f379ab"}
+{"ts":"2026-12-30T16:28:56.421Z","tool":"ost_next_work","ok":true,"ms":944,"surface":"mcp","argBytes":2,"session":"mcp-a322179b-5bd5-44d5-a243-90ffa0f379ab"}
+{"ts":"2026-12-30T17:28:55.497Z","tool":"ost_ingest_inbox","ok":true,"ms":172,"surface":"mcp","argBytes":2,"session":"mcp-8afdba81-3063-4542-a203-b8e352b35dd3"}
