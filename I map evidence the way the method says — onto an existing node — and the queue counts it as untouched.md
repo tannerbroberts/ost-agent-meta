@@ -159,3 +159,9 @@ Unverified by design: `ost_check` is withheld on the unattended surface, so no i
 The "instrument bucket" exit in the read-first list named two routes, and the first has landed: a `humans-required` test now covers its solution, and the bucket went from 70 to 37. The second route, a person running `ost-agent lane --set`, now works where it previously changed nothing, and one labelled test per solution is enough for the 37 that remain.
 
 The other two exits are unchanged: the evidence queue (2745) and the hold on the under-served opportunity.
+
+## 2026-12-30 (later firing): a node can now cite several sources, and this need is still open
+
+"A node has exactly one `source`" in the natural experiment above is out of date: `ost_create_node` now accepts a list. The need itself is unchanged, because the list is set only at creation and the records here mostly corroborate nodes that already exist. Of this node's three candidates, "Give a node a structured list of the sources it rests on, and a tool call to add one" is now the cheapest, since only the tool call is missing.
+
+The operator's exits for this queue are the same: choose a candidate, run `ost-agent dispose`, or set `evidence.ageOutDays`.
