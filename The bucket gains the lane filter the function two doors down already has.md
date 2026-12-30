@@ -137,3 +137,15 @@ Two other facts, also checked this firing:
 - `INSTRUMENT_FORMS` in `src/knowledge/instruments.ts` still holds one end-anchored form, `^npx vitest run <path>.test.ts$`. A filter narrowed by test name still can't be written.
 
 _Method: three `Grep` reads and one `Glob` against the product checkout. These are first-party reads of source, which ground feasibility, not desirability. Nothing was executed, and no instrument, lane, rung or status changed. `ost_check` is withheld on this surface, so this write has not been verified by the invariant checker._
+
+## 2026-12-30: most of this has shipped, by a different rule
+
+Every statement above that `solutionsMissingInstruments` ignores the lane is now out of date. A `humans-required` test covers its solution, through `testNamesItsAnswer` in `src/eval/buildable.ts`, pinned by `test/eval/evidence-agnostic-coverage.test.ts`. On this vault the bucket went from 70 to 37, and the entries traced here as laned are gone from the shown page.
+
+**What is left of this candidate:**
+- **The second site is still open.** `permitFrom` was read today and has no lane check. For a solution whose tests are all `humans-required` it still says to "Add an `instrument:` naming one spec file", which the write surface refuses for that lane.
+- **The rule differs.** Shipped: any test that names its answer covers the solution. Proposed here: every test must be cautious. The definition of done above would test the proposed rule, so read the 2026-12-30 note on that test before anyone builds it.
+
+**Labelling now works.** The census above found that setting a lane did not drain the bucket. It does now, so one `ost-agent lane --set` on one test per solution clears an entry.
+
+Status is left as it was: whether this counts as shipped, or should be deferred as overtaken, is a person's call. The drop from 70 to 37 is attributed to this change because the laned entries are the ones that left; the function body itself was not read.
