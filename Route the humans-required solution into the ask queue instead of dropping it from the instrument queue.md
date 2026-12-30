@@ -185,3 +185,11 @@ None can take an instrument that is red about its own question. No instrument wa
 **A suggestion for the next firing, not a finding.** Seven firings today have each appended a section here and each re-read this 27KB body to do it. The five named remainders are settled by their titles as far as this surface can settle them. Unless the probe changes or the bucket count moves, a firing that reads the opening "cheap check" and stops, writing nothing, loses nothing.
 
 **Limits.** Verdicts rest on each solution's body and its assumption's title; the tests beneath were not opened. Nothing was executed, and no instrument, lane, rung or status changed. Unverified by design (`ost_check` withheld).
+
+## 2026-12-30: the cheap check has changed, and points 3, 4 and 6 of the standing finding are out of date
+
+`src/eval/buildable.ts` now probes at **29,243 bytes**, not 23,611, and this node has left `solutionsMissingInstruments`. The bucket is at 37, down from 70. A `humans-required` test now covers its solution (`testNamesItsAnswer`, pinned by `test/eval/evidence-agnostic-coverage.test.ts`).
+
+**What that does to this candidate.** Laned tests were already listed in `outstandingAsks`, and now they are listed only there. That is the end state this candidate describes for them. The part not built is the clock: all 69 asks still have no recorded age. Whether the operator answers asks, the belief under this node, is as open as before.
+
+**The new cheap check.** The 37 left should be solutions with no labelled, instrumented or answered test. Earlier passes found none of that population suitable for a command. If the count is still 37, there is nothing here to re-derive. A person clears an entry with `ost-agent lane --set` on one test beneath it.
