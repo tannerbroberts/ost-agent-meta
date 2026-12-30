@@ -28,3 +28,6 @@ authorship: machine
 **What a green here would NOT settle, which is most of what the parent candidate needs.** It answers feasibility and nothing else — that the grader announces its blindness instead of hiding it. It says nothing about whether the checks then produce findings a hand-builder did not already know (the sibling assumption, which needs real vault owners), nothing about whether anyone would point the tool at their vault in the first place, and nothing about whether a checker is a business. A passing spec here makes the pitch honest; it does not make it persuasive.
 
 **Sequencing.** Cheap, mechanical, and strictly prior to the human half — there is no point asking vault owners whether the findings are useful until the checks can read their vaults at all. Settle this before spending anyone's afternoon on the sibling.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/ost/foreign-vault-blindness.test.ts` — test/ost/foreign-vault-blindness.test.ts does not exist — no spec was collected, so nothing was measured

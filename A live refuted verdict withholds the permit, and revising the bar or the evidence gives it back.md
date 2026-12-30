@@ -25,3 +25,6 @@ authorship: machine
 **State of the instrument.** The spec file does not exist, so the first observation will be `no-spec`. That is the weaker kind of red; it becomes a real one when case 1 is written and fails.
 
 **What a green does not settle.** That refuted verdicts are right, that the operator wants this, or that the loop saves anything. Case 3 passing also means any new evidence, relevant or not, gives the permit back; whether that is too easy a release is a separate question.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/eval/refuted-permit.test.ts` — test/eval/refuted-permit.test.ts does not exist — no spec was collected, so nothing was measured

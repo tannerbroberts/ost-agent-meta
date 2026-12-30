@@ -26,3 +26,6 @@ authorship: machine
 **Why it fails today, stated honestly.** `test/mcp/validate-only-writes-nothing.test.ts` does not exist, so this run files as `no-spec` and mints no permit. That is the weaker of the two red forms and it is forced here rather than chosen: the behaviour is unbuilt, so any spec asserting it must live in a file nobody has written, and authoring a spec file is outside what this surface can do. What the instrument can still hand a builder is the assertion list above and the named template, so the work is writing four assertions rather than reconstructing the question.
 
 **What a green would NOT settle, and it is the larger half.** That any caller ever spends a call on the flag. This test proves the mechanism is honest; the parent solution's sharpest risk is adoption, which no exit code reaches. A green here says nothing about desirability or viability, and a reader who treats it as evidence the candidate is worth building has over-read it.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/mcp/validate-only-writes-nothing.test.ts` — test/mcp/validate-only-writes-nothing.test.ts does not exist — no spec was collected, so nothing was measured

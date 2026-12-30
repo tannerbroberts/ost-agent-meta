@@ -23,3 +23,6 @@ The spec's job is to make the belief falsifiable by construction: if the only ho
 
 ## History
 - 2026-08-26 body edited — Created with a prose line reading "**Lane: compute-only.**", which this pass had no authority to declare and which the sweep immediately contradicted — the test came back under `assumptionWork.needsHumans`, since setting the permissive lane is a human's `ost-agent lane --set` and no agent surface can grant it. A prose lane that disagrees with the `lane:` field is a check violation (lane-conflict) and tells a reader compute may run this unattended when nothing has said so. Replacing the declaration with an accurate note about who decides. No other claim changed.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/adapters/transcript-denial-structure.test.ts` — test/adapters/transcript-denial-structure.test.ts does not exist — no spec was collected, so nothing was measured

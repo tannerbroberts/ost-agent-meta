@@ -27,3 +27,6 @@ Add the non-vacuity control the sibling spec already uses: a test created with n
 **What a green here would not settle.** Only that entries are dated. Whether a dated queue is one the operator ever empties is the sibling belief "An operator will actually visit a queue that never chases them", and no exit code reaches it. Feasibility answered mechanically leaves desirability, viability and usability exactly where they were.
 
 **If it comes back green on first run,** the reading beneath this node is wrong — creation does file an ask somewhere unread — and the real explanation for 52 of 52 null ages is elsewhere. That is a useful outcome and should be recorded as a refutation, not discarded.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/ost/ask-filed-at-creation.test.ts` — test/ost/ask-filed-at-creation.test.ts does not exist — no spec was collected, so nothing was measured

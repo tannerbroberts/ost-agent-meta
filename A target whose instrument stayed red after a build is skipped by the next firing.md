@@ -9,6 +9,7 @@ threshold: >-
   2 times.
 instrument: npx vitest run test/loop/build-attempt-ledger.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -25,3 +26,6 @@ sight: grounded
 **What a green here does NOT settle.** Nothing about whether a loop-side ledger is the right fix. The solution's own body names the cost — a second place the same fact can go stale, duplicating state the tree is supposed to own — and that trade is a design call no exit code holds. Feasibility only; desirability, viability and usability untouched.
 
 **Category:** feasibility.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/build-attempt-ledger.test.ts` — test/loop/build-attempt-ledger.test.ts does not exist — no spec was collected, so nothing was measured

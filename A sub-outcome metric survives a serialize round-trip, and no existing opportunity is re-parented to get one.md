@@ -11,6 +11,7 @@ threshold: >-
   re-parenting for the layer to exist.
 instrument: npx vitest run test/ost/sub-outcome-layer.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ sight: grounded
 **Honest limit on this instrument.** `test/ost/sub-outcome-layer.test.ts` does not exist, so this run files as `no-spec` — it fails for the reason any unwritten spec fails, and does not on its own distinguish this question from another. The bound threshold above is what makes it a working build permit rather than a placeholder. An assertion-specific red is not reachable from this surface: the instrument grammar takes one whole spec file with no `-t` filter, and no tool here authors a spec.
 
 **What a green here would NOT settle.** Feasibility and cost only. It says nothing about whether a sub-outcome layer is legible to a reader, whether two practitioners would place the same opportunity under the same one, or whether the founder wants the layer at all — those sit with the sibling assumption "Two practitioners place the same opportunity under the same sub-outcome" and are a person's to answer. It also does not settle the sub-outcome-versus-milestone naming question this solution's Issues section holds open for a human; it only removes recursion from the list of things that distinguish them.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/ost/sub-outcome-layer.test.ts` — test/ost/sub-outcome-layer.test.ts does not exist — no spec was collected, so nothing was measured
