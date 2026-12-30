@@ -176,3 +176,11 @@ From "Near-identical evidence can only be discharged by giving each copy its own
 Step 3 compares against 23,611 bytes and a bucket of 70. Both have changed: `src/eval/buildable.ts` is 29,243 bytes and `solutionsMissingInstruments` is **37**, because solutions with a `humans-required` test no longer count. Use 37 as the figure to compare against. While it holds, skip the instrument bucket: what remains needs a person's `ost-agent lane --set`.
 
 Steps 1, 2, 4 and 5 held today. All 25 shown ids are on the step 1 list, and the one record this firing captured was the previous firing's reads filed as `retry`. Unmapped: 2745.
+
+## Correction to 'What "mapped" means' (2026-12-30): one new node can now discharge many records
+
+That section says a node carries one `source:`, so one distillation discharges exactly one id. That is no longer true. `ost_create_node` takes a list of sources, and every id in it leaves the queue. The node is ranked by its weakest source.
+
+**What a firing should do differently:** if several records show a need the tree lacks, write one node and list every record you read. **What stays the same:** no tool adds a source to an existing node, so a record that restates a need already here still cannot be cleared by a pass. Do not create a second copy of a node just to carry a list.
+
+**Newly read, no need to open again:** `06c236d7`, an attended-style build session (Bash calls filed as `retry`, two missing-path `ls` or `grep` exits, and two `buildable: BLOCKED` exits that were the answer being asked for; that last shape is held by "A command whose non-zero exit was the answer I wanted is filed as something that went wrong"). Only its first 25 of 26 events are shown. `68de9857` is an earlier discovery firing's own reads filed as `retry`, with two errors among the 22 events the record does not show.
