@@ -10,6 +10,7 @@ threshold: >-
   nothing. Either side refutes the assumption.
 instrument: npx vitest run test/eval/claim-expiry-density.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -22,3 +23,6 @@ The distribution is reported alongside the share, not just the verdict, because 
 **Read the red honestly.** **No-spec red** — the file does not exist, this surface cannot author one, and the command fails today for the same reason any question written on that path would. The bound two-sided threshold is what makes it a working build permit regardless (`src/eval/buildable.ts` keeps a permit on a `no-spec` run when the threshold is bound). The absent mechanism, named from the code: nothing under `src/eval/` extracts dated claims at all — `coverage.ts` scans prose for a pre-commitment lead-in and is the nearest existing reader, and it has no notion of a date or an age.
 
 **What a green does not settle, and this one matters.** That the label would change anybody's behaviour. A well-distributed corpus makes the label *possible*; whether an operator who reads "not measured since 2026-08-16" then goes and re-measures, or shrugs and believes it anyway, is a person's response and no count here reaches it. A green plus an operator who ignores the label is a mechanism that works and does nothing.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/eval/claim-expiry-density.test.ts` — test/eval/claim-expiry-density.test.ts does not exist — no spec was collected, so nothing was measured

@@ -21,3 +21,6 @@ authorship: machine
 **Pre-committed reading of the verdict, fixed before the run.** At or above 50%, the assumption is supported and "Delete the wait let harness-tracked work announce its own completion instead of being polled" is the branch's first candidate. Below 50%, it is refuted, that candidate is retired rather than sequenced, and the liveness sibling becomes the default. This is written down now precisely because the available four cases already point below the bar, and a bar chosen after seeing the count is not a bar.
 
 **What a result here does not settle.** Only coverage — what share of waits a notification could reach. It says nothing about whether notifications are better than polls where they do apply, nothing about the mid-flight progress the candidate gives up either way, and nothing about the liveness question its sibling owns. It is also a census of a corpus assembled for a different purpose, so it measures the waits that were *refused and recorded*, which may not be the same population as the waits this loop issues.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/wait-target-census.test.ts` — test/loop/wait-target-census.test.ts does not exist — no spec was collected, so nothing was measured

@@ -9,6 +9,7 @@ threshold: >-
   copy before it ships
 instrument: npx vitest run test/release/claimed-refusals-bound.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ The list is the deliverable as much as the assertions are. It is the thing a cop
 **What this does NOT settle.** Whether anyone finds refusals attractive. A green here proves the four sentences are true and stay true; it is silent on whether a buyer reads them as trustworthiness or as the product being worse, which is the sibling assumption and is correctly a person's. It also does not judge whether these are the *right* four refusals to lead with — that is positioning judgement, and no exit code holds it.
 
 ⚠️ Unvalidated. Agent-designed; nobody has run it.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/release/claimed-refusals-bound.test.ts` — test/release/claimed-refusals-bound.test.ts does not exist — no spec was collected, so nothing was measured

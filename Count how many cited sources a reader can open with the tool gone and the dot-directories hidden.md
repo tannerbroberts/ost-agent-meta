@@ -9,6 +9,7 @@ threshold: >-
   before it ships
 instrument: npx vitest run test/product/vault-portability.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -21,3 +22,6 @@ sight: grounded
 **What this does NOT settle.** Nothing about desirability. A green here proves the record is portable; it says nothing about whether any buyer prices portability, which is the sibling assumption "Buyers have been burned by lock-in recently enough to pay for portability" and is correctly a person's. It also says nothing about the other three verbs in the pitch — greppable, diffable and reviewable in a pull request are all true of dot-directories and are not in question here.
 
 ⚠️ Unvalidated. Agent-designed; nobody has run it.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/product/vault-portability.test.ts` — test/product/vault-portability.test.ts does not exist — no spec was collected, so nothing was measured

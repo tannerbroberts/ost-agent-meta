@@ -24,3 +24,6 @@ authorship: machine
 **Honest label on the red: `no-spec`, the weak kind.** The named file does not exist, so today's failure is not specific to this question — the argv-only instrument rule leaves no stronger form available to a pass that may not write code. The two named sources, the named fields to stop discarding, and the zero threshold are what the builder gets in place of a blank file.
 
 **What a green run does NOT settle.** Only that the paths seen today are bounded. It cannot cover a path nobody has written yet, which is the standing weakness of proving an absence by census — and it says nothing about whether a harness kill is an acceptable ending, since a kill produces neither the trimmed output nor the give-up line the shim prints today.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/wait-caller-bound-census.test.ts` — test/loop/wait-caller-bound-census.test.ts does not exist — no spec was collected, so nothing was measured
