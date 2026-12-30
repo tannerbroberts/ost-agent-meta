@@ -12,6 +12,7 @@ authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[The permit can read a test's live verdict and tell a refuted red from an unbuilt one]]
+[[The operator would let a verdict the agent recorded stop a paid build with nobody watching]]
 
 **Variation dimension: where it lives. The stop sits in the permit itself and is driven by a verdict already on the tree.** Its siblings put it in the loop's own state (a count), in the builder's report, or in the kind of spec.
 
