@@ -5,6 +5,7 @@ evidence: assertion
 authorship: machine
 ---
 #Assumption #unvalidated #evidence/assertion
+[[A live refuted verdict withholds the permit, and revising the bar or the evidence gives it back]]
 
 **Risk category: feasibility.** The belief is that the verdict already on a test is enough for the permit to decide: refuse while a `refuted` answer is live, clear again once it is not, and leave solutions without a refutation alone.
 
