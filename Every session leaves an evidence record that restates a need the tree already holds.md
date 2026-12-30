@@ -170,3 +170,9 @@ From "Near-identical evidence can only be discharged by giving each copy its own
 ## Addition to the step 1 id list — 2026-12-27
 
 `005ca37f` is back on the shown page because a merge removed the node that cited it as `source:`. Read in full: rows 1 and 6, plus an unquoted `===` expanded by zsh and a git pathspec that matched no file. The first three are already homed above; the pathspec miss is one occurrence of a wrong path, held by "I probe for files that were never there, because nothing hands me the layout of the workspace I am in" (matched by title). No need to open it again.
+
+## Correction to step 3 of the read-first list (2026-12-30)
+
+Step 3 compares against 23,611 bytes and a bucket of 70. Both have changed: `src/eval/buildable.ts` is 29,243 bytes and `solutionsMissingInstruments` is **37**, because solutions with a `humans-required` test no longer count. Use 37 as the figure to compare against. While it holds, skip the instrument bucket: what remains needs a person's `ost-agent lane --set`.
+
+Steps 1, 2, 4 and 5 held today. All 25 shown ids are on the step 1 list, and the one record this firing captured was the previous firing's reads filed as `retry`. Unmapped: 2745.
