@@ -11,6 +11,7 @@ threshold: >-
   rung rather than a constant.
 instrument: npx vitest run test/evidence/proof-lane-rung.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ sight: grounded
 **Honest limit on this instrument, stated because the distinction matters here.** `test/evidence/proof-lane-rung.test.ts` does not exist, so this run files as `no-spec` — it fails for the reason any unwritten spec fails, and it does not by itself distinguish this question from another. What makes it a working build permit rather than a placeholder is the bound threshold above: `confirmPermit` keeps a permit on a `no-spec` run when `thresholdBound` holds, and the three assertions are specific enough that a builder has a definition of done without further instruction. Writing an assertion-specific red is not reachable from this surface — the instrument grammar admits one whole spec file and no `-t` filter, and no agent tool here authors a spec file.
 
 **What a green here would NOT settle.** Feasibility only. It says nothing about whether the founder wants proof-shaped truth on the ladder at all, whether the doctrine change is one the founder will accept, or whether anyone would author axioms — those sit with the sibling assumption "An axiom's owner will stand by it when a derivation from it bites" and are a person's to answer.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/evidence/proof-lane-rung.test.ts` — test/evidence/proof-lane-rung.test.ts does not exist — no spec was collected, so nothing was measured

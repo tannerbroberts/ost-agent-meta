@@ -28,3 +28,6 @@ authorship: machine
 **What a green here would NOT settle.** It answers feasibility only — that a publishable form can exist and can be checked. It says nothing about whether publishing brings anyone (the sibling assumption, which needs real readers), nothing about whether the redacted artefact is still persuasive to a stranger, and nothing about the case the parent candidate's own prose flags as the real limit: a *customer's* vault rather than the author's. A passing spec makes publishing safe; it does not make it work.
 
 **Sequencing.** Strictly prior to the human half and cheap. There is no point counting strangers who arrive from six published pieces until there is a form of the vault the author can safely post.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/security/publishable-vault-export.test.ts` — test/security/publishable-vault-export.test.ts does not exist — no spec was collected, so nothing was measured

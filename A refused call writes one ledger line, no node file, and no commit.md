@@ -29,3 +29,6 @@ The third count is the one that would otherwise be assumed rather than checked. 
 **Honest labelling of how red it is.** `test/mcp/refusal-side-effect-bounds.test.ts` does not exist, so the first run is filed `no-spec` rather than a true red and would fail identically for any question written on that path. `test/mcp/` is real and populated, and the threshold is a bound count on three specific quantities. The stronger form — naming an assertion inside an existing spec — is not expressible here, because the instrument grammar accepts a bare `npx vitest run <path>.test.ts` and nothing else.
 
 **What a green does not settle.** The noise question this candidate names against itself: whether live recording fills the ledger with a session's own boundary-probing. Three counts around one refused call say nothing about volume across a real pass. And nothing about desirability — no evidence here bears on whether anyone wants refusals recorded at all.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/mcp/refusal-side-effect-bounds.test.ts` — test/mcp/refusal-side-effect-bounds.test.ts does not exist — no spec was collected, so nothing was measured

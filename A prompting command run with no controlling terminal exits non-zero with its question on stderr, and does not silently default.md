@@ -9,6 +9,7 @@ threshold: >-
   stderr, and 0 of 3 exit 0 having changed nothing.
 instrument: npx vitest run test/automation/no-tty-prompt-behaviour.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ sight: grounded
 **What a green here does NOT settle.** Only that the failure becomes visible. It does not settle whether a loud refusal is an acceptable outcome for the operator — under this solution the overwrite in the founding evidence still does not happen, it just says so. That is the sibling policy-shim candidate's territory and a person's judgement. Desirability, viability and usability all untouched.
 
 **Category:** feasibility.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/automation/no-tty-prompt-behaviour.test.ts` — test/automation/no-tty-prompt-behaviour.test.ts does not exist — no spec was collected, so nothing was measured

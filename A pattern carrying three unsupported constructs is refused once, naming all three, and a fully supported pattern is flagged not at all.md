@@ -19,3 +19,6 @@ The second half is the half that matters and the half a validator author is most
 **Lane: compute-only.**
 
 **What this does NOT settle.** Only that the constructs can be located. It says nothing about whether the one-refusal form actually saves a caller calls in practice, nothing about whether callers prefer it to a structured surface, and nothing about the parser staying correct when the underlying engine changes version — that last is a separate assumption nobody has written yet.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/guards/pattern-dialect-preflight.test.ts` — test/guards/pattern-dialect-preflight.test.ts does not exist — no spec was collected, so nothing was measured
