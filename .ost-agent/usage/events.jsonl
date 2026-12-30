@@ -40868,3 +40868,4 @@
 {"ts":"2026-12-30T19:49:25.475Z","tool":"ost_next_work","ok":true,"ms":0,"surface":"mcp","argBytes":30,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3"}
 {"ts":"2026-12-30T19:49:33.900Z","tool":"ost_read_tree","ok":true,"ms":224,"surface":"mcp","argBytes":78,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3"}
 {"ts":"2026-12-30T19:49:49.016Z","tool":"ost_judge_test","ok":true,"ms":13,"surface":"mcp","argBytes":1973,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3","touched":["Count how many registered subcommands need an allowlist entry before the list stops meaning anything.md"]}
+{"ts":"2026-12-30T19:49:59.170Z","tool":"ost_append_to_node","ok":true,"ms":97,"surface":"mcp","argBytes":1931,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3","touched":["A shipped CLI command must appear in an automation script or be declared unwired.md"]}

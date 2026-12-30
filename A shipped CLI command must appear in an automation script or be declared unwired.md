@@ -4,6 +4,7 @@ source: >-
   INBOX:friction/2026-08-10-friction-pr-80-shipped-a-pass-claims-the-work-item-before.md
 created: '2026-08-10'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[The commands that legitimately have no script caller are a small nameable set]]
@@ -33,3 +34,17 @@ npx vitest run test/cli/unwired-commands.test.ts
 Quoted rather than linked: the test hangs under the Assumption "The commands that legitimately have no script caller are a small nameable set".
 
 Red today as **`no-spec`**. Once written it is red for this question specifically — `claim` is in neither the scripts nor an allowlist that does not yet exist — and green when the wiring or the exemption is recorded.
+
+## 2026-12-30: built, and the belief it rests on came out false. Do not build to green
+
+**The definition of done above is out of date.** It says the spec is `no-spec`. The spec and the allowlist (`src/cli/unwired-commands.json`) now exist, on draft PR 332, which the builder left unmerged. Every command has a reason, so that assertion passes. The size assertion fails: **92 of 118 subcommands need an entry, and the bar allows 39.** The verdict is on "Count how many registered subcommands need an allowlist entry before the list stops meaning anything".
+
+**Why a builder should not pick this up as it stands.** The only ways to turn the spec green are to raise the bar after seeing the number, or to mention commands in scripts that do not run them. The spec accepts a mention in a comment, so the second would pass and mean nothing.
+
+**What the count showed.** The builder sorted the 92 by reason: 31 readouts, 20 operator commands, 20 one-off censuses, 6 called in-session, and 15 marked `unwired`, meaning a loop could call them and none does. The sorting is one builder's judgement. Those 15 are closest to the failure this node was written for.
+
+**A narrower rule the builder suggested, not adopted here:** a command whose own description says a loop should run it must be named by a loop. `briefing` and `compute-lane` are its clearest cases. That rests on a different belief (that descriptions reliably say so), which nobody has tested.
+
+**For a human:** close PR 332, or keep its reason list as a census without the size rule. Then either defer this node or rewrite it around the narrower rule. No status was changed here.
+
+_Sources: `TRANSCRIPT:62429b01-748f-4667-a144-39e4140354b5` and that session's raw log, the spec and the allowlist, all read and not run. PR 332's current state was not checked._
