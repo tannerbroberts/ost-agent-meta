@@ -194,3 +194,7 @@ Step 2 says the newly captured record is almost always the previous firing's rea
 **What to do differently:** if a new record contains `Write` calls to `last-report.txt` or a PR body, the session built something. Read the report's visible text, find the test it names, and check that the test carries a verdict. The excerpt is cut short; a `Grep` with `-o` and a bounded match (`.{0,420}`) on that session's raw `.jsonl` returns the rest, while an unbounded match is omitted as too long.
 
 **Read, no need to open again:** `62429b01`, `a89c5a6f` (both now weighed in the verdict on "Count how many registered subcommands need an allowlist entry before the list stops meaning anything") and `960edc16` (an earlier discovery firing's reads). All 25 shown ids were on the step 1 list and the instrument bucket is still 37.
+
+## Newly read (2026-12-30, later firing), no need to open again
+
+`8fa3fb59`: the previous discovery firing's reads filed as `retry`; it holds 50 events and shows 25, and its two errors are not among those shown. `2a2d8f4a`: a build-loop session on the refuted "unwired commands" target; its result reached the tree through the build loop's `INBOX:` note of the same day.
