@@ -3,6 +3,7 @@ type: Solution
 source: 'INBOX:2026-08-16-audit-loop-efficiency-and-checkout-drift.md'
 created: '2026-08-16'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[Resetting the shared checkout to main before every firing doesn't clobber a still-running firing's in-flight work]]
@@ -39,3 +40,6 @@ Named in plain quoted text rather than as a `[[wikilink]]`: that test's one back
 - 2026-08-21 The two assumptions beneath this node read as one belief written twice — "Resetting the shared checkout to main before every firing doesn't clobber a still-running firing's in-flight work" and "...never discards in-flight work a concurrent firing depends on". Not merged here, because merging assumptions is a judgement about whether they could come apart (one could conceivably be about the firing's own branch and the other about a dependency relationship) and this pass is not confident they are the same claim. What would settle it: name a solution, or a failure, that satisfies one and not the other. If none exists they are one node. Flagged rather than acted on; the duplicate scan reports sibling opportunities, not sibling assumptions, so nothing surfaces this automatically.
 
 _Source: this pass's `ost_read_repo` read of examples/automation/build-pass.sh. First-party read of committed code; grounds feasibility, not demand. No command executed, no result recorded, rung unchanged._
+
+## Evidence
+- 2026-12-30 First-party observation 2026-12-30: the shared checkout's reflog shows it on branch deferred-solution-no-build-permit from 2026-09-07 to 2026-12-30 09:18, 15 commits behind main at the end, while both loops kept firing hourly from it. — The drift this solution targets happened and persisted for months. The queue-rotation fix (#314) and spec-first fix (#315) were on main but not in effect, so the build loop kept re-running the same eight missing specs, and no report named the cause. It supports the need, not the safety of an unconditional reset. The local launchd wrappers now warn when the checkout is missing commits from main; they do not switch branches. [bears: supports]

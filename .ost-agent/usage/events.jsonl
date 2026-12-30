@@ -40717,3 +40717,4 @@
 {"ts":"2026-12-30T15:09:29.982Z","tool":"ost_read_tree","ok":true,"ms":88,"surface":"mcp","argBytes":93,"session":"mcp-e794ab2c-1561-4475-849b-50ef8b879745"}
 {"ts":"2026-12-30T15:09:33.155Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-e794ab2c-1561-4475-849b-50ef8b879745"}
 {"ts":"2026-12-30T15:09:33.241Z","tool":"ost_ingest_inbox","ok":true,"ms":23,"surface":"mcp","argBytes":2,"session":"mcp-e794ab2c-1561-4475-849b-50ef8b879745"}
+{"ts":"2026-12-30T15:20:34.614Z","tool":"ost_add_evidence","ok":true,"ms":70,"surface":"mcp","argBytes":793,"session":"mcp-67b2f5b7-f1de-4e11-8dd4-25b2d15e4d60","touched":["Reset the shared checkout to main before every firing reads which script to run.md"]}
