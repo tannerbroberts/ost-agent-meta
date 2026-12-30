@@ -28,10 +28,4 @@ sight: grounded
 **What a green does not settle.** Whether the sentences authors write under the gate discriminate anything. A gate can require a sentence and cannot judge one; that is "The operator grades the first ten differentia statements as discriminators or filler" under the sibling assumption, which needs a person. A green here plus a high filler rate there is the case the solution's own prose calls worse than no gate.
 
 ## Instrument Log
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-20 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-21 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured
+- 2026-08-20 **no-spec** (exit none) `npx vitest run test/ost/sibling-differentia-guard.test.ts` — test/ost/sibling-differentia-guard.test.ts does not exist — no spec was collected, so nothing was measured [repeated 6 more time(s) through 2026-08-21]

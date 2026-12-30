@@ -27,74 +27,7 @@ The positive control is the part worth insisting on. A parity check that finds n
 **What a green does not settle.** Whether publishing the grammar stops the refusal — that depends on a session reading the description before composing, which is a usability question about the reader and needs a separate test. It also covers only grammars statable in advance, so it says nothing about the state-dependent refusals (the humans-required lane) that this candidate admits it cannot reach.
 
 ## Instrument Log
-- 2026-08-27 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-28 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-29 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-30 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-30 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-30 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-30 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-30 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-30 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-08-31 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-01 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-02 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-02 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-02 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-02 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-02 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
-- 2026-09-02 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured
+- 2026-08-27 **no-spec** (exit none) `npx vitest run test/mcp/description-grammar-parity.test.ts` — test/mcp/description-grammar-parity.test.ts does not exist — no spec was collected, so nothing was measured [repeated 67 more time(s) through 2026-09-02]
 
 ## 2026-09-08 — the seeded mismatch is now an observed specimen, and it is not in a tool description
 
