@@ -23,3 +23,6 @@ Seed a vault past the cap, serve the first page, then capture 50 new evidence re
 **Why the command is red today.** `test/evidence/` exists and holds two specs (`age-out-preserves-novel.test.ts`, `corroborate-disposition.test.ts`, listed with repo sight on 2026-08-27); no file by this name is among them, so this is a **no-spec red** — it fails for the reason any unwritten spec would fail, and it hands a builder only the filename plus the assertion stated above. That weakness is forced rather than chosen: the instrument grammar accepts a bare spec path and rejects a `-t` selector as shell punctuation, so behaviour that does not exist yet cannot be named inside a file that does. The sibling test "A second computeNextWork call on an unchanged vault returns capped-list members the first did not" carries the full account.
 
 **What this test does not settle.** Only reachability. It says nothing about page size, nothing about whether cursor state survives a crash between firings, and nothing about desirability, viability or usability — no operator is involved and none is asked.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/evidence/cursor-skips-late-arrivals.test.ts` — test/evidence/cursor-skips-late-arrivals.test.ts does not exist — no spec was collected, so nothing was measured

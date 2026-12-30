@@ -19,3 +19,6 @@ authorship: machine
 **Honest label on the red: this is a `no-spec` red, the weak kind.** `test/loop/wait-producer-census.test.ts` does not exist, so the command fails for a reason that would be identical for any question written on that path. This pass could not do better: instruments are validated as argv with no shell, so a `-t` name filter against the existing spec file was refused, and the pass may not write code. What partly redeems it is the paragraph above — the builder is not handed "create this file" but a named type, a named missing field, a named data source and a number.
 
 **What a green run does NOT settle.** Only the shape of the corpus. It says nothing about whether a completion-announcing producer is expressible in this harness, whether the operator wants it, or whether the foreign-state cases the parent candidate abandons matter more than the ones it covers. Feasibility answered mechanically leaves desirability, viability and usability exactly where they were.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/wait-producer-census.test.ts` — test/loop/wait-producer-census.test.ts does not exist — no spec was collected, so nothing was measured

@@ -9,6 +9,7 @@ threshold: >-
   the create-time guard refuses at least 2 of the 3.
 instrument: npx vitest run test/eval/create-time-bar-parity.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ sight: grounded
 **What a green here does NOT settle.** Nothing about whether the guard should be dropped. Establishing that the guard produces false refusals leaves the operator's risk call — "Ask the operator, with the 2026-08-09 vacuous-red count in hand, whether the write-time numeric-bar check may be relaxed" — exactly where it was. Feasibility answered mechanically; desirability and viability untouched.
 
 **Category:** feasibility.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/eval/create-time-bar-parity.test.ts` — test/eval/create-time-bar-parity.test.ts does not exist — no spec was collected, so nothing was measured

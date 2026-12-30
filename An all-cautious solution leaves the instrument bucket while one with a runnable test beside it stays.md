@@ -115,3 +115,6 @@ _Method: first-party `ost_read_repo` full read of `test/ost/flag-humans-required
 - Keep "every": say so here, and treat the shipped rule as the thing to change.
 
 **How sure.** The "any" reading comes from the shipped spec's header and its fixtures, none of which holds a mixed solution. The function body was not read: `src/eval/buildable.ts` is now 29,243 bytes and truncates before it. Nothing was executed.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/eval/lane-aware-instrument-bucket.test.ts` — test/eval/lane-aware-instrument-bucket.test.ts does not exist — no spec was collected, so nothing was measured

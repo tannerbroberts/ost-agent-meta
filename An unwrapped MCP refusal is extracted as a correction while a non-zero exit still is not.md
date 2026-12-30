@@ -28,3 +28,6 @@ A third case is worth pinning in the same file because it is the regression the 
 **It is written this way because the stronger form is not expressible on this surface, not as a shortcut.** The instrument grammar in `src/knowledge/instruments.ts` accepts exactly `npx vitest run <path>.test.ts`; a `-t` filter naming one assertion inside the existing `corrections-ledger.test.ts` is rejected twice over, as shell punctuation and as an unknown form. So the choice available was a bare new path or nothing. This is already recorded on "My instruments are red because a file is absent, not because the behaviour is", measured at the tool boundary on 2026-08-21, and this test is another instance of it rather than a new finding.
 
 **What a green here does not settle.** That the ledger stays readable in practice — this is two fixtures, not the 588 harvested sessions sitting in this vault, and the noise question can only be answered by replaying those. It settles the mechanism, not the consequence. And it says nothing at all about desirability: no evidence here bears on whether carrying these corrections forward changes what any later session writes.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/corrections-envelope.test.ts` — test/loop/corrections-envelope.test.ts does not exist — no spec was collected, so nothing was measured
