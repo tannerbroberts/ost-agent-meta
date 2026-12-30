@@ -30,3 +30,4 @@ That third assertion is where the assumption is genuinely at risk. A list gives 
 ## Instrument Log
 - 2026-08-10 **no-spec** (exit none) `npx vitest run test/ost/multi-source-mapping.test.ts` — test/ost/multi-source-mapping.test.ts does not exist — no spec was collected, so nothing was measured [repeated 176 more time(s) through 2026-08-21]
 - 2026-12-30 **red** (exit 1) `npx vitest run test/ost/multi-source-mapping.test.ts` — ❯ test/ost/multi-source-mapping.test.ts (3 tests | 2 failed) 21ms [failed at 1,020ms, failed again at 910ms — regression, not contention; the re-run agrees and the red stands.] [spec ae863b891741]
+- 2026-12-30 **green** (exit 0) `npx vitest run test/ost/multi-source-mapping.test.ts` — Duration  590ms (transform 266ms, setup 0ms, collect 384ms, tests 19ms, environment 0ms, prepare 35ms) [spec ae863b891741]
