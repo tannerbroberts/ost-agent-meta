@@ -40870,3 +40870,4 @@
 {"ts":"2026-12-30T19:49:49.016Z","tool":"ost_judge_test","ok":true,"ms":13,"surface":"mcp","argBytes":1973,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3","touched":["Count how many registered subcommands need an allowlist entry before the list stops meaning anything.md"]}
 {"ts":"2026-12-30T19:49:59.170Z","tool":"ost_append_to_node","ok":true,"ms":97,"surface":"mcp","argBytes":1931,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3","touched":["A shipped CLI command must appear in an automation script or be declared unwired.md"]}
 {"ts":"2026-12-30T19:50:03.073Z","tool":"ost_append_to_node","ok":true,"ms":38,"surface":"mcp","argBytes":1244,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
+{"ts":"2026-12-30T19:50:04.234Z","tool":"ost_ingest_inbox","ok":true,"ms":67,"surface":"mcp","argBytes":2,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3"}
