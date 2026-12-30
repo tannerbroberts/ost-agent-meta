@@ -469,3 +469,14 @@ Six lines, per this branch's convention. Deliberately **not** another census —
 **Limits.** Ten is what the phrase `Left for a human: `ost-agent lane` reaches; a pass that recorded the same judgement in different words is missed, and that error understates the count. The two dates are the dates the *sweeps* wrote, not dates anyone confirmed a human saw the ask, so "unanswered for 44 days" measures how long the line has sat on disk and not how long a person has been sitting on a decision. The claim that these ten are absent from `outstandingAsks` rests on the 67/67 label match established 2026-09-12 and re-confirmed this pass, plus the zero-overlap check, not on reading the queue's membership row by row. Whether the ten judgements are *correct* is untested — a dated reading is still one pass's reading. Nothing was executed, no rung moved, no instrument set, no lane set, no status changed, no node created. `ost_check` is withheld on this surface, so this write is unverified by the invariant checker by design.
 
 _Method: read-only `Grep` over this vault's own `*.md` — the multiline AssumptionTest-frontmatter match used to re-derive the 134/67/67 partition, plus searches for the lane-ask phrasing and its dates — and this firing's own `ost_next_work` response. Observed structure of this vault, read first-party; it grounds feasibility, not desirability._
+
+## 2026-12-30: for labelled work, this need now looks met
+
+A solution with a `humans-required` test no longer appears in `solutionsMissingInstruments`, and the bucket fell from 70 to 37. The findings above that say the bucket ignores the lane describe the code before this change. `test/eval/evidence-agnostic-coverage.test.ts` pins the new rule; its header says the defect was seen on a non-software goal on 2026-12-28.
+
+**What is left:**
+- 37 solutions whose tests nobody has labelled. The decision may be written in their prose, but the sweep reads only the lane.
+- `permitFrom` still tells a reader to add an instrument to a `humans-required` test.
+- The new rule and the first candidate's test disagree about solutions with mixed tests. See "An all-cautious solution leaves the instrument bucket while one with a runnable test beside it stays".
+
+Whether to close this need is a person's call.
