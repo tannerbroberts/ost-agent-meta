@@ -25,3 +25,6 @@ authorship: machine
 **Honest grade of this instrument: weak today, by its own label.** `test/loop/wait-escalation.test.ts` does not exist yet, so the command currently fails as `no-spec`. It would fail that way whatever question was written here, it mints no build permit, and it does not count as the red this test needs. This surface cannot write a spec file. A builder's first job is to write assertions 1–4 above, after which the command should fail on assertion 2 against today's shim. That is the specific red this test is designed to produce. If assertion 2 passes the moment the file exists, the instrument is wrong and should be replaced, not celebrated.
 
 **What this does NOT settle.** Only feasibility: that the shim *can* carry the record. It says nothing about whether escalating is wise. That question is "Count the recorded expiries that later succeeded against those whose condition could never have become true", which stays humans-required. It also says nothing about the key-defeat problem the solution's prose records: a caller that renames its output file between attempts still gets a fresh 300s, and a green here does not fix that.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/wait-escalation.test.ts` — test/loop/wait-escalation.test.ts does not exist — no spec was collected, so nothing was measured

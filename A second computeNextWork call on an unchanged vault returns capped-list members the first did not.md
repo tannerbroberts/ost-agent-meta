@@ -21,3 +21,6 @@ Today the two calls return an identical list, because selection is an ascending 
 The path was chosen with repo sight (`test/mcp/` listed on 2026-08-27, 29 files, none by this name), so it is a deliberately new spec rather than a guess at an existing one.
 
 **What this test does not settle.** It measures only that the window moves. Nothing about whether it moves at a useful rate, nothing about whether the items it surfaces are worth the firing's attention, and nothing about desirability, viability or usability — a green here proves the carousel turns, not that anyone is better off for it. It also does not by itself settle the call-versus-firing hazard in the parent assumption: a spec that calls `computeNextWork` twice in one process would go green on exactly the behaviour that would make the mechanism useless in production, so the spec must stamp per firing and assert that too.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/mcp/window-advances-per-firing.test.ts` — test/mcp/window-advances-per-firing.test.ts does not exist — no spec was collected, so nothing was measured

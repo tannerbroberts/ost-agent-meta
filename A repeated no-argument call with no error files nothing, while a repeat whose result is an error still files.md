@@ -36,3 +36,6 @@ There is at least one generator of no-error repeats that fires by construction r
 **What it means for this test specifically.** Fixture case 1 is not a hypothetical shape. It is a transcription of what every well-behaved firing produces, which raises this test's value: the behaviour it pins is the one the corpus exercises most. It does not lower the bar or change either assertion, and it does not settle the census — the share of the 441 unmapped records that are of this kind is still unmeasured, and the share is what decides whether suppression is worth building.
 
 _Source: first-party read of `src/adapters/transcript.ts` via `ost_read_repo`, plus this sweep's own ingest output. No test was run and no result is recorded; the instrument above is still red and still uncleared._
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/adapters/transcript-retry-inference.test.ts` — test/adapters/transcript-retry-inference.test.ts does not exist — no spec was collected, so nothing was measured

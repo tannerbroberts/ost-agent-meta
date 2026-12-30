@@ -8,6 +8,7 @@ threshold: >-
   resolves to exactly 1 named branch from stored records alone; today 0 of 1 do
 instrument: npx vitest run test/loop/per-firing-branch-budget.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -27,3 +28,6 @@ sight: grounded
 **Why a new spec path.** `test/loop/` holds `spend.test.ts` and `spend-ceiling.test.ts`; both spec the rolling-window ceiling, and both are green. Pointing at either would meet `verifyInstrument`'s first-run green refusal and could never produce an observation.
 
 _Grounded in first-party `ost_read_repo` reads of `src/config/schema.ts`, `src/telemetry/usage.ts` and `test/loop/spend-ceiling.test.ts`. Nothing executed. Rung stays at the `assertion` floor._
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/per-firing-branch-budget.test.ts` — test/loop/per-firing-branch-budget.test.ts does not exist — no spec was collected, so nothing was measured

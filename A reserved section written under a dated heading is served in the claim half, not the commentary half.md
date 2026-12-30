@@ -27,3 +27,6 @@ Drive `readNodeBody` from `src/mcp/node-body.js` against fixture nodes whose bod
 **Honest note on this instrument's strength.** `test/mcp/node-body-claim-split.test.ts` does not exist, so today this command fails with no spec found rather than on an assertion. By this repository's own standard that is the weak kind of red: it would fail identically for any question written on that path, so it grants no build permit and this test is not finished until the spec exists and an assertion in it fails. The assertions above are written out in full for that reason — the deliverable is the failing spec, not the filename.
 
 Unvalidated. Agent-proposed 2026-08-31.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/mcp/node-body-claim-split.test.ts` — test/mcp/node-body-claim-split.test.ts does not exist — no spec was collected, so nothing was measured

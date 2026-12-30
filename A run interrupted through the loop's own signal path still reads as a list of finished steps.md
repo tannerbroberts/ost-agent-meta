@@ -27,3 +27,6 @@ _Proposed, not run. No result is recorded and this node's rung is unchanged._
 
 ## History
 - 2026-08-23 body edited — The node as created opened with "**Lane: compute-only.**" — a lane declared in prose by the agent that wrote it. `ost_next_work` classified the test into `needsHumans` on the same pass, so the node was answering the run-me-unattended question twice and in two different ways. Prose never promotes a test into compute's reach; only a human's `ost-agent lane --set` does. Removing the declaration rather than restating it, so the node carries no claim about its own lane and the label stays the human's to set. Nothing else changed: the belief under test, the assertion the spec must make, the honest accounting of what the red is worth, and the not-settled-by-this list are all carried through verbatim.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/journal-cli-interruption.test.ts` — test/loop/journal-cli-interruption.test.ts does not exist — no spec was collected, so nothing was measured

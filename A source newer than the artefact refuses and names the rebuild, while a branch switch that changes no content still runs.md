@@ -25,3 +25,6 @@ Four cases over a fixture checkout, chosen so the two failure directions are sep
 **What a green here does not settle.** It measures the predicate, not the product. It says nothing about whether an operator wants to be blocked rather than warned — the tree already carries "Ask the operator whether they'd rather a warning let the write through than have it hard-blocked" for that, and it is a human's answer. It says nothing about the cost of running the check ahead of six sequential CLI invocations, and nothing about desirability or viability: a checker that is accurate is still a checker nobody asked for.
 
 ⚠️ Proposed only — the agent does not run tests or record results.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/cli/stale-artefact-refusal.test.ts` — test/cli/stale-artefact-refusal.test.ts does not exist — no spec was collected, so nothing was measured
