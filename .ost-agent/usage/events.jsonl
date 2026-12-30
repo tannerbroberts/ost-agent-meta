@@ -40871,3 +40871,6 @@
 {"ts":"2026-12-30T19:49:59.170Z","tool":"ost_append_to_node","ok":true,"ms":97,"surface":"mcp","argBytes":1931,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3","touched":["A shipped CLI command must appear in an automation script or be declared unwired.md"]}
 {"ts":"2026-12-30T19:50:03.073Z","tool":"ost_append_to_node","ok":true,"ms":38,"surface":"mcp","argBytes":1244,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3","touched":["Every session leaves an evidence record that restates a need the tree already holds.md"]}
 {"ts":"2026-12-30T19:50:04.234Z","tool":"ost_ingest_inbox","ok":true,"ms":67,"surface":"mcp","argBytes":2,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3"}
+{"ts":"2026-12-30T19:50:06.629Z","tool":"ost_next_work","ok":true,"ms":194,"surface":"mcp","argBytes":62,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3"}
+{"ts":"2026-12-30T19:50:07.021Z","tool":"ost_next_work","ok":true,"ms":662,"surface":"mcp","argBytes":2,"session":"mcp-df6d6fae-e5dd-4987-91e5-c067e7e5b5a3"}
+{"ts":"2026-12-30T20:54:39.528Z","tool":"ost_ingest_inbox","ok":true,"ms":119,"surface":"mcp","argBytes":2,"session":"mcp-0da21322-7efd-4a35-abf8-d4a590faa88a"}
