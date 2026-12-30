@@ -19,3 +19,6 @@ authorship: machine
 **What kind of red this is.** `test/ost/human-set-lane-audit.test.ts` does not exist, so this is a `no-spec` red — vacuous in the sense that any question written on that path would be equally red. An unattended sweep holds no write grant on the product repository and so cannot author the failing assertion that would make it a real one. The bound threshold above is what a builder acts on in the meantime.
 
 **What a green here does not settle.** Only that the two writers are separable today. It does not establish that any lane in this vault was in fact human-set — that census is a separate question and, if the answer is none, this candidate excludes nothing and its own kill criterion fires. Nor does it touch desirability or viability.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/ost/human-set-lane-audit.test.ts` — test/ost/human-set-lane-audit.test.ts does not exist — no spec was collected, so nothing was measured

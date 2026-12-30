@@ -26,3 +26,6 @@ Run the same six subcommands the committed automation runs — `build-check`, `g
 **What a green here does not settle.** Only cost. It says nothing about whether a loader introduces behaviour differences that appear solely after bundling — a real risk this candidate's own prose names and no timing test can see — and nothing about desirability or viability. A fast loader is still a change nobody has asked for.
 
 ⚠️ Proposed only — the agent does not run tests or record results.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/perf/loader-vs-bundle-cold-start.test.ts` — test/perf/loader-vs-bundle-cold-start.test.ts does not exist — no spec was collected, so nothing was measured

@@ -23,3 +23,6 @@ authorship: machine
 **Honest label on the red: `no-spec`, the weak kind.** `test/loop/wait-expiry-status.test.ts` does not exist, so today's failure is the one any question written on that path would produce. The stronger form — an assertion filter against the existing spec file — is not expressible here, because instruments are validated as argv with no shell and quoted `-t` filters are refused. What the paragraphs above give the builder instead of a blank file: two named runs, the file and line of the assertion that must change, and the regression direction the second run exists to catch.
 
 **What a green run does NOT settle.** That the reserved number is the *right* one — whether to borrow 124 from `timeout(1)` or pick a private status is the argument the sibling candidate carries, and this test is deliberately agnostic about which number is used. It also says nothing about whether any caller will ever branch on the distinction, which is a question about how the loop is written and not about what the shim can express.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/wait-expiry-status.test.ts` — test/loop/wait-expiry-status.test.ts does not exist — no spec was collected, so nothing was measured

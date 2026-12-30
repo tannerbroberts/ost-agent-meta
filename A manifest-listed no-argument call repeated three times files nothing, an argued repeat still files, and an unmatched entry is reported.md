@@ -24,3 +24,6 @@ authorship: machine
 **Which kind of red this is, honestly: `no-spec`.** The file does not exist, so today's red is the weak kind and grants no build permit. The instrument grammar admits only `npx vitest run <path>.test.ts`, and the existing transcript spec passes. What this node adds over a bare filename is the fixture and the three assertions above, plus the fact the build has to change: neither `TranscriptSourceOptions` nor `extractFriction` has anywhere to put a list today. Written as specified, it goes red on the first assertion against today's code, because all three `ost_next_work` calls after the first file as retries. That is when this test is finished.
 
 **What this does NOT settle.** Whether the founder keeps the manifest current, which is the sibling viability test and humans-required on purpose and the risk this candidate actually stands or falls on. Green here means suppression is buildable and safe on the cases named, not that the list will stay true.
+
+## Instrument Log
+- 2026-12-30 **no-spec** (exit none) `npx vitest run test/adapters/transcript-prescribed-manifest.test.ts` — test/adapters/transcript-prescribed-manifest.test.ts does not exist — no spec was collected, so nothing was measured
