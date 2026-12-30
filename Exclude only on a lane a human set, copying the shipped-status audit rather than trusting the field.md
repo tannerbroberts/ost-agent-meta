@@ -43,3 +43,11 @@ The bar, pre-committed: at least 1 human-set lane recognised and 0 agent-set lan
 The spec does not exist yet, so the command is red for the weak reason; the bound threshold above is what carries a builder across that gap.
 
 The test title is quoted rather than wikilinked on purpose: its one backlink belongs to its parent assumption.
+
+## 2026-12-30: the risk this candidate names is now live
+
+A `humans-required` test now takes its solution out of the instrument bucket (`testNamesItsAnswer`, pinned by `test/eval/evidence-agnostic-coverage.test.ts`). That spec's fixtures set the lane directly on the node, with no human `lane --set` behind it, and the solution is still treated as covered. So the bare field appears to be trusted, which is what this candidate argues against: an agent that passes `humansRequired:` because it could not think of a command clears its own work from the queue.
+
+**Against this candidate.** The census on "The bucket gains the lane filter the function two doors down already has" looked for lanes set by default rather than by judgement and found 0 in 25 traced entries. The risk is open, but it has not been seen here.
+
+The function body was not read, so "the field is trusted" rests on the spec's fixtures. Nothing was executed.
