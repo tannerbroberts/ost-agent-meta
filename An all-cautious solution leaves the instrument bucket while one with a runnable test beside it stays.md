@@ -101,3 +101,17 @@ Three lines, per this branch's convention. It closes part of a limit the 2026-09
 **Nothing else about this node changed.** Its instrument still points at the weak `no-spec` red, correctly, and this pass re-derived the grammar constraint in the 2026-09-01 section above independently from `src/knowledge/instruments.ts` and found it unchanged — one form, anchored end-to-end, `SHELL_METACHARACTERS` still rejecting quotes. Its bound threshold, its three fixture cases, the fourth control case the 2026-09-09 section asks for, and its statement of what a green does not settle are untouched. Nothing was executed, no instrument set, no lane set, no rung moved, no status changed, no node created. `ost_check` is withheld on this surface, so this write is unverified by the invariant checker by design.
 
 _Method: first-party `ost_read_repo` full read of `test/ost/flag-humans-required.test.ts` and `src/knowledge/instruments.ts`, a full read of `src/eval/buildable.ts` (truncated at 23,611 bytes, exactly at the `solutionsMissingInstruments` doc comment), and directory listings of `test/`, `test/ost/`, `test/eval/`, `test/gate/`, `test/instruments/`, `test/config/` and `test/loop/`. Observed structure of the product's own spec suite; it grounds feasibility, not desirability._
+
+## 2026-12-30: do not write this spec as designed until a person has ruled on it
+
+**What shipped.** `test/eval/evidence-agnostic-coverage.test.ts` (read whole) pins a new predicate, `testNamesItsAnswer`, exported from `src/eval/buildable.ts`. A solution is covered "when one of its tests says how it will be answered": a command, a person, or a recorded verdict. The first half of this test's bar is asserted there: a solution whose only test is `humans-required` leaves the bucket, and one whose only test is prose stays.
+
+**The conflict.** The shipped rule needs **any** one test. This node's second fixture case needs **every** test: a solution with one `humans-required` test beside one compute-runnable test must stay listed. Under the shipped rule that solution should leave. So the spec as designed would probably fail, and the way to turn it green would be to undo a deliberate product change.
+
+**Why it matters now.** The changelog says the build loop now writes missing specs first (`ost-agent buildable --spec-first`). This node names an unwritten spec and has a bound threshold, so it may be picked up. Its solution's status is still open, so I expect nothing withholds it.
+
+**For a person to choose:**
+- Accept "any": defer "The bucket gains the lane filter the function two doors down already has", because the need it served is met.
+- Keep "every": say so here, and treat the shipped rule as the thing to change.
+
+**How sure.** The "any" reading comes from the shipped spec's header and its fixtures, none of which holds a mixed solution. The function body was not read: `src/eval/buildable.ts` is now 29,243 bytes and truncates before it. Nothing was executed.
