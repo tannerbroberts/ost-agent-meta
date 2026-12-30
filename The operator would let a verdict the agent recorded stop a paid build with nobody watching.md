@@ -5,6 +5,7 @@ evidence: assertion
 authorship: machine
 ---
 #Assumption #unvalidated #evidence/assertion
+[[Ask the operator whether an agent's refuted verdict may withhold a build permit]]
 
 **Risk category: desirability, with a trust risk behind it.** Most verdicts in this vault would come from the agent. The belief is that the operator accepts one of those halting a build, because stopping is the cautious direction.
 
