@@ -40835,3 +40835,4 @@
 {"ts":"2026-12-30T18:38:55.943Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":36,"session":"mcp-c0bd5c42-09db-46d9-b0fc-b218610ff7f1"}
 {"ts":"2026-12-30T18:38:56.198Z","tool":"ost_read_tree","ok":true,"ms":270,"surface":"mcp","argBytes":96,"session":"mcp-c0bd5c42-09db-46d9-b0fc-b218610ff7f1"}
 {"ts":"2026-12-30T18:39:07.313Z","tool":"ost_append_to_node","ok":true,"ms":71,"surface":"mcp","argBytes":1899,"session":"mcp-c0bd5c42-09db-46d9-b0fc-b218610ff7f1","touched":["Supervisor heartbeat consumes run journals and alerts on error.md"]}
+{"ts":"2026-12-30T18:39:08.466Z","tool":"ost_ingest_inbox","ok":true,"ms":68,"surface":"mcp","argBytes":2,"session":"mcp-c0bd5c42-09db-46d9-b0fc-b218610ff7f1"}
