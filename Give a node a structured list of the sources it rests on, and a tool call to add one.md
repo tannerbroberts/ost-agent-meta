@@ -3,6 +3,7 @@ type: Solution
 source: 'agent-ideation:2026-08-22-unattended-sweep'
 created: '2026-08-22'
 evidence: assertion
+authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[A node can carry several sources without breaking the readers that assume it carries exactly one]]
@@ -26,3 +27,13 @@ npx vitest run test/evidence/multi-source-node.test.ts
 ```
 
 Green means a list-valued `source` does not break the five surfaces that read the field, and — the harder half — that none of them silently reports the first source as the whole truth. It is a `no-spec` red today. It settles the mechanical blast radius only: what rung a node resting on sources of differing standing should be capped at is a design question left open by a green run, and is stated as such on the assumption beneath this.
+
+## 2026-12-30: the first half appears to be built, so what is left is the tool call
+
+`source` can now be a list, in frontmatter and in `ost_create_node` (read in the product's `CHANGELOG.md` and `src/ost/cited-sources.ts`). Existing single-string nodes are read unchanged, so the migration over about 1,400 nodes that this body counts as a cost was not needed.
+
+**What remains is the part that would drain the queue here**: a call that adds a source to an existing node. Nearly every record waiting in this vault restates a need that already has a node, and a list that can only be set at creation does not help those. The candidate is therefore much cheaper than its body says: one tool over a field that already holds lists. The open design question is the same as before, whether a pass should be able to clear its own work list this way.
+
+**Its instrument needs a look before anyone builds.** "Give one node two sources and check every reader of the source field still answers" tests the half that now exists, not the missing call. It could pass on arrival once its spec is written.
+
+**Limits.** Source read, nothing run. I did not find out whether `ost_merge_nodes` carries a merged node's sources onto the survivor: `src/ost/vault.ts` is cut off before that function on this surface.
