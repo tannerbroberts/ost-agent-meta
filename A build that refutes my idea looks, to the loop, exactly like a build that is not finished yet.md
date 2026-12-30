@@ -35,3 +35,13 @@ authorship: machine
 **For a firing that meets a refuted target:** adding prose to the solution node can re-arm the loop. Put the finding on the test, or leave the node alone, unless its status is changing too. This pass did not touch that solution for that reason.
 
 **Limits.** One automated note. The permit half matches `src/eval/buildable.ts` as read today; the counter half was not checked, because the build script was not readable here.
+
+## 2026-12-30, later firing: the loop went back to the refuted target after filing its own "stuck" note
+
+The stuck note is stamped 20:52Z and says the loop "will keep passing over this target" until the node changes. `TRANSCRIPT:97bdea2f-7030-48fb-b28a-92488e47d58e`, stamped 21:38Z, is a further build session that opens with `buildable "A shipped CLI command must appear in an automation script or be declared unwired"`, looks up PR 332, then searches the build script for `stuck|attempt|hash|skip|deferred`. With `a89c5a6f` (18:18Z), `62429b01` (18:37Z) and `2a2d8f4a` (19:39Z), at least four sessions today worked on this one target.
+
+**What this adds.** The stuck note did not end the spending. The section above gives the builder's explanation (a changed node file resets the counter); this record fits it but does not prove it.
+
+**The stop available today is a person's decision:** set that solution to `deferred`. `src/eval/buildable.ts`, read again this firing, refuses a deferred solution and still consults no verdict. This pass did not defer it, because whether an agent's judgement may halt a build is the open question on "Ask the operator whether an agent's refuted verdict may withhold a build permit".
+
+**Limits.** The record shows truncated commands, not the session's outcome or cost. Its raw log was not readable here.
