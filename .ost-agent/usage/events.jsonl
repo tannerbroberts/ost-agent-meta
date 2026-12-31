@@ -41747,3 +41747,4 @@
 {"ts":"2026-12-31T14:20:24.973Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":461,"session":"mcp-bc4dfe70-5fd2-4d4c-a7bd-0b3e2776c8d0","touched":["I can't tell real friction from the loop doing exactly what I told it to do.md"]}
 {"ts":"2026-12-31T14:20:26.612Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":461,"session":"mcp-bc4dfe70-5fd2-4d4c-a7bd-0b3e2776c8d0","touched":["I can't tell real friction from the loop doing exactly what I told it to do.md"]}
 {"ts":"2026-12-31T14:20:28.055Z","tool":"ost_add_evidence","ok":true,"ms":0,"surface":"mcp","argBytes":424,"session":"mcp-bc4dfe70-5fd2-4d4c-a7bd-0b3e2776c8d0","touched":["I can't tell real friction from the loop doing exactly what I told it to do.md"]}
+{"ts":"2026-12-31T14:20:30.512Z","tool":"ost_ingest_inbox","ok":true,"ms":25,"surface":"mcp","argBytes":2,"session":"mcp-bc4dfe70-5fd2-4d4c-a7bd-0b3e2776c8d0"}
