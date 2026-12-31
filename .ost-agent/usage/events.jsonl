@@ -41459,3 +41459,4 @@
 {"ts":"2026-12-31T09:57:11.855Z","tool":"ost_read_tree","ok":true,"ms":66,"surface":"mcp","argBytes":78,"session":"mcp-8d0a2211-c256-48b1-bbc1-a4688276a113"}
 {"ts":"2026-12-31T09:57:23.770Z","tool":"ost_read_tree","ok":true,"ms":65,"surface":"mcp","argBytes":91,"session":"mcp-8d0a2211-c256-48b1-bbc1-a4688276a113"}
 {"ts":"2026-12-31T09:57:30.640Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":771,"session":"mcp-8d0a2211-c256-48b1-bbc1-a4688276a113","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
+{"ts":"2026-12-31T09:57:32.897Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":666,"session":"mcp-8d0a2211-c256-48b1-bbc1-a4688276a113","touched":["A string I meant literally is read as syntax, so the command fails instead of searching.md"]}
