@@ -41218,3 +41218,5 @@
 {"ts":"2026-12-31T05:34:05.560Z","tool":"ost_annotate","ok":true,"ms":27,"surface":"mcp","argBytes":641,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479","touched":["Give a node a structured list of the sources it rests on, and a tool call to add one.md"]}
 {"ts":"2026-12-31T05:34:07.806Z","tool":"ost_annotate","ok":true,"ms":25,"surface":"mcp","argBytes":766,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479","touched":["Let a friction record corroborate an existing opportunity instead of demanding a new node.md"]}
 {"ts":"2026-12-31T05:34:08.237Z","tool":"ost_ingest_inbox","ok":true,"ms":24,"surface":"mcp","argBytes":2,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:34:08.609Z","tool":"ost_next_work","ok":true,"ms":262,"surface":"mcp","argBytes":2,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T06:36:58.428Z","tool":"ost_ingest_inbox","ok":true,"ms":129,"surface":"mcp","argBytes":2,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949"}
