@@ -7,6 +7,7 @@ threshold: >-
   listing, and reported totals match between the two
 instrument: npx vitest run test/mcp/branch-grouped-buckets.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -17,3 +18,6 @@ sight: grounded
 **Pre-committed threshold:** zero items present in the flat listing are absent from the branch-grouped listing, every branch's items are contiguous in the grouped order, and the reported totals match between the two.
 
 **What this does not settle.** It is a feasibility measurement and nothing else. A green here says the grouping withholds nothing; it says nothing about whether the operator reads a chosen order as target selection, which is the sibling assumption and stays a person's answer. Nor does it say dwell actually improves — that a firing finishes a region is a separate observation over consecutive firings.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/mcp/branch-grouped-buckets.test.ts` — test/mcp/branch-grouped-buckets.test.ts does not exist — no spec was collected, so nothing was measured

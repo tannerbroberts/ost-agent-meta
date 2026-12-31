@@ -16,3 +16,6 @@ It then repeats the run with a prose note added to the solution after the second
 **Why it should fail today.** By the builder's account a lone stuck target is selected on every firing, so the count would be 10 of 10. The spec file does not exist yet, so the first run will read `no-spec`, the weak kind of failure.
 
 **What a pass does not settle.** Whether the freed firings do anything useful, and whether any stuck target ever succeeds on a later try.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/automation/stuck-target-backoff.test.ts` — test/automation/stuck-target-backoff.test.ts does not exist — no spec was collected, so nothing was measured

@@ -8,6 +8,7 @@ threshold: >-
   vacuous-red canary, accepts at least 4 of 5 valid ones, and recorded dissent
   rate is nonzero across the run.
 instrument: npx vitest run test/eval/dissent-canary-catch-rate.test.ts
+authorship: machine
 ---
 #AssumptionTest #machine-witness #goal-acquisition #unvalidated #evidence/assertion
 
@@ -18,3 +19,6 @@ One small, fast test of one belief: that a persona-diverse dissent panel reliabl
 **What the spec asserts.** `test/eval/dissent-canary-catch-rate.test.ts` constructs the corpus as fixtures, invokes the panel, and asserts the three measurements against the threshold. It is red today because neither the panel nor the spec exists — a `no-spec` red, which grants nothing; the deliverable is the failing spec, created through the normal branch/PR flow so main stays green, and this test is not finished until that spec exists and fails on an assertion rather than on a missing file.
 
 **What a green would NOT settle.** A passing panel proves the shallow canary classes are catchable. It says nothing about the three substrate risks named on the parent assumption — shared blind spots below the prompt layer, orchestrator capture, and dissent collapse against novel (non-canary) defect classes — and nothing about whether anyone wants machine-cleared permits at all. Feasibility answered here leaves desirability, viability and usability exactly where they were.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/eval/dissent-canary-catch-rate.test.ts` — test/eval/dissent-canary-catch-rate.test.ts does not exist — no spec was collected, so nothing was measured

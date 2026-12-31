@@ -5,6 +5,7 @@ source: 'INBOX:2026-07-22-adapter-reality.md'
 created: '2026-07-25'
 evidence: assertion
 instrument: npx vitest run test/security/no-secret-in-vault-or-history.test.ts
+authorship: machine
 ---
 #AssumptionTest #ported-from-ost-agent-vault #evidence/assertion
 
@@ -49,3 +50,6 @@ The note below asked the next pass with repository sight to make one decision �
 **What it does not settle.** Nothing was executed — this is a read of committed code. It does not establish that a secret *has* leaked; it establishes that nothing would notice if one did. And it says nothing about desirability: an operator's willingness to trust a broker with a secret is a separate belief, tested by "Ask five operators whether they would put their secret in a broker that acts for a run", which names people as the measurement.
 
 _First-party read of `src/security/broker.ts` and `src/security/credential-audit.ts` through `ost_read_repo`, 2026-08-09. Grounds feasibility, not demand. No test was run and no result is recorded._
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/security/no-secret-in-vault-or-history.test.ts` — test/security/no-secret-in-vault-or-history.test.ts does not exist — no spec was collected, so nothing was measured
