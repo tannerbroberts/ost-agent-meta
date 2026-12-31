@@ -186,6 +186,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:0316ae5c-1f3d-410e-a8fb-cc76619d4a2c — Filed as 10 retries and no error (2026-11-11), all reads and searches with arguments. Consistent with this need but not confirmed: call ids were not checked for this session. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:0463a4f6-a8bd-48e6-98e1-7f29c83542bb — Filed as 11 retries and no error (2026-11-21), all reads and searches with arguments. Consistent with this need but not confirmed: call ids were not checked for this session. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:050b4f91-1f6b-4cd6-8135-82ace66a7dbd — Filed as 6 retries and no error (2026-11-07), all reads with arguments. Consistent with this need but not confirmed: call ids were not checked for this session. Same loop as the other records here. [bears: supports]
+- 2026-12-31 TRANSCRIPT:18551d52-22a4-4514-89c4-b4cf98e4edbc — The previous discovery firing (2026-12-31), filed as 56 retries and 4 errors. By call id in the raw log, 54 of the retries are host copies of calls made once or of the closing ingest call; the other 2 are the closing ingest and next_work calls the procedure asks for. The 4 errors are 2 denied reads outside the granted folders, each copied once. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
