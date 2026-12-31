@@ -258,3 +258,22 @@ It also weakens the parent's candidate "Take the host's own error flag as the de
 **For anyone reading old records:** an even `tool_error` count may be half as many failures. Records from before the host began copying errors are not affected, and I did not find the date it began.
 
 **Limits.** Four sessions checked by id, one host version not identified, one operator's loop. The 42 files are a text match, not 42 confirmed double-counts. No spec was run. `ost_check` is withheld here, so this write is unverified by design.
+
+## 2026-12-31 (UTC, 08:50 firing): two patterns above no longer hold
+
+Both come from one build session, `920a70f2`, checked by call id in its raw log.
+
+**A call made on its own can be copied too.** Earlier sections found no single call copied. Here two were: a Bash call on line 113, copied on 115, and one on line 154, copied on 156. So the cause is wider than this node's title says: it is any call the host copies, not only parallel ones.
+
+**A copy's text can differ from the original.** For two Bash calls (lines 69 and 113), the first line holds the command without its opening `cd /Users/tanner/ost-agent-meta && `, and the host's copy on lines 78 and 115 keeps it. `extractFriction` compares tool name plus input, so it would see two different calls and file no retry. The record is consistent with that: neither command appears among its 14 retries.
+
+**What it changes for the candidates beneath:**
+- "Take the host's tool_use id as the identity of a call, and build no notion of a repeated call here" is unaffected, because the id is the same on both lines. A test fixture whose copy has different text would be worth adding.
+- "Scan only the entries that are conversation turns, so the host's request copies never reach the retry check" is also unaffected.
+- Any fix that spots copies by matching their text would miss these.
+
+It also means a filed retry count can miss some copies, so it is not a reliable count of copies either.
+
+**One retry in this session was real.** The session wrote its report file, was refused because it had not read the file first, read it, and wrote the same text again.
+
+**Limits.** One session. Why the host drops the `cd` is not known, and only these two calls were compared. No spec was run. `ost_check` is withheld here, so this write is unverified by design.
