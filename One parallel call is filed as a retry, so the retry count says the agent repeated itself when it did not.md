@@ -209,3 +209,29 @@ All 60 were made once. No call in the set had two ids. For these, the entries' c
 **What this means for the solutions beneath.** The newest session with a missing log ran on 2026-11-30; the oldest I found with one ran on 2026-12-03. That looks like logs being removed after about a month, which is inferred from those dates and not from any setting. If so, a record can only be sorted into "copied" or "really repeated" when it is harvested, or within weeks. A fix that acts at harvest time corrects new records and leaves the older backlog undecidable.
 
 **Limits.** Grep and `ost_read_repo` calls in these sessions were not checked. Six sessions of one loop on one host. `ost_check` is withheld here, so this write is unverified by design.
+
+## 2026-12-31 (UTC, later firing): errors are double-counted too
+
+**This replaces the 2026-10-17 finding** that no host copy carries an error. That was true of the logs then. It is not true now.
+
+A Grep over this vault's session logs finds 45 `api-request-blob` lines containing `"is_error":true`, in 42 files. In four sessions I compared the ids, and every real error was filed twice:
+
+| Session | Real errors | Errors filed |
+|---|---|---|
+| `f184506e` | 1 | 2 |
+| `6747a7aa` | 1 | 2 |
+| `e8f801e4` | 1 | 2 |
+| `980d62da` | 2 | 4 |
+
+**The cause is in the code.** `extractFriction` in `src/adapters/transcript.ts`, read this firing, pushes an event for every `is_error` block and never checks whether that `tool_use_id` was already reported.
+
+**What it changes for the three candidates beneath:**
+- "Take the host's tool_use id as the identity of a call, and build no notion of a repeated call here" must key the error path on the id as well. Fixture 3 of its test already asks for that.
+- "Scan only the entries that are conversation turns, so the host's request copies never reach the retry check" would remove both kinds of copy.
+- "Mark each retry with whether its call id was new, and leave the decision to discount it with the reader" covers retries only, so doubled errors would remain.
+
+It also weakens the parent's candidate "Take the host's own error flag as the definition of friction instead of authoring one here": the flag is copied too, so that count would be inflated unless copies are removed.
+
+**For anyone reading old records:** an even `tool_error` count may be half as many failures. Records from before the host began copying errors are not affected, and I did not find the date it began.
+
+**Limits.** Four sessions checked by id, one host version not identified, one operator's loop. The 42 files are a text match, not 42 confirmed double-counts. No spec was run. `ost_check` is withheld here, so this write is unverified by design.
