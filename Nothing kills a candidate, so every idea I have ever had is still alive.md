@@ -4,6 +4,7 @@ status: unvalidated
 source: 'INBOX:2026-07-24-founder-theory-purpose-levels-and-telemetry.md'
 created: '2026-07-25'
 evidence: assertion
+authorship: machine
 ---
 #Opportunity #unvalidated #needs-customer-interview #founder-theory #evidence/assertion
 [[Pre-committed kill criteria attached to every candidate at birth]]
@@ -38,3 +39,6 @@ Evidence: `INBOX:2026-07-24-founder-theory-purpose-levels-and-telemetry.md`
 ## Evidence — the same falsified target surfaced a third time (mapped 2026-08-19)
 
 `INBOX:2026-08-19-build-loop-stuck-ask-the-open-question-first-and-offer-options-only-once-the-.md`: the build loop re-selected "Ask the open question first, and offer options only once the frame is agreed" a third time (after #130 and the 2026-08-16 stuck-target note, now #171) and re-derived the identical falsification (two-stage costs 92 operator turns vs one-stage's 72 across 46 recorded questions) — tsc clean, vitest red on exactly the one pre-committed assertion, NOT MERGED. The solution's status is already `deferred`, yet the build loop selected it as a target again after that status was set, which is itself worth a human's attention: this node's claim ("nothing kills a candidate automatically") may extend to "deferred doesn't stop the loop from re-selecting," not just "falsified doesn't stop accumulation." Evidence class: observed.
+
+## Standing
+- 2026-12-31 **keep** (reviewed by agent:mcp) — The node claims that ideas are never retired. The two contrary reports beneath it concern one candidate's mechanics: its release rule, and a stuck count that is kept but not obeyed. Neither describes an idea being retired by the system. They describe one that stayed alive after its belief was found false. What would count against this need is candidates being dropped as a matter of course, and neither report shows that. [contrary: 2] [weighed: INBOX:2026-12-30-build-loop-stuck-a-shipped-cli-command-must-appear-in-an-automation-script-or.md; TRANSCRIPT:1abffb71-50be-4ce8-95dc-4d30f425efa5]
