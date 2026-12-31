@@ -41299,3 +41299,4 @@
 {"ts":"2026-12-31T06:39:37.382Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949"}
 {"ts":"2026-12-31T06:39:37.693Z","tool":"ost_next_work","ok":true,"ms":71,"surface":"mcp","argBytes":62,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949"}
 {"ts":"2026-12-31T06:39:42.110Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":418,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
+{"ts":"2026-12-31T06:39:43.741Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":413,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
