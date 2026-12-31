@@ -10,6 +10,7 @@ threshold: >-
   attempts with the hash changed, it appears 1 time out of 1
 instrument: npx vitest run test/loop/disputed-target-exclusion.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -20,3 +21,6 @@ sight: grounded
 **Why it is red today, and what kind of red.** `test/loop/disputed-target-exclusion.test.ts` does not exist — a **no-spec red**, declared as such; it mints no permit until the spec exists and fails on an assertion. The assertion is expected to fail genuinely: the preflight in `examples/automation/build-pass.sh`, read this pass, builds its candidate list from `gate` and `buildable` over the vault and reads no per-target history; the "after 2 attempts" note is produced *after* selection, not consulted before it. The recorded third selection on 2026-08-19 is the observation this spec encodes.
 
 **What a green does NOT settle.** Whether two is the right number, whether a refuted idea and a badly built one deserve the same stand-down, and whether the disputed marker ever reaches discovery in a form it acts on. Feasibility of exclusion only.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/loop/disputed-target-exclusion.test.ts` — test/loop/disputed-target-exclusion.test.ts does not exist — no spec was collected, so nothing was measured

@@ -10,6 +10,7 @@ threshold: >-
   that differs without the expression refusing — refutes the assumption.
 instrument: npx vitest run test/eval/census-expression-fidelity.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -24,3 +25,6 @@ The 4 and their recorded figures, so the bar is checkable and not a promise to c
 **Read the red honestly.** **No-spec red**: the file does not exist, this surface cannot author it, and today the command fails for a reason no different from any other question written on that path. The bound threshold above is what makes it a usable build permit anyway (`src/eval/buildable.ts` keeps a permit on a `no-spec` run when the threshold is bound). The absent mechanism, named from the code so the builder is not guessing: there is no expression type anywhere under `src/eval/` — `rollup.ts` derives its figures from hard-coded field reads, not from anything a node could store.
 
 **What a green does not settle.** Only that the language is faithful on four known cases, all from one node, all about denial counts. It says nothing about the censuses this tree has not written yet, nothing about whether recomputing at read time is fast enough to sit in a render path, and nothing about whether an operator wants a live number instead of a dated one — that last is a preference no fixture holds.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/eval/census-expression-fidelity.test.ts` — test/eval/census-expression-fidelity.test.ts does not exist — no spec was collected, so nothing was measured

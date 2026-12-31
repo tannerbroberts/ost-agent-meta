@@ -10,6 +10,7 @@ threshold: >-
   rather than narrowed.
 instrument: npx vitest run test/adapters/rolling-shape-record-fidelity.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -24,3 +25,6 @@ The 4, stated so nobody can pick easier ones after seeing the result: (1) 91 occ
 **Two of the four are expected to fail, and that is the point.** The assumption's own body reasons that a scalar counter loses findings (2) and (3). This test is written to make that a recorded refutation rather than an argument — the value is in the result being on the tree, not in the outcome being a surprise.
 
 **What this does not settle.** Whether shapes can be identified reliably enough to key records by them, which is a separate belief and the other half of this candidate's risk; and whether a shorter queue is worth anything to the operator, which is nobody's stated preference and no spec's business.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/adapters/rolling-shape-record-fidelity.test.ts` — test/adapters/rolling-shape-record-fidelity.test.ts does not exist — no spec was collected, so nothing was measured

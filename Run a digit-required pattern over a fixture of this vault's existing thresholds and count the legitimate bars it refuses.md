@@ -9,6 +9,7 @@ threshold: >-
   threshold
 instrument: npx vitest run test/security/threshold-schema-pattern.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -19,3 +20,6 @@ sight: grounded
 **Why it is red today, and which kind of red.** The spec file does not exist — a **no-spec red**, declared as such: vacuous until written, no permit. Once written, it is red on a specific assertion: the current schema carries no pattern on `threshold`, so `validateToolInput` reports nothing and the check happens later, by hand, in the tool body. The fixture's non-numeric bars are the part most likely to keep it red after a naive build, which is the point: a pattern that refuses "the guard refuses the write" has traded one wrong refusal for another.
 
 **What it does not settle.** Whether an unconditional rule is the right rule — that is a judgement about what a threshold is for — and nothing about how the message reads to a session, which the reworded-refusal sibling tests.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/security/threshold-schema-pattern.test.ts` — test/security/threshold-schema-pattern.test.ts does not exist — no spec was collected, so nothing was measured
