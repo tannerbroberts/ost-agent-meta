@@ -45,3 +45,11 @@ The stuck note is stamped 20:52Z and says the loop "will keep passing over this 
 **The stop available today is a person's decision:** set that solution to `deferred`. `src/eval/buildable.ts`, read again this firing, refuses a deferred solution and still consults no verdict. This pass did not defer it, because whether an agent's judgement may halt a build is the open question on "Ask the operator whether an agent's refuted verdict may withhold a build permit".
 
 **Limits.** The record shows truncated commands, not the session's outcome or cost. Its raw log was not readable here.
+
+## 2026-12-31 (UTC): a fifth session on the refuted target, and it says it built nothing
+
+`TRANSCRIPT:823d035f-e59d-472a-815c-2b46c9b21c9c`, stamped 02:03Z, opens with `buildable` on "A shipped CLI command must appear in an automation script or b…" and ends by writing: "Built nothing new; draft PR 332 stays unmerged. The belief is false: 92 of 118 commands need an exemption, bar 39."
+
+**What this adds.** The loop was still spending on this target more than five hours after its 20:52Z stuck note, and the builder reached the same 92 of 118 the tree already holds as a refuted verdict. This is a repeat of one finding, not a second piece of evidence against the belief. What it supports is the need on this node.
+
+**Limits.** "Fifth" counts the four sessions named above plus this one; other sessions may exist that I did not look for. The record cuts its commands and the report short, so why the target was selected again, and what the session cost, are not known.
