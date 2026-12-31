@@ -41596,3 +41596,4 @@
 {"ts":"2026-12-31T12:06:50.098Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":91,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
 {"ts":"2026-12-31T12:06:58.947Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":764,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db","touched":["A string I meant literally is read as syntax, so the command fails instead of searching.md"]}
 {"ts":"2026-12-31T12:07:01.407Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":825,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
+{"ts":"2026-12-31T12:07:03.150Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":483,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
