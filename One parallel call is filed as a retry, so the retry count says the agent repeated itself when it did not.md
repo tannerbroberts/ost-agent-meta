@@ -191,6 +191,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:035d2979-af49-48ad-85b1-1e0afa083ef7 — Filed as 9 retries (2026-12-05). By call id in the raw log, 8 are calls made once and copied into a host line. The ninth is the no-argument next_work repeat the procedure asks for, which is the parent node's cause. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:0361c296-ddcb-4355-945f-f81718d8c600 — Filed as 6 retries (2026-12-05). By call id in the raw log, all 6 are calls made once, in one parallel batch copied into a host line. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:038da8d0-2c03-486b-bba5-d28a2ae9bf1d — Filed as 7 retries (2026-12-19). By call id in the raw log, all 7 are calls made once and copied into a host line. Same loop as the other records here. [bears: supports]
+- 2026-12-31 TRANSCRIPT:03c854bd-460f-4040-befd-b9a7ac1baea4 — Filed as 8 retries (2026-12-18). By call id in the raw log, all 8 are calls made once and copied into a host line. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
