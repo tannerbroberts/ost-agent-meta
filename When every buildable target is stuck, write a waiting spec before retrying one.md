@@ -24,3 +24,11 @@ authorship: machine
 **Where it came from.** The builder proposed it in two reports (`0f069d58`, `1abffb71`) and noted that it needs no ruling on whether an agent's verdict may stop a build.
 
 The three candidates here were written in one context, not by separate blind ideators, so they may be less varied than they look.
+
+## Definition of done
+
+"With one stuck target and one waiting spec, the next firing picks the spec"
+
+    npx vitest run test/automation/stuck-target-yields-to-spec-first.test.ts
+
+The spec is unwritten as of 2026-12-31, so today's failure would be `no-spec`. The assertions it needs are on the test. Passing it does not show that the waiting specs can be finished; a second test, answered by the operator, covers that.
