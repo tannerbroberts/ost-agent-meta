@@ -41184,3 +41184,18 @@
 {"ts":"2026-12-31T05:32:54.597Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":24,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
 {"ts":"2026-12-31T05:32:54.772Z","tool":"ost_read_repo","ok":false,"ms":1,"surface":"mcp","argBytes":23,"err":"\"src/evidence\" does not exist in OST-Agent — OST-Agent/src exists and contains adapters, cli, compression, config, eval, fs, git, index.ts, knowledge, loop, mcp, ost, processes, product, release, runner, security, telemetry, web; nothing there is close enough to name, so this is not a typo to correc","session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
 {"ts":"2026-12-31T05:33:05.753Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":535,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
+{"ts":"2026-12-31T05:33:06.290Z","tool":"ost_next_work","ok":true,"ms":69,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:06.871Z","tool":"ost_next_work","ok":true,"ms":57,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:07.428Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:08.102Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:08.614Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:09.128Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:09.745Z","tool":"ost_next_work","ok":true,"ms":71,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:10.239Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:10.867Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:11.357Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:11.889Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":116,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:12.399Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":100,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:12.685Z","tool":"ost_read_tree","ok":true,"ms":66,"surface":"mcp","argBytes":95,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:20.901Z","tool":"ost_read_repo","ok":true,"ms":2,"surface":"mcp","argBytes":23,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:24.694Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":454,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
