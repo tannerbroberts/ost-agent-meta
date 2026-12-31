@@ -240,6 +240,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:90ba6a4b-5155-48b1-a578-937978653a4c — The previous discovery firing (2026-12-31), filed as 109 retries. By call id in the raw log, its 51 ost_read_tree and ost_next_work calls with arguments that appear twice were each made once and copied into a host line. The closing ost_ingest_inbox and ost_next_work are real second calls the procedure asks for, and the closing ingest was copied as well. Other tools were not checked, and the record lists only its first 25 events. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:0f3aaa2f-84b0-4ac4-93fc-abc8150c93eb — Filed as 7 retries (2026-12-19). By call id in the raw log, all 7 are calls made once and copied into a host line, in batches of 2, 3 and 2. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:0b54efee-1a0e-4f42-adbd-a9ea4f9938ec — Filed as 10 retries (2026-11-28), all reads with arguments. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
+- 2026-12-31 TRANSCRIPT:0bce1e5d-f2bd-4d77-a5ca-4f417e6cff86 — Filed as 13 retries (2026-11-17), all reads with arguments. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
