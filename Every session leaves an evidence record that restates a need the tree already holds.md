@@ -198,3 +198,12 @@ Step 2 says the newly captured record is almost always the previous firing's rea
 ## Newly read (2026-12-30, later firing), no need to open again
 
 `8fa3fb59`: the previous discovery firing's reads filed as `retry`; it holds 50 events and shows 25, and its two errors are not among those shown. `2a2d8f4a`: a build-loop session on the refuted "unwired commands" target; its result reached the tree through the build loop's `INBOX:` note of the same day.
+
+## Newly read (2026-12-31 UTC), no need to open again
+
+- `5ce64a9d`: the previous discovery firing's reads filed as `retry`; 27 events, 25 shown, one error a denied read of the build report.
+- `1abffb71`, `0f069d58`, `ed749d7e`, `bde7da16`, `a777c473`: build sessions on the "unwired commands" target. Two of them reported something the tree lacked, now on "One stuck build uses up every firing while other work waits behind it".
+
+**Step 2's correction paid off again.** `0f069d58` had been on disk since the firing before last, and its visible excerpt ends at "New finding, c…". An excerpt that stops there is worth one bounded `Grep` of that session's raw log.
+
+All 25 shown ids were already on the step 1 list, and the instrument bucket is still 37.
