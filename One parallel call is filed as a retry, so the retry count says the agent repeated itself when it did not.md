@@ -274,6 +274,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:123f3bfb-7d31-4063-84bd-9a16d5f2344d — Filed as 9 retries (2026-10-31): one ToolSearch and eight reads, no two alike. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
 - 2026-12-31 TRANSCRIPT:124bcd7a-e350-4b1c-992c-c78fdf9fb2bb — Filed as 10 retries (2026-11-10): eight reads and two searches, no two alike. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
 - 2026-12-31 TRANSCRIPT:126811b8-c346-4a44-ab05-8bff3d3826f9 — Filed as 13 retries (2026-11-29): twelve reads and one search, no two alike. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
+- 2026-12-31 TRANSCRIPT:16852def-7c13-44c6-965a-fc23f3b62e73 — Filed as 5 retries (2026-12-14): four reads of different nodes, plus the no-argument ingest repeat the procedure asks for. Consistent with this need but not confirmed: permission to read the raw logs was refused, so call ids were not checked. Same loop as the other records here. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
