@@ -41813,3 +41813,5 @@
 {"ts":"2026-12-31T15:25:39.774Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":400,"session":"mcp-6caa8597-f6f2-4d68-bcb7-6559f7e5ff86","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
 {"ts":"2026-12-31T15:25:40.160Z","tool":"ost_read_repo","ok":true,"ms":0,"surface":"mcp","argBytes":45,"session":"mcp-6caa8597-f6f2-4d68-bcb7-6559f7e5ff86"}
 {"ts":"2026-12-31T15:25:42.722Z","tool":"ost_ingest_inbox","ok":true,"ms":27,"surface":"mcp","argBytes":2,"session":"mcp-6caa8597-f6f2-4d68-bcb7-6559f7e5ff86"}
+{"ts":"2026-12-31T15:25:43.138Z","tool":"ost_next_work","ok":true,"ms":283,"surface":"mcp","argBytes":2,"session":"mcp-6caa8597-f6f2-4d68-bcb7-6559f7e5ff86"}
+{"ts":"2026-12-31T16:28:37.021Z","tool":"ost_ingest_inbox","ok":true,"ms":118,"surface":"mcp","argBytes":2,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c"}
