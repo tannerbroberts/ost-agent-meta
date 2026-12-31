@@ -165,3 +165,6 @@ The other two exits are unchanged: the evidence queue (2745) and the hold on the
 "A node has exactly one `source`" in the natural experiment above is out of date: `ost_create_node` now accepts a list. The need itself is unchanged, because the list is set only at creation and the records here mostly corroborate nodes that already exist. Of this node's three candidates, "Give a node a structured list of the sources it rests on, and a tool call to add one" is now the cheapest, since only the tool call is missing.
 
 The operator's exits for this queue are the same: choose a candidate, run `ost-agent dispose`, or set `evidence.ageOutDays`.
+
+## Evidence
+- 2026-12-31 First-party count by an unattended firing, 2026-12-31 UTC: 15 records attached to existing nodes with ost_add_evidence took unmappedEvidence from 2771 to 2756 — The node claims a record that corroborates an existing node stays in the queue. With this tool it leaves: one attachment moved the count from 2771 to 2770, and 14 more moved it to 2756, with nothing captured in between. The claim still holds for a record that is only mentioned in prose. The sweep's own rule was not read, because the source file is cut off before it. [bears: contradicts]
