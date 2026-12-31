@@ -168,3 +168,19 @@ The operator's exits for this queue are the same: choose a candidate, run `ost-a
 
 ## Evidence
 - 2026-12-31 First-party count by an unattended firing, 2026-12-31 UTC: 15 records attached to existing nodes with ost_add_evidence took unmappedEvidence from 2771 to 2756 — The node claims a record that corroborates an existing node stays in the queue. With this tool it leaves: one attachment moved the count from 2771 to 2770, and 14 more moved it to 2756, with nothing captured in between. The claim still holds for a record that is only mentioned in prose. The sweep's own rule was not read, because the source file is cut off before it. [bears: contradicts]
+
+## 2026-12-31 (UTC): a pass can now clear a record by attaching it to an existing node
+
+**This replaces two things said above:** that no unattended firing can move this counter, and that only creating a node drains a record. `ost_add_evidence`, given the record's id, does it. Fifteen records attached this pass took the queue from 2771 to 2756.
+
+**How to do it honestly:**
+1. Read the record's body first.
+2. Attach it once, to the one node it supports best, and name any other need it shows in the reason.
+3. Say it is the same loop recurring. Many records from this loop are still one voice.
+4. If a record shows no need, leave it. Dismissing is still the operator's `ost-agent dispose`.
+
+**"Do not sample the queue again" now has an exception:** reading a shown record in order to attach it is useful, because it leaves and the next one takes its place. Re-reading it without attaching it is still waste.
+
+**What a human should decide:** whether passes should spend their time on this. The queue grew by roughly 20 to 30 a day, most records repeat known needs, and each one costs a read and a write. Setting `evidence.ageOutDays` may clear many of them for far less. Long evidence lists will also make a few nodes heavy.
+
+**Limits.** The effect was measured by counting, not read in the code; a comment in `src/processes/tree.ts` still says only a node's `source` counts. `ost_check` is withheld here, so these writes are unverified by design.
