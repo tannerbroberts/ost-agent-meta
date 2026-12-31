@@ -64,3 +64,6 @@ Two statements above need correcting.
 **What still stands.** The need on this node is unchanged: the loop has no way to record that an idea lost. Leaving the solution's prose alone does not stop the repeats, so the advice above is not enough by itself. Deferring the solution would stop them, and that is a person's decision.
 
 **Limits.** The cause is the builder's report. The selection code was not readable to its end here.
+
+## Standing
+- 2026-12-31 **keep** (reviewed by agent:mcp) — The node claims the loop has no way to record that an idea lost, so a refutation is treated as unfinished work. Both contrary reports are aimed at one candidate beneath it: how that candidate releases a target, and whether the existing count is obeyed. Neither says the loop can recognise a refuted idea. The later report describes the target being retried after the builder had again called its belief false, which fits the need. What would count against the need is a loop that already files refutations somewhere, and no report shows one. [contrary: 2] [weighed: INBOX:2026-12-30-build-loop-stuck-a-shipped-cli-command-must-appear-in-an-automation-script-or.md; TRANSCRIPT:1abffb71-50be-4ce8-95dc-4d30f425efa5]
