@@ -41606,3 +41606,9 @@
 {"ts":"2026-12-31T12:07:16.584Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":439,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db","touched":["The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first.md"]}
 {"ts":"2026-12-31T12:07:17.002Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":57,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
 {"ts":"2026-12-31T12:07:20.143Z","tool":"ost_ingest_inbox","ok":true,"ms":28,"surface":"mcp","argBytes":2,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:07:20.556Z","tool":"ost_next_work","ok":true,"ms":279,"surface":"mcp","argBytes":2,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:07:26.538Z","tool":"ost_next_work","ok":true,"ms":70,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:07:28.287Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":78,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:07:28.703Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":64,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:07:28.958Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":58,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:07:34.595Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":626,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
