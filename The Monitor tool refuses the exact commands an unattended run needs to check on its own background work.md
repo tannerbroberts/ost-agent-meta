@@ -3,6 +3,7 @@ type: Opportunity
 source: 'TRANSCRIPT:0f28d01f-35fa-49f0-b085-89170e306ef8'
 created: '2026-08-18'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[Monitor accepts a vetted until-loop primitive instead of raw shell polling]]
@@ -20,3 +21,6 @@ evidence: observed
 **Distinct from its neighbours:** this is not the same as "The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time" — that opportunity is about entire tools/MCP servers being absent or permission-gated; this one is about a tool that IS available (Monitor) refusing specific command shapes it was actually asked to run, mid-task, for reasons unrelated to whether the tool itself is granted.
 
 Evidence: observed behavior, agent's own unattended sessions. Grounds usability, not desirability.
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:134bad7e-e818-467a-9e79-b57a1ea08795 — An unattended build session (2026-08-27) had two Monitor calls refused because their greps over a test-run log needed approval, and the record then lists a blocking TaskOutput. Its other errors are held elsewhere: an unmatched shell glob, a module path that was not there, and one Edit and one Write refused as unread. Same loop as this node's source session, so a recurrence and not an independent case. [bears: supports]
