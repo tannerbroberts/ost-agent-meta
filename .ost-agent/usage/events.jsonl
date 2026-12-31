@@ -41613,3 +41613,4 @@
 {"ts":"2026-12-31T12:07:28.958Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":58,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
 {"ts":"2026-12-31T12:07:34.595Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":626,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
 {"ts":"2026-12-31T12:07:34.980Z","tool":"ost_ingest_inbox","ok":true,"ms":26,"surface":"mcp","argBytes":2,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T13:11:45.203Z","tool":"ost_ingest_inbox","ok":true,"ms":117,"surface":"mcp","argBytes":2,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
