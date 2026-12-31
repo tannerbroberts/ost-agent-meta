@@ -192,6 +192,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:0361c296-ddcb-4355-945f-f81718d8c600 — Filed as 6 retries (2026-12-05). By call id in the raw log, all 6 are calls made once, in one parallel batch copied into a host line. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:038da8d0-2c03-486b-bba5-d28a2ae9bf1d — Filed as 7 retries (2026-12-19). By call id in the raw log, all 7 are calls made once and copied into a host line. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:03c854bd-460f-4040-befd-b9a7ac1baea4 — Filed as 8 retries (2026-12-18). By call id in the raw log, all 8 are calls made once and copied into a host line. Same loop as the other records here. [bears: supports]
+- 2026-12-31 TRANSCRIPT:049bda25-09b6-41ad-a528-c625a71d545c — Filed as 11 retries (2026-12-25). By call id in the raw log, all 11 are calls made once, in two parallel batches of 9 and 2 copied into host lines. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
