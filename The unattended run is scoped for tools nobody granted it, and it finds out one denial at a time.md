@@ -112,3 +112,4 @@ Nine dated sections re-took the same census and restated the same caveats, and t
 
 ## Evidence
 - 2026-12-31 TRANSCRIPT:0018a4eb-130a-471b-a2f7-dfbe98378fbd — An unattended firing (2026-10-14) had a Grep on the product repo's src/eval/buildable.ts denied for want of a read permission. It is the only friction event in the record. Same loop as the node's other cases, so a recurrence rather than an independent voice. [bears: supports]
+- 2026-12-31 TRANSCRIPT:00b567f9-b568-4be7-8581-9ba58cd83239 — An unattended firing (2026-09-17) had a Grep on the product repo's src folder denied for want of a read permission. It is the only friction event in the record. Same loop, so a recurrence. [bears: supports]
