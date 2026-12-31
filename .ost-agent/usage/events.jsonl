@@ -41881,3 +41881,4 @@
 {"ts":"2026-12-31T16:30:21.917Z","tool":"ost_next_work","ok":true,"ms":0,"surface":"mcp","argBytes":30,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c"}
 {"ts":"2026-12-31T16:30:23.516Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":90,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c"}
 {"ts":"2026-12-31T16:30:32.954Z","tool":"ost_review_standing","ok":true,"ms":101,"surface":"mcp","argBytes":1150,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c","touched":["The pass never says it is done, so I can't tell when to stop paying for compute.md"]}
+{"ts":"2026-12-31T16:30:38.485Z","tool":"ost_append_to_node","ok":true,"ms":30,"surface":"mcp","argBytes":1259,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c","touched":["The pass never says it is done, so I can't tell when to stop paying for compute.md"]}

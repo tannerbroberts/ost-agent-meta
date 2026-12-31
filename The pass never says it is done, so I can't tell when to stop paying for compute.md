@@ -261,3 +261,16 @@ _Source: `USAGE:2026-12-20` and `TRANSCRIPT:300229c1-7ba1-465a-9266-f73d31e00ea7
 
 ## Standing
 - 2026-12-31 **keep** (reviewed by agent:mcp) — The node claims a pass never reports done, so the operator cannot tell working from idling. The two contrary items are both about one mechanism beneath it, the evidence queue: a pass can now clear a record by attaching it to an existing node, so the queue shrinks and its shown window moves. They come from the same loop on the same day and are one finding, not two independent ones. Together they refute the node's 2026-08-02 statement that nothing can record many-to-one evidence, but not its claim. After 27 attachments this pass the sweep still says done: false, with 2553 records left, one opportunity under a human hold, and 37 solutions whose tests need a person's label. What would make this wrong: an unattended pass on this vault reaching done: true. None is recorded in what I read. [contrary: 2] [weighed: 2026-12-31 First-party count by an unattended firing, 2026-12-31 UTC: 15 records attached to existing nodes with ost_add_evidence took unmappedEvidence from 2771 to 2756; TRANSCRIPT:b3fb2aba-4b41-4bb2-add7-00680c57dbc8]
+
+## 2026-12-31: many-to-one mapping now exists, so one of the three remedies above is in place
+
+The 2026-08-02 section says an item that corroborates an existing opportunity cannot be recorded as handled, and the later rows say many-to-one mapping has not been applied. Both are out of date. `ost_add_evidence`, given a record's id, clears it from the queue: 27 attachments this pass took `unmappedEvidence` from 2580 to 2553.
+
+**The need is still open.** The sweep still reports `done: false`:
+- **Evidence:** 2553 records left. Each costs a read and a write, and all 27 read this pass repeated needs the tree already holds.
+- **Under-served:** one opportunity, under a recorded human hold.
+- **Instruments:** 37 solutions, down from 70 on 2026-12-20.
+
+**The operator's quicker exits:** set `evidence.ageOutDays` for the queue, run `ost-agent dispose` on the held opportunity, and run `ost-agent lane --set` on one test under each of the 37. How many records `ageOutDays` would clear has not been measured.
+
+_Source: this pass's own sweeps. It grounds usability, not demand. `ost_check` is withheld here, so this write is unverified by design._
