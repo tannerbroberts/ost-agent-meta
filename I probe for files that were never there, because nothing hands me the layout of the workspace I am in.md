@@ -78,3 +78,6 @@ Neither pair was merged, because each half carries its own test and choosing bet
 
 ## History
 - 2026-12-27 merged "Commands are composed against a repo layout nobody checked, so the first thing that runs is a path that isn't there" into this node and deleted its file — Same claim in two phrasings under the same parent: the agent addresses paths it believes in because nothing told it the layout. They share a source session (748498c4), and no solution could address one without the other: both sets of candidates open with handing the run a layout at startup.
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:0c766947-342b-4c67-b8c1-d004a9e52e94 — An unattended firing (2026-09-08) searched for a src folder inside the vault, where there is none; the product's src is in a different repo. Its second error, a Glob on that product repo denied for lack of a read grant, belongs to "The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time". The other two events are no-argument repeats of the kind the procedure asks for. Same loop as this vault's other self-observed cases, not an independent voice. [bears: supports]
