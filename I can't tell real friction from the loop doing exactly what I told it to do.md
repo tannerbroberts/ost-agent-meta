@@ -82,3 +82,6 @@ The 2026-10-04 section counted three records. This is the whole store, counted w
 **Limits.** The grep covered every file in the evidence store, including records already cited as some node's `source:`. This surface cannot split those from the unmapped ones, so 240 is a count over the store, not over the 995. The single-retry figure assumes the retried tool is the prescribed one. That held for every record read in full this pass (5 of 5) and was not checked for the rest. The 550 figure needs no such assumption, because the pattern names the tool.
 
 _Source: grep counts over this vault's own evidence files, plus four records read in full. These are mechanical recordings of the agent's own sessions. They ground usability, not desirability. Nothing was executed, no rung moved, and no node was minted, so all four records stay in `unmappedEvidence` on purpose. `ost_check` is withheld on this surface, so this write is unverified by the invariant checker._
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:01943433-eda3-4c8a-b589-a925e506defa — The whole record (2026-10-02) is one retry: a second ost_ingest_inbox call with no arguments, which the pass's own procedure asks for. A session that did what it was told was filed as friction. [bears: supports]
