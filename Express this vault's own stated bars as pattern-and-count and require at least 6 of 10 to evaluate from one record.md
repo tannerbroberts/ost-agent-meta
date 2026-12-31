@@ -10,6 +10,7 @@ threshold: >-
   candidate.
 instrument: npx vitest run test/evidence/ingest-bar-tripwire.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -22,3 +23,6 @@ The two failure kinds are counted separately and reported, because they argue fo
 **Read this before treating the red as strong.** This is a **no-spec red** and the tree should say so rather than let it pass for an assertion-specific one. The file named does not exist and this surface cannot author it, so today the command fails for the same reason it would fail for any question written on that path. What makes it worth setting anyway is the threshold above: per `src/eval/buildable.ts`, a `no-spec` run keeps its permit when the threshold is bound, and a builder can work to "6 of 10, 0 model calls" without this pass having written a line of the spec. The mechanism that is absent is named above so the builder is not left guessing which module to open.
 
 **What a green here does not settle.** That the bars are mechanisable says nothing about whether tripping on them at ingest catches the staleness that actually occurs — that is the sibling assumption beneath this same solution, and it is a person's classification of past stale claims, not a spec. A passing count here plus a failing answer there means this candidate is buildable and pointless, and the two must be read together.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/evidence/ingest-bar-tripwire.test.ts` — test/evidence/ingest-bar-tripwire.test.ts does not exist — no spec was collected, so nothing was measured

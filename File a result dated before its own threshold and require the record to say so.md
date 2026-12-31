@@ -9,6 +9,7 @@ threshold: >-
   of 20 ordinary filings are unaffected
 instrument: npx vitest run test/ost/precommitment-ordering.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ The second arm is the design question the assertion forces someone to answer, an
 **What this does NOT settle.** Everything about whether the unit sells. A green here proves an invoice for pre-committed tests is checkable against the vault; it says nothing about whether a buyer values test design over test running, which is the sibling assumption "Buyers value the design of a test, not just the running of it" and is a person's. It also does not make the *content* of a threshold honest — a bar can be fixed early and still be trivially clearable, which is a different defect this tree already tracks under thresholds that state no fixed bar.
 
 ⚠️ Unvalidated. Agent-designed; nobody has run it.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/ost/precommitment-ordering.test.ts` — test/ost/precommitment-ordering.test.ts does not exist — no spec was collected, so nothing was measured

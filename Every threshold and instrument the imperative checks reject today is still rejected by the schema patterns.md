@@ -26,3 +26,6 @@ authorship: machine
 **Why it fails today, stated honestly.** `test/mcp/schema-pattern-parity.test.ts` does not exist, so this run files as `no-spec` and mints no permit. This is the weak red form. It is worth noting that this is the one of the three tests that could most nearly have been strong: both predicates it compares are pure functions, so a builder can write it against `src/knowledge/instruments.ts` as it stands today and watch it fail only on the pattern half.
 
 **What a green would NOT settle.** Message quality — the whole reason the parent candidate is a trade rather than a win. A pattern violation renders as "must match pattern", where the current message explains what a threshold is for; parity of verdicts says nothing about parity of usefulness. It also leaves the tree-dependent checks untouched by construction, so a caller whose call is both malformed and disqualified still pays two turns.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/mcp/schema-pattern-parity.test.ts` — test/mcp/schema-pattern-parity.test.ts does not exist — no spec was collected, so nothing was measured

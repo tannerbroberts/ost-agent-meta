@@ -11,6 +11,7 @@ threshold: >-
   sibling cites, and by 0 when it duplicates one.
 instrument: npx vitest run test/evidence/multi-source-node.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -21,3 +22,6 @@ sight: grounded
 **Why this is red today.** `test/evidence/multi-source-node.test.ts` does not exist, and neither does list-valued `source` — the field is a string, so there is nothing to construct the fixture from. This is a `no-spec` red and carries that weakness: it fails identically to any other unwritten spec. The threshold above is what makes it a build permit rather than a filename, per `confirmPermit`'s handling of threshold-bound `no-spec` runs.
 
 **What a green run would NOT settle, and this matters more here than usual.** It answers only the mechanical half of the parent assumption. It says nothing about the semantic question the assumption raises explicitly — what rung a node resting on three sources of differing standing should be capped at. Every reader could survive perfectly while the ladder quietly starts giving nodes a ceiling nobody chose. A builder reading a green here should treat the rung question as open, not answered.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/evidence/multi-source-node.test.ts` — test/evidence/multi-source-node.test.ts does not exist — no spec was collected, so nothing was measured
