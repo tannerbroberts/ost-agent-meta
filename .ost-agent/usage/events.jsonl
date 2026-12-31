@@ -41305,3 +41305,5 @@
 {"ts":"2026-12-31T06:39:48.859Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":342,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949","touched":["I can't tell real friction from the loop doing exactly what I told it to do.md"]}
 {"ts":"2026-12-31T06:39:52.727Z","tool":"ost_append_to_node","ok":true,"ms":26,"surface":"mcp","argBytes":1320,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
 {"ts":"2026-12-31T06:39:53.168Z","tool":"ost_ingest_inbox","ok":true,"ms":24,"surface":"mcp","argBytes":2,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949"}
+{"ts":"2026-12-31T06:39:55.751Z","tool":"ost_next_work","ok":true,"ms":287,"surface":"mcp","argBytes":2,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949"}
+{"ts":"2026-12-31T07:46:16.108Z","tool":"ost_ingest_inbox","ok":true,"ms":119,"surface":"mcp","argBytes":2,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
