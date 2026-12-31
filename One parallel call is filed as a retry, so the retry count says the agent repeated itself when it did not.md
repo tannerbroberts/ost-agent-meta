@@ -154,3 +154,4 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 
 ## Evidence
 - 2026-12-31 TRANSCRIPT:e8f801e4-2668-416f-bf38-234de28bcdaa — A discovery firing filed as 89 retries and 2 errors. The 25 events the record shows are reads and searches that each carry different arguments, so none of those shown is a repeat of another. Call ids were not compared this time, and the other 66 events are not shown. One of the errors is a denied direct read of the build script. [bears: supports]
+- 2026-12-31 TRANSCRIPT:002e6017-e951-4faf-9bed-1bf421c7ee4e — Filed as 9 retries (2026-12-21). All 9 are shown and no two have the same arguments, so the record does not show a call being repeated. Call ids in the raw log were not compared. [bears: supports]
