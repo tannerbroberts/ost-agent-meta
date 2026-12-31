@@ -3,6 +3,7 @@ type: Opportunity
 source: 'TRANSCRIPT:ef6ba23a-db2c-4832-b5e3-aba95040ab8f'
 created: '2026-08-20'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #usability #tool-surface #unvalidated #evidence/observed
 [[The refusal names the field that failed and the form that would have passed]]
@@ -40,3 +41,6 @@ This node closed at n=1 and said so. Here is n=2, from a different tool, a diffe
 **A caution against over-reading.** Both instances are the agent observing its own use of its own product; neither is outside-user data. This raises the count and the mechanism's generality, not the rung.
 
 _Source: `TRANSCRIPT:14f184b4-6ca1-41d3-bf1f-b9e036b2a1a0`, read in full this pass. Observed behavior captured mechanically from the agent's own session transcript. Grounds usability, not demand. Node's rung unchanged at `observed`; n=1 → n=2._
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:14f184b4-6ca1-41d3-bf1f-b9e036b2a1a0 — An unattended firing (2026-08-21) had ost_set_instrument refuse the command twice, then refuse the test itself because it is labelled humans-required, so the first two refusals never named the reason no command would be accepted. This node's prose already discusses the session, so this files the same report as evidence and is not a second case. [bears: supports]
