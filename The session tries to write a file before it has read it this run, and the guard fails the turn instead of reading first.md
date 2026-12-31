@@ -85,3 +85,6 @@ The section above says no honest pass can clear these records without minting a 
 **One consequence for whoever does it.** The census in this node is a text count over the evidence store, not a disposition ledger. If the batch is filed, the two become different views of the same fact and can drift. Prefer re-deriving the record list from the same `Grep` at the moment of filing over trusting the 195 figure, which was true on 2026-08-23 and grows by roughly seven records a day.
 
 _Verified this pass by direct repo read; no test was run and no result is recorded. The rung is unchanged, which is the property the corroboration design deliberately guarantees._
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:005ca37f-b0fc-4ddf-b8b6-971bc90384e1 — A build session (2026-08-22) was refused four times for editing or writing a file it had not read: three Edits and one Write. Its other four errors are different needs: an unquoted === expanded by the shell, an edit whose text was not found, a git path that matched nothing, and an overwrite prompt with nobody to answer it. [bears: supports]
