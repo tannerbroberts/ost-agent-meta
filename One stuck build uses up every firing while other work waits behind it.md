@@ -8,6 +8,7 @@ authorship: machine
 #Opportunity #unvalidated #evidence/assertion
 [[When every buildable target is stuck, write a waiting spec before retrying one]]
 [[Each failed retry of a stuck target doubles the wait before the next one]]
+[[A firing with only stuck targets asks the operator one question and spends nothing]]
 
 **The need (operator's voice, inferred):** "When one piece of work is stuck, I need the loop to get on with something else. I came back to find a night of firings spent on the same dead end, with other work sitting untouched."
 
