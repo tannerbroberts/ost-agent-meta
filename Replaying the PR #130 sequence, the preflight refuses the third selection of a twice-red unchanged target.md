@@ -10,6 +10,7 @@ threshold: >-
   attempts with the hash changed, it appears 1 time out of 1
 instrument: npx vitest run test/loop/disputed-target-exclusion.test.ts
 sight: grounded
+evidenceVersion: 1
 authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
@@ -24,3 +25,6 @@ authorship: machine
 
 ## Instrument Log
 - 2026-12-31 **no-spec** (exit none) `npx vitest run test/loop/disputed-target-exclusion.test.ts` — test/loop/disputed-target-exclusion.test.ts does not exist — no spec was collected, so nothing was measured
+
+## History
+- 2026-12-31 evidence v0 → v1 — verdicts reopened: evidence added to "The per-target attempt count survives between firings and is consulted when a target is selected": TRANSCRIPT:1abffb71-50be-4ce8-95dc-4d30f425efa5
