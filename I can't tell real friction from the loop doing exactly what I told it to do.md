@@ -85,3 +85,4 @@ _Source: grep counts over this vault's own evidence files, plus four records rea
 
 ## Evidence
 - 2026-12-31 TRANSCRIPT:01943433-eda3-4c8a-b589-a925e506defa — The whole record (2026-10-02) is one retry: a second ost_ingest_inbox call with no arguments, which the pass's own procedure asks for. A session that did what it was told was filed as friction. [bears: supports]
+- 2026-12-31 TRANSCRIPT:015d5a7e-66f4-4c02-b7c1-bb9c91267f3c — Two of the record's three events (2026-10-05) are the repeat ost_ingest_inbox and ost_next_work calls the pass's procedure asks for. The third is real: a Grep denied on /dev/null. [bears: supports]
