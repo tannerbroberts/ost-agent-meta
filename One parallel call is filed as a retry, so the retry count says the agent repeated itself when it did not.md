@@ -181,6 +181,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:03143da9-9b93-460f-bc4f-6ad057da85fd — Filed as 5 retries (2026-10-28). All are shown and no two have the same arguments. Call ids were not compared. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:f184506e-25c0-41b8-8950-52f3a7303fdc — Filed as 106 retries and 2 errors (2026-12-31). By call id in the raw log, 102 of the retries are calls made once and copied into a host line; the other 4 are the no-argument ingest and next_work repeats the procedure asks for. The 2 errors are one failed Grep, copied the same way. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:054fa23c-6a34-495b-bfde-5fe1c767d9de — Filed as 18 retries (2026-12-24). By call id in the raw log, all 18 are calls made once and copied into a host line, in two parallel batches of 14 and 4. Same loop as the other records here. [bears: supports]
+- 2026-12-31 TRANSCRIPT:060f7707-f01b-479c-961f-c0881e3534ed — Filed as 18 retries (2026-12-30). By call id in the raw log, 17 are calls made once and copied into a host line. The eighteenth is the no-argument next_work repeat the procedure asks for, which is the parent node's cause. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
