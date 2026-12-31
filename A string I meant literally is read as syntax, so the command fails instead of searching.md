@@ -106,3 +106,6 @@ The sections above count brace-in-glob refusals as each firing happens to meet o
 **The correction never reached this firing.** The loop pasted a "corrections already issued in this workspace" block above this firing's prompt. It held two entries, both about Bash. This refusal, present in 68 session records, was not among them. That is a reading of one prompt, not of the mechanism that builds the block; why it was absent is not something this surface can see.
 
 **Limits.** Counted by text match, not by reading each record, so a record that quotes the message rather than reporting it would be over-counted (records are capped at 25 events, so some may be under-counted too). Sessions are this vault's own unattended firings — usability evidence about the agent's tool loop, not outside demand. No rung, status, lane or instrument changed; `ost_check` is withheld on this surface, so this write is unverified by design.
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:00032886-ef7e-40c2-bdd9-cea9a257b46f — Two Grep calls in one unattended firing (2026-10-12) failed without searching because a brace group in the glob reached the engine cut short ('{Sweep' and '{Replay*'). These are the record's only events. Same loop as earlier cases, so a recurrence. [bears: supports]
