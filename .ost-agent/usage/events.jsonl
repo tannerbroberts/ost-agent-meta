@@ -41145,3 +41145,6 @@
 {"ts":"2026-12-31T04:28:26.900Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":528,"session":"mcp-715c245d-6bf8-4cc0-bda7-3174b0621f8d","touched":["When every buildable target is stuck, write a waiting spec before retrying one.md"]}
 {"ts":"2026-12-31T04:28:27.957Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":402,"session":"mcp-715c245d-6bf8-4cc0-bda7-3174b0621f8d","touched":["Each failed retry of a stuck target doubles the wait before the next one.md"]}
 {"ts":"2026-12-31T04:28:28.309Z","tool":"ost_ingest_inbox","ok":true,"ms":24,"surface":"mcp","argBytes":2,"session":"mcp-715c245d-6bf8-4cc0-bda7-3174b0621f8d"}
+{"ts":"2026-12-31T04:28:29.900Z","tool":"ost_next_work","ok":true,"ms":285,"surface":"mcp","argBytes":2,"session":"mcp-715c245d-6bf8-4cc0-bda7-3174b0621f8d"}
+{"ts":"2026-12-31T04:28:34.040Z","tool":"ost_next_work","ok":true,"ms":0,"surface":"mcp","argBytes":30,"session":"mcp-715c245d-6bf8-4cc0-bda7-3174b0621f8d"}
+{"ts":"2026-12-31T04:28:42.938Z","tool":"ost_review_standing","ok":true,"ms":99,"surface":"mcp","argBytes":952,"session":"mcp-715c245d-6bf8-4cc0-bda7-3174b0621f8d","touched":["After two builds leave an instrument red on an assertion, the loop files the target as disputed and stops selecting it.md"]}
