@@ -98,3 +98,4 @@ The three 2026-08-02 failures shown in that trace, and the one on 2026-08-19, we
 
 ## Evidence
 - 2026-12-31 TRANSCRIPT:073a51de-c001-499d-9a1b-95002761d08c — An unattended firing (2026-09-10) had a Glob refused for an unexpected head_limit parameter, which Grep accepts and Glob does not. The caller learned the rule from the refusal. The record's other event is a no-argument ingest repeat of the kind the procedure asks for. Same loop as the node's other cases, so a recurrence. [bears: supports]
+- 2026-12-31 TRANSCRIPT:0b98ae8c-050d-4438-a7ee-90d2432a7156 — A build session (2026-08-18) had a ScheduleWakeup refused because `prompt` is required when `stop` is not true; the caller learned the rule from the refusal. The record's other two events are Bash calls filed as retries, one of them just `true`; why they repeated is not shown. This node already describes the same refusal in another session, so a recurrence. [bears: supports]
