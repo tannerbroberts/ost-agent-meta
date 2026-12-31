@@ -41672,3 +41672,16 @@
 {"ts":"2026-12-31T13:13:32.869Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":644,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
 {"ts":"2026-12-31T13:13:34.910Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":608,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d","touched":["The Monitor tool refuses the exact commands an unattended run needs to check on its own background work.md"]}
 {"ts":"2026-12-31T13:13:36.735Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":520,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d","touched":["A refusal names a field that was fine, so the retry fixes the wrong thing.md"]}
+{"ts":"2026-12-31T13:13:38.514Z","tool":"ost_next_work","ok":true,"ms":72,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:39.107Z","tool":"ost_next_work","ok":true,"ms":62,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:39.615Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:40.237Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:40.773Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:41.314Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:41.865Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:42.439Z","tool":"ost_next_work","ok":true,"ms":62,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:43.004Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:43.617Z","tool":"ost_next_work","ok":true,"ms":55,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:44.126Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:44.545Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
+{"ts":"2026-12-31T13:13:53.175Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":525,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d","touched":["The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first.md"]}
