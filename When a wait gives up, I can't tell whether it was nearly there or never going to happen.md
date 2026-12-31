@@ -93,3 +93,6 @@ _Source: `TRANSCRIPT:fb9ff385-b77f-4210-a84a-b64a8f04be6b` — observed behavior
 
 ## History
 - 2026-12-27 merged "A wait that gave up tells me nothing about whether waiting longer would have worked" into this node and deleted its file — Same claim in two phrasings: an expired wait does not say whether waiting longer would have worked. Same helper, same error line, same day. No solution could address one without the other. They sat under different categories, so a sibling comparison would not have paired them.
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:0a69f0ff-fd86-4a8d-9f8c-83e8320352fd — A build session (2026-09-07) hit "await: gave up after 300s; the condition still exits 1" four times and re-issued two of its waits unchanged, on two different task outputs. The message never said whether either was close. The record's other two errors are an Edit and a Write refused on unread files, a separate need. The solution "A repeated wait on the same condition resumes and doubles its budget automatically, up to a ceiling set once by hand" already discusses this record, so it is the same report and not a new instance. [bears: supports]
