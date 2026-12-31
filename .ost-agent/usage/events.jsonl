@@ -41397,3 +41397,4 @@
 {"ts":"2026-12-31T08:51:57.459Z","tool":"ost_read_tree","ok":true,"ms":64,"surface":"mcp","argBytes":59,"session":"mcp-718a0d8d-b03e-47a4-846b-31799865056f"}
 {"ts":"2026-12-31T08:52:21.883Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":89,"session":"mcp-718a0d8d-b03e-47a4-846b-31799865056f"}
 {"ts":"2026-12-31T08:52:31.362Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":894,"session":"mcp-718a0d8d-b03e-47a4-846b-31799865056f","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
+{"ts":"2026-12-31T08:52:34.507Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":854,"session":"mcp-718a0d8d-b03e-47a4-846b-31799865056f","touched":["A command whose non-zero exit was the answer I wanted is filed as something that went wrong.md"]}
