@@ -21,3 +21,11 @@ authorship: machine
 **Where it fails.** It never concludes anything. A dead idea is still retried now and then forever, only more cheaply. The ceiling is another number somebody has to choose.
 
 Written in the same context as its siblings, not blind.
+
+## Definition of done
+
+"Over ten simulated firings a target that always fails is tried no more than four times"
+
+    npx vitest run test/automation/stuck-target-backoff.test.ts
+
+The spec is unwritten as of 2026-12-31, so today's failure would be `no-spec`. The assertions it needs are on the test.
