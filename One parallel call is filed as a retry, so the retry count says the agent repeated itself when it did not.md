@@ -179,3 +179,26 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:02e2d476-e108-4d7a-8905-4fa4c44c315c — Filed as 23 retries (2026-12-28). Two are no-argument ingest repeats, which the procedure asks for and the parent node covers. No two of the other 21 have the same arguments. Call ids were not compared. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:030525e8-fe0e-47e1-81c2-2e676930e59f — Filed as 8 retries (2026-11-25). All are shown and no two have the same arguments. Call ids were not compared. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:03143da9-9b93-460f-bc4f-6ad057da85fd — Filed as 5 retries (2026-10-28). All are shown and no two have the same arguments. Call ids were not compared. Same loop as the other records here. [bears: supports]
+
+## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
+
+**Correction to the Evidence entries below.** Most of them, from this firing and the one before, argue that a record shows no repeated call because its listed events all differ. That does not follow. The harvester files a `retry` when it sees a call for the second time, so a record lists second sightings. Eight different retries could be eight calls made once and copied, or eight calls each really made twice. Only the call ids can tell.
+
+**The ids, checked where a raw log still exists.** For these six sessions I compared the ids of every `ost_read_tree` and `ost_next_work` call that carried arguments:
+
+| Session | Calls filed as retries and checked | Same id on two lines |
+|---|---|---|
+| `02e2d476` | 15 | 15 |
+| `6747a7aa` | 31 | 31 |
+| `018d0245` | 6 | 6 |
+| `01b5b021` | 4 | 4 |
+| `02373021` | 2 | 2 |
+| `026508da` | 2 | 2 |
+
+All 60 were made once. No call in the set had two ids. For these, the entries' conclusion stands on better evidence than they give.
+
+**Not checkable.** Fifteen others attached today have no raw log left: `00fb2131`, `00feb186`, `010f5ac6`, `012ac34b`, `01570f57`, `01960990`, `01cf7a9d`, `01e1d551`, `021bdd98`, `02326b78`, `026cb2bb`, `029d739d`, `02c9bea3`, `030525e8`, `03143da9`. Read those as "consistent with this need", not as confirmed cases. The previous firing's `002e6017`, `00418fa2`, `004a28b8` and `e8f801e4` were not checked either.
+
+**What this means for the solutions beneath.** The newest session with a missing log ran on 2026-11-30; the oldest I found with one ran on 2026-12-03. That looks like logs being removed after about a month, which is inferred from those dates and not from any setting. If so, a record can only be sorted into "copied" or "really repeated" when it is harvested, or within weeks. A fix that acts at harvest time corrects new records and leaves the older backlog undecidable.
+
+**Limits.** Grep and `ost_read_repo` calls in these sessions were not checked. Six sessions of one loop on one host. `ost_check` is withheld here, so this write is unverified by design.
