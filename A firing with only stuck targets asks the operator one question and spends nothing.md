@@ -8,6 +8,7 @@ killBy: '2027-02-15'
 authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
+[[The operator answers a stuck-target question soon enough that idling costs less than retrying]]
 
 **Variation dimension: bought versus built. It adopts the operator's existing phone or desktop notifications as they are, and builds only the question.**
 
