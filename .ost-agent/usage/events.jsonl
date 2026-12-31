@@ -41569,3 +41569,29 @@
 {"ts":"2026-12-31T11:03:13.652Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":617,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f","touched":["I write a valid pattern and the tool rejects it, because it speaks a narrower regex than the one I know.md"]}
 {"ts":"2026-12-31T11:03:15.443Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":618,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
 {"ts":"2026-12-31T12:06:09.732Z","tool":"ost_ingest_inbox","ok":true,"ms":111,"surface":"mcp","argBytes":2,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:11.780Z","tool":"ost_next_work","ok":true,"ms":301,"surface":"mcp","argBytes":2,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:18.098Z","tool":"ost_read_tree","ok":true,"ms":72,"surface":"mcp","argBytes":108,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:18.704Z","tool":"ost_read_tree","ok":true,"ms":70,"surface":"mcp","argBytes":115,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:19.232Z","tool":"ost_read_tree","ok":true,"ms":70,"surface":"mcp","argBytes":116,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:19.832Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":94,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:20.299Z","tool":"ost_read_tree","ok":true,"ms":71,"surface":"mcp","argBytes":80,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:20.846Z","tool":"ost_next_work","ok":true,"ms":74,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:21.349Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:21.981Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:22.111Z","tool":"ost_next_work","ok":true,"ms":53,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:22.695Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:23.223Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:23.794Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:24.498Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:24.954Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:25.524Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:26.078Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:26.479Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:34.524Z","tool":"ost_read_tree","ok":true,"ms":66,"surface":"mcp","argBytes":80,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:34.888Z","tool":"ost_read_tree","ok":true,"ms":71,"surface":"mcp","argBytes":130,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:42.568Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":98,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:43.084Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":106,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:43.590Z","tool":"ost_read_tree","ok":true,"ms":71,"surface":"mcp","argBytes":107,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:43.942Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":112,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:50.098Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":91,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db"}
+{"ts":"2026-12-31T12:06:58.947Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":764,"session":"mcp-7a799d9a-6aea-4e7b-9d5f-c92701f530db","touched":["A string I meant literally is read as syntax, so the command fails instead of searching.md"]}
