@@ -234,6 +234,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:0d001174-7e4b-4c7c-b938-5362d85eb0de — An unattended firing (2026-12-03) filed as 13 retries. Checked in the raw log: all 13 are single calls whose one id appears on two lines, so none was repeated. Same loop as the other entries, so a recurrence. [bears: supports]
 - 2026-12-31 TRANSCRIPT:0ed80672-37a1-4bed-9473-c83000f56fa6 — An unattended firing (2026-12-25) filed as 14 retries. Checked in the raw log: all 14 are single calls whose one id appears on two lines, so none was repeated. Same loop as the other entries, so a recurrence. [bears: supports]
 - 2026-12-31 TRANSCRIPT:0ee835a9-4c5d-4f72-a827-6234c6f58963 — An unattended firing (2026-12-17) filed as 2 retries. Checked in the raw log: both are single calls whose one id appears on two lines, so neither was repeated. Same loop as the other entries, so a recurrence. [bears: supports]
+- 2026-12-31 TRANSCRIPT:0b902ad2-ee94-4217-a61d-06ea8f8f9892 — An unattended firing (2026-12-15) filed as 5 retries. Checked in the raw log: four are single calls whose one id appears on two lines. The fifth, ost_ingest_inbox, was really called twice under two ids, which is the repeat the loop's own instructions ask for (held by "I can't tell real friction from the loop doing exactly what I told it to do"). Same loop as the other entries, so a recurrence. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
