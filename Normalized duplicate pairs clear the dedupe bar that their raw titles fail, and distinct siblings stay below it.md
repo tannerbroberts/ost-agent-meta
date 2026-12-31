@@ -11,6 +11,7 @@ threshold: >-
   false-positive is a fail.
 instrument: npx vitest run test/ost/statement-grammar.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -25,3 +26,6 @@ Two-sided on purpose. A normalizer that rewrites every statement into the gramma
 **Honest about the kind of red this is.** `test/ost/statement-grammar.test.ts` does not exist, so the first observation files as `no-spec`, not `red`. It mints no build permit and this test is not finished until someone writes the spec and an assertion in it fails. That is forced by the grammar rather than chosen: `src/knowledge/instruments.ts` admits one form only, `npx vitest run <one-spec-path>`, and refuses shell punctuation — so an agent that cannot author files cannot reach a non-vacuous red for behaviour that does not exist. The finding is recorded in full on "A pass that cannot see the repository cannot set an instrument at all". The fixture pairs and the two-sided bar are the part that makes this a definition of done rather than a filename.
 
 **What a green here does NOT settle.** Only that normalization does its mechanical job. It says nothing about whether a reader still recognizes their own need in the normalized wording — that is the sibling assumption beside this one, it needs actual readers, and it is the risk the parent solution names as the honest one. A normalizer that passes this test and fails that one has traded Torres's raw material for tidiness, and a green here must not be read as clearing the solution.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/ost/statement-grammar.test.ts` — test/ost/statement-grammar.test.ts does not exist — no spec was collected, so nothing was measured

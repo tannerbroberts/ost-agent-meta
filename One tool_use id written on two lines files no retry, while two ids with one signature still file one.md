@@ -24,3 +24,6 @@ authorship: machine
 **Why fixture 1 uses two assistant lines.** It keeps this test honest against its sibling. Filtering by entry type would leave fixture 1 red, so passing it can only mean the id is being used. That keeps the two candidates' tests from collapsing into one.
 
 **What it does not settle.** Whether the host ever reuses an id for two distinct calls. A green spec proves this code treats an id as identity. It does not prove the host keeps its side of that contract.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/adapters/transcript-call-identity.test.ts` — test/adapters/transcript-call-identity.test.ts does not exist — no spec was collected, so nothing was measured

@@ -23,3 +23,6 @@ authorship: machine
 **Honest label on the red: `no-spec`, the weak kind.** `test/loop/wait-bound-affordance-cost.test.ts` does not exist, so today's failure is the one any question written on that path would give. This pass may not write code, and instruments are validated as argv with no shell so a name filter against the existing spec file was refused. What the builder gets instead of a blank file: the exact helpers to call, the four spellings to price, the pinned margin array to compare against, and the case (`condition`, margin 3) that decides the answer.
 
 **What a green run does NOT settle.** Only that a short spelling exists. Whether a composer shown a bound sets a sensible one, or sets it at all, is a question about people that no character count reaches — and it is the question the parent candidate actually bets on.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/loop/wait-bound-affordance-cost.test.ts` — test/loop/wait-bound-affordance-cost.test.ts does not exist — no spec was collected, so nothing was measured

@@ -11,6 +11,7 @@ threshold: >-
   `AXIOM:` id.
 instrument: npx vitest run test/evidence/axiom-citation-index.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ sight: grounded
 **Honest limit on this instrument.** `test/evidence/axiom-citation-index.test.ts` does not exist, so this run files as `no-spec`: it fails for the reason any unwritten spec fails and does not on its own distinguish this question from another. The bound threshold above is what makes it a working permit rather than a placeholder — four assertions specific enough that a builder has a definition of done. An assertion-specific red is not reachable from this surface; the instrument grammar takes one whole spec file with no `-t` filter, and no tool here authors a spec.
 
 **What a green here would NOT settle.** Feasibility only, and narrowly: that the index can answer the question. It says nothing about whether a human will ever author an axiom register, whether they would stand by an axiom when a derivation from it bites, or what "re-opened" should mean as a status transition — that last one is a product decision, since `ost_set_status` today has no re-open and `validated` is not an agent-settable value in either direction.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/evidence/axiom-citation-index.test.ts` — test/evidence/axiom-citation-index.test.ts does not exist — no spec was collected, so nothing was measured

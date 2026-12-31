@@ -7,6 +7,7 @@ threshold: >-
   reports zero rather than omitting the line
 instrument: npx vitest run test/friction/completion-report-line.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -17,3 +18,6 @@ sight: grounded
 **Pre-committed threshold:** exactly one friction line per completion report, naming both counts; a run with no friction reports zero rather than omitting the line; and zero additional completion paths emit a report without it.
 
 **What this does not settle.** Feasibility only. Whether an operator notices the line is the sibling assumption, answered by "Ask the operator how often they actually read the run's completion report" and by nothing this command can do. A green here is compatible with the line being read by nobody, which is this candidate's stated weakness.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/friction/completion-report-line.test.ts` — test/friction/completion-report-line.test.ts does not exist — no spec was collected, so nothing was measured

@@ -20,3 +20,6 @@ authorship: machine
 **Honest label on the red: `no-spec`, the weak kind.** The named file does not exist, so the command fails identically to any other question written on that path. The stronger form was refused — instruments are argv-only, so a name filter against the existing spec file is not expressible — and this pass may not write code. It is also worth saying that `renderWaitShim()` today contains no `timeout` invocation at all (the give-up is a `while` loop with a `waited` counter), so even once the file exists the assertion stays red until the shim actually reaches for the utility.
 
 **What a green run does NOT settle.** Availability only. It says nothing about whether inheriting 124 is a convention this project's callers will read correctly, whether the operator wants an external dependency at all, or how the candidate degrades on a machine where the binary later disappears.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/loop/wait-expiry-utility-availability.test.ts` — test/loop/wait-expiry-utility-availability.test.ts does not exist — no spec was collected, so nothing was measured
