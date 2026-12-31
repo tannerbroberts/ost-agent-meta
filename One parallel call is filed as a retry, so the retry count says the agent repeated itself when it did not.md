@@ -253,6 +253,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:0e718b64-d2d1-47f0-bcf9-0bd70eed46fc — Filed as 4 retries (2026-10-22), all reads with arguments. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:a0776479-03de-4ac6-968f-b9db31b75476 — The previous discovery firing (2026-12-31), filed as 55 retries. By call id in the raw log, 53 are calls made once and copied into a host line, in batches of 21, 5, 9 and 18; the other 2 are the closing ingest and next_work calls the procedure asks for. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:2e98739e-c448-43c6-a273-597841039ee6 — A build session (2026-12-31), filed as 8 retries: 7 Bash and 1 ToolSearch. By call id in the raw log, 10 calls were made once and copied into a host line. Eight copies match and were filed. The other two are Bash calls whose host copy adds a cd prefix, so their text differs and they were not filed. The count therefore also depends on how the host words its copy. [bears: supports]
+- 2026-12-31 TRANSCRIPT:12a2ede8-eaf1-4fa2-9882-c890957e9113 — Filed as 3 retries (2026-12-18). By call id in the raw log, all 3 are calls made once, in one parallel batch copied into a host line. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
