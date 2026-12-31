@@ -11,6 +11,7 @@ authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
 [[Selection can tell that every buildable target is stuck and go to spec-writing instead]]
+[[Most specs waiting behind a stuck target can be written and accepted without a person]]
 
 **Variation dimension: who does the work. The loop does, by doing different work.**
 
