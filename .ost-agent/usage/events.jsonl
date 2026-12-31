@@ -41925,3 +41925,4 @@
 {"ts":"2026-12-31T17:35:09.954Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":80,"session":"mcp-aa344de7-b0c7-4aae-bc24-fa7f0ed9ebd0"}
 {"ts":"2026-12-31T17:35:24.440Z","tool":"ost_add_evidence","ok":true,"ms":4,"surface":"mcp","argBytes":952,"session":"mcp-aa344de7-b0c7-4aae-bc24-fa7f0ed9ebd0","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
 {"ts":"2026-12-31T17:35:26.859Z","tool":"ost_add_evidence","ok":true,"ms":7,"surface":"mcp","argBytes":617,"session":"mcp-aa344de7-b0c7-4aae-bc24-fa7f0ed9ebd0","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
+{"ts":"2026-12-31T17:35:28.804Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":487,"session":"mcp-aa344de7-b0c7-4aae-bc24-fa7f0ed9ebd0","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
