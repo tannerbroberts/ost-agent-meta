@@ -24,3 +24,6 @@ authorship: machine
 **Which kind of red this is, honestly: `no-spec`.** The file does not exist, so today's red is the weak kind and grants no build permit. I tried two stronger forms first and the instrument grammar refused both. A `-t` filter on the existing spec was refused for its quotes, and refused again as a non-instrument form without them. The only accepted form is `npx vitest run <path>.test.ts`, and the existing transcript spec passes today. What this node adds over a bare filename is the assertion above and the mechanism that has to change: `extractFriction` keys `seenCalls` on `name:input` alone and never consults `block.id`. Write the fixture first and it goes red on the summary-line assertion against today's code. That is the point at which this test is finished.
 
 **What this does NOT settle.** Whether real transcripts ever contain a same-id repeat (see the parent assumption). And whether a reader discounts the labelled retries, which is the sibling usability test, humans-required on purpose. Green here means the label can be built, not that anyone wants it or that it changes a decision.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/adapters/transcript-retry-id-reuse.test.ts` — test/adapters/transcript-retry-id-reuse.test.ts does not exist — no spec was collected, so nothing was measured

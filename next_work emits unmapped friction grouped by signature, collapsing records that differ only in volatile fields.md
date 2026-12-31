@@ -23,3 +23,6 @@ A small, fast test of the feasibility assumption above. It follows the fixture p
 **What this does not settle.** A green run proves the groups are computed and stable on fixture data. It does not prove the live queue of 830 collapses to a handful of groups: that is a reading of the real store. It also says nothing about whether an operator acts from the groups, which is the sibling assumption and stays humans-required.
 
 Unvalidated. Agent-proposed 2026-10-01; nobody has run it.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/mcp/next-work-signature-groups.test.ts` — test/mcp/next-work-signature-groups.test.ts does not exist — no spec was collected, so nothing was measured
