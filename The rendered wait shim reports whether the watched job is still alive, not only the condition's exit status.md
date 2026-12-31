@@ -29,3 +29,6 @@ That sentence carries the condition's status and nothing about the job. The spec
 **What a green here does NOT settle, and this is the important half.** A passing spec proves the *rendered shim text* can express three outcomes. It does not prove liveness is decidable for the jobs this loop actually waits on — a detached vitest suite whose parent shell has exited, work in another checkout, a process on another machine. That is the assumption's real risk and the harder half, and it needs the check run against real backgrounded work rather than against a string. Nor does it touch desirability, viability or usability: nobody has said a three-valued wait is what they want, only that a two-valued one expired nine times.
 
 **Not to be confused with the ceiling, which already ships.** The caller-settable give-up bound this candidate's manual half proposes is already in `src/loop/wait.ts` as the shim's third positional argument (`limit=${3:-300}`). An instrument asserting that would pass on arrival and measure nothing. This test is scoped to the liveness verdict alone.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/loop/wait-liveness-verdict.test.ts` — test/loop/wait-liveness-verdict.test.ts does not exist — no spec was collected, so nothing was measured

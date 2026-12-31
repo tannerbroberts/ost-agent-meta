@@ -13,6 +13,7 @@ threshold: >-
   exits 0 under `npx tsx`.
 instrument: npx vitest run test/automation/build-pass-probe-location.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #feasibility #build-loop #unvalidated #evidence/assertion
 
@@ -27,3 +28,6 @@ sight: grounded
 **Why it is red today, honestly classified.** The spec file does not exist, so today's red is `no-spec` — it would fail identically for any question written on this path and grants no build permit. It becomes a real red the moment the spec above is written: assertions (1) and (2) fail against the current prompt and `.gitignore`. A pass on this surface can name the mechanism but cannot leave the spec behind; the deliverable is the failing spec, not this filename.
 
 **What a green does NOT settle.** Whether a session told where probes live actually puts them there instead of `/tmp` (behaviour over future firings, readable only from transcripts); whether the two observed turns mattered to any operator (desirability — nobody has said so); and nothing about probes written by sessions that never read the build prompt at all.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/automation/build-pass-probe-location.test.ts` — test/automation/build-pass-probe-location.test.ts does not exist — no spec was collected, so nothing was measured

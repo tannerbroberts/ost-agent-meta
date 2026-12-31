@@ -11,6 +11,7 @@ threshold: >-
   with cwd at the repo root exits 0 and its stdout contains `probe-ok:function`.
 instrument: npx vitest run test/tools/probe-script.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #feasibility #build-loop #unvalidated #evidence/assertion
 
@@ -24,3 +25,6 @@ sight: grounded
 **Why it is red today, honestly classified.** The spec file does not exist, so today's red is `no-spec` — it would fail identically for any question written on this path and grants no build permit. It becomes a real red the moment the spec above is written: assertion (1) fails against the current `package.json`. A pass on this surface can name the mechanism but cannot leave the spec behind; the deliverable is the failing spec, not this filename.
 
 **What a green does NOT settle.** Whether an agent reaches for `npm run probe` instead of a `/tmp` file when nobody is watching (behaviour across firings); whether a realistic probe survives shell quoting through `npm run -- '…'` (the spec uses one friendly line); and whether anyone wanted the turn back (desirability).
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/tools/probe-script.test.ts` — test/tools/probe-script.test.ts does not exist — no spec was collected, so nothing was measured

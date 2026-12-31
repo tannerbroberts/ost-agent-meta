@@ -8,6 +8,7 @@ threshold: >-
   spec
 instrument: npx vitest run test/eval/autonomy-ledger-credit.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -28,3 +29,6 @@ The fourth row is the one that decides whether this is worth building. Legacy re
 **Pre-committed threshold:** exactly one credit for the red-then-green history, zero credits across all four other histories, and the count of credited claims is no greater than the number of distinct commands observed green after a genuine red.
 
 **What this does not settle.** Everything the node is actually risky about. Whether the operator will let a track record widen a real permission without a fresh approval is the sibling assumption and stays a person's answer — "Ask the operator to name one permission class a survived stake may widen with nobody watching". Nor does a green here address claim *difficulty*: it stops the cheapest claims being counted, and says nothing about whether the ones that remain are hard or useful, which is the failure mode this node named at birth and which no exit code holds.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/eval/autonomy-ledger-credit.test.ts` — test/eval/autonomy-ledger-credit.test.ts does not exist — no spec was collected, so nothing was measured

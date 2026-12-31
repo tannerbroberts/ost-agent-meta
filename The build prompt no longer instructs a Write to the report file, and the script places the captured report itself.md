@@ -12,6 +12,7 @@ threshold: >-
   themselves.
 instrument: npx vitest run test/automation/build-pass-report-channel.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #feasibility #build-loop #unvalidated #evidence/assertion
 
@@ -25,3 +26,6 @@ sight: grounded
 **Why it is red today, honestly classified.** The spec file does not exist, so today's red is `no-spec` — it would fail identically for any question written on this path and grants no build permit. It becomes a real red the moment the spec above is written: assertion (1) fails against the current prompt text and assertion (2) fails against the current script. A pass on this surface can name the mechanism but cannot leave the spec behind; the deliverable is the failing spec, not this filename.
 
 **What a green does NOT settle.** That the 94 refused turns mattered to anyone (desirability — nobody has said so); that capturing stdout yields a clean report rather than one with tool noise in it (the assumption's own second failure mode, which needs a run of the loop, not a spec); and nothing about the 66 source-file instances of the guard, which this solution does not touch.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/automation/build-pass-report-channel.test.ts` — test/automation/build-pass-report-channel.test.ts does not exist — no spec was collected, so nothing was measured

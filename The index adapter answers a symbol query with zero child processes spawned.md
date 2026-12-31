@@ -23,3 +23,6 @@ authorship: machine
 **Why it fails today, and what kind of red that is.** The spec file does not exist — the surface that wrote this node can read the repository but not write to it — so this is a `no-spec` red, identical under any question written on that filename, and an empty file would turn it green. It is the weak kind, recorded as such, and what carries it is the bound threshold above, which `src/eval/buildable.ts` treats as a definition of done a builder can work to when the path turns out empty. **Whoever picks this up writes the spec first**, and at that point the red becomes a red about behaviour.
 
 **What a green here would not settle.** Whether the index is any good, whether it goes stale in a way anybody can manage, whether symbol questions dominate the string questions its sibling serves, or whether the dependency is one this project wants to carry for years. It answers one thing: that adopting is possible without a subprocess. Everything about desirability and long-run viability is untouched.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/product/repo-index-adapter.test.ts` — test/product/repo-index-adapter.test.ts does not exist — no spec was collected, so nothing was measured

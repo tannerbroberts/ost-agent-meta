@@ -10,6 +10,7 @@ threshold: >-
   pass; 1 of 2 is a fail.
 instrument: npx vitest run test/automation/build-pass-write-scope.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -26,3 +27,6 @@ The assumption above says the permission boundary can be drawn to exclude the au
 **What a green here would NOT settle.** It proves the flags can be written and that the loop still functions with them — feasibility only. It says nothing about whether a real build task will one day legitimately need to edit an automation script; that is the sibling assumption's question and is already out with the operator. It also cannot prove Claude Code's permission layer *honours* a path-scoped Write rule at runtime, because the spec reads the invocation, not the enforcement. If the CLI turns out not to support the finer grain, this test goes red meaning "the mechanism is unavailable" rather than "the script is wrong", and a result recorded against it should say which.
 
 **Grounding.** First-party observation from this pass's own `ost_read_repo` reads, corroborating the same finding recorded on the parent solution by the 2026-08-18 sweep.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/automation/build-pass-write-scope.test.ts` — test/automation/build-pass-write-scope.test.ts does not exist — no spec was collected, so nothing was measured
