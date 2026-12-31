@@ -6,6 +6,7 @@ evidence: assertion
 authorship: machine
 ---
 #Opportunity #unvalidated #evidence/assertion
+[[When every buildable target is stuck, write a waiting spec before retrying one]]
 
 **The need (operator's voice, inferred):** "When one piece of work is stuck, I need the loop to get on with something else. I came back to find a night of firings spent on the same dead end, with other work sitting untouched."
 
