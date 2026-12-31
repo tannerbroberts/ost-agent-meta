@@ -356,3 +356,16 @@ It also means a filed retry count can miss some copies, so it is not a reliable 
 **One retry in this session was real.** The session wrote its report file, was refused because it had not read the file first, read it, and wrote the same text again.
 
 **Limits.** One session. Why the host drops the `cd` is not known, and only these two calls were compared. No spec was run. `ost_check` is withheld here, so this write is unverified by design.
+
+## 2026-12-31 (UTC, 17:33 firing): two entries marked uncheckable are now checked
+
+The Evidence entries for `16852def` and `e7819dda` say permission to read the raw logs was refused. The refusal was for a search of the parent folder, `/Users/tanner/.claude/projects`. This vault's own folder beneath it, `/Users/tanner/.claude/projects/-Users-tanner-ost-agent-meta`, is readable, and both logs are there.
+
+- **`16852def` (5 retries):** four are calls made once and copied into a host line, in two batches of 2. The fifth is the second ingest call the procedure asks for.
+- **`e7819dda` (1 retry):** no Bash call id was issued twice as a turn. Two calls (lines 28 and 30) were copied into a host line on 37, and one of those copies is the likely source of the filed retry. The texts were not compared, so why only one was filed is not known.
+
+Read both entries as supporting this need, not as unclear.
+
+**For the next firing:** search that project folder directly, by session id. Logs from before about 2026-12-01 are gone, so older records can only be marked unclear.
+
+**Limits.** Call ids only. `ost_check` is withheld here, so this write is unverified by design.
