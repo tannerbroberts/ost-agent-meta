@@ -236,3 +236,4 @@ _Method: greps over this vault's Instrument Log lines and frontmatter, and `ost_
 
 ## Evidence
 - 2026-12-31 TRANSCRIPT:b3fb2aba-4b41-4bb2-add7-00680c57dbc8 — The previous firing (2026-12-31) opened at least 23 evidence records, 0e7c8815 to 126811b8. None of them is on this firing's page, which starts at 12c1a509. So the evidence window now moves when a pass attaches what it reads with ost_add_evidence. This covers the evidence list only: the instrument, needs-humans and asks lists still start at the head. Filed as 73 retries, 25 shown; call ids not checked, the raw log was refused. [bears: contradicts]
+- 2026-12-31 TRANSCRIPT:12c1a509-ef87-4d12-87dc-62e4d0f7d795 — Firing of 2026-12-18: opened head-of-queue records 00032886 and 00418fa2, which other firings also opened. Same loop as the other records here, so a recurrence and not a new voice. [bears: supports]
