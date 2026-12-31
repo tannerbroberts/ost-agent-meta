@@ -5,6 +5,7 @@ evidence: assertion
 authorship: machine
 ---
 #Assumption #unvalidated #evidence/assertion
+[[Over ten simulated firings a target that always fails is tried no more than four times]]
 
 **Kind: feasibility.** The belief is that a simple growing wait is enough to stop one target from taking a night of firings.
 
