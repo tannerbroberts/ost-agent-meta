@@ -41555,3 +41555,12 @@
 {"ts":"2026-12-31T11:02:40.392Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":369,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
 {"ts":"2026-12-31T11:02:41.662Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":368,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
 {"ts":"2026-12-31T11:02:46.147Z","tool":"ost_ingest_inbox","ok":true,"ms":25,"surface":"mcp","argBytes":2,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:02:46.555Z","tool":"ost_next_work","ok":true,"ms":281,"surface":"mcp","argBytes":2,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:02:59.729Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:03:00.240Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:03:00.855Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:03:01.467Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:03:01.904Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:03:02.394Z","tool":"ost_read_tree","ok":true,"ms":65,"surface":"mcp","argBytes":98,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:03:02.761Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":114,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f"}
+{"ts":"2026-12-31T11:03:07.617Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":618,"session":"mcp-a0d0a653-3003-4a72-85b7-e199aadad70f","touched":["A string I meant literally is read as syntax, so the command fails instead of searching.md"]}
