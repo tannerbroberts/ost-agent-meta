@@ -37,3 +37,6 @@ Green means a list-valued `source` does not break the five surfaces that read th
 **Its instrument needs a look before anyone builds.** "Give one node two sources and check every reader of the source field still answers" tests the half that now exists, not the missing call. It could pass on arrival once its spec is written.
 
 **Limits.** Source read, nothing run. I did not find out whether `ost_merge_nodes` carries a merged node's sources onto the survivor: `src/ost/vault.ts` is cut off before that function on this surface.
+
+## Issues
+- 2026-12-31 2026-12-31 (UTC) unattended sweep: the missing half appears to have shipped in another form. The 2026-12-30 section says what remains is a call that adds a source to an existing node. `ost_add_evidence` does that job: it records the id on the node, and 15 records attached this way left the unmapped queue (2771 to 2756). It writes an evidence line, not the `source` field this candidate proposed. For a human: decide whether this candidate is now met or should be deferred before anyone builds it. No status changed; nothing was run.
