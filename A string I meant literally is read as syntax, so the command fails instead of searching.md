@@ -109,3 +109,4 @@ The sections above count brace-in-glob refusals as each firing happens to meet o
 
 ## Evidence
 - 2026-12-31 TRANSCRIPT:00032886-ef7e-40c2-bdd9-cea9a257b46f — Two Grep calls in one unattended firing (2026-10-12) failed without searching because a brace group in the glob reached the engine cut short ('{Sweep' and '{Replay*'). These are the record's only events. Same loop as earlier cases, so a recurrence. [bears: supports]
+- 2026-12-31 TRANSCRIPT:022e473f-670e-4455-ac06-6a7cfc60ba60 — The record's one event (2026-08-05) is "ls: -d: No such file or directory". This node's prose already cites it twice, so it is the same report and adds no new instance. It is the reverse of the title: an option was read as a filename. The command itself is not in the record. [bears: supports]
