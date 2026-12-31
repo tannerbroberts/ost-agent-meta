@@ -308,6 +308,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:09945c98-efc9-4cc3-824a-24360aa90212 — Filed as 1 retry (2026-12-31), a Bash call in a build session. By call id in the raw log, that command was called once and copied into a host line, in a batch of 2. The other call in the batch was copied too but was not filed; why is not known. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:1c7a6083-0ab3-43ff-b506-5b8298622c44 — Filed as 37 retries (2026-12-27), 25 of them shown. The raw log holds 35 calls copied once into host lines, in batches of 12, 2, 8, 7 and 6, plus one no-argument repeat each of ingest and next_work that the procedure asks for, the parent node's cause. Those add up to 37; the 12 events the record hides were not matched one by one. Same loop as the other records here. [bears: supports]
 - 2026-12-31 TRANSCRIPT:1d2773dd-0339-48be-aeb4-82b7994e6438 — Filed as 5 retries (2026-12-16). By call id in the raw log, all 5 are calls made once and copied into a host line, in batches of 2 and 3. Same loop as the other records here. [bears: supports]
+- 2026-12-31 TRANSCRIPT:1d2d862c-7053-4897-b77a-1891dda09384 — Filed as 4 retries (2026-12-18). By call id in the raw log, all 4 are calls made once and copied into a host line, in two batches of 2. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
