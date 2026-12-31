@@ -5,6 +5,7 @@ evidence: assertion
 authorship: machine
 ---
 #Assumption #unvalidated #evidence/assertion
+[[With one stuck target and one waiting spec, the next firing picks the spec]]
 
 **Kind: feasibility.** The loop already records stuck targets and already has a step that writes missing specs. This belief is that the two can be put in the other order without letting a firing start both.
 
