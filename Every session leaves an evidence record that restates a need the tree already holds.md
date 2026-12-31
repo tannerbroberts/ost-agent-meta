@@ -207,3 +207,13 @@ Step 2 says the newly captured record is almost always the previous firing's rea
 **Step 2's correction paid off again.** `0f069d58` had been on disk since the firing before last, and its visible excerpt ends at "New finding, c…". An excerpt that stops there is worth one bounded `Grep` of that session's raw log.
 
 All 25 shown ids were already on the step 1 list, and the instrument bucket is still 37.
+
+## Correction (2026-12-31 UTC): attaching a record to an existing node now clears it
+
+The sections above say a record that restates a known need cannot be cleared by a pass. It can: `ost_add_evidence` with the record's id takes it off the queue. Fifteen were cleared this way today (2771 to 2756). The method and its limits are on "I map evidence the way the method says — onto an existing node — and the queue counts it as untouched".
+
+**What this changes in the read-first list.** Step 1 says not to open a listed id again. That was right while nothing could be done with it. Now, open it if you are going to attach it. The shapes table says which node each kind belongs to.
+
+**Cleared today, so no longer on the page:** `002e6017`, `00032886`, `0018a4eb`, `00418fa2`, `004a28b8`, `005ca37f`, `00691b0d`, `0095203e`, `00b567f9`, `00c3120a`, `00f85094`, `015d5a7e`, `01943433`, and today's two captures, `05f6cb4d` and `e8f801e4`.
+
+**One reading tip.** A build session's raw log also quotes the previous report. In `05f6cb4d` the first match for "Built nothing" was the older one. Match on words from the record's own `Write` line instead.
