@@ -12,6 +12,7 @@ threshold: >-
   must report a refutation and not a pass.
 instrument: npx vitest run test/evidence/dismissal-requires-a-node.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -24,3 +25,6 @@ sight: grounded
 **Why this is red today.** `test/evidence/dismissal-requires-a-node.test.ts` does not exist, and no disposition mechanism exists to attempt these calls against. A `no-spec` red, with the usual weakness: it fails for the reason every unwritten spec fails. The threshold carries the definition of done.
 
 **What a green run would NOT settle.** It shows the guard binds. It does not show the guard is *sufficient* — an agent that must name a node can still name a plausible-but-wrong one, and nothing mechanical distinguishes a considered corroboration from a convenient one. Whether an unattended actor should hold this power at all is the operator's decision and is named as such on the solution above; no exit code speaks to it.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/evidence/dismissal-requires-a-node.test.ts` — test/evidence/dismissal-requires-a-node.test.ts does not exist — no spec was collected, so nothing was measured

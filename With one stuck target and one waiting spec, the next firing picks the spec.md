@@ -19,3 +19,6 @@ Two controls keep it from passing trivially. With one target that is not stuck, 
 **Why it should fail today.** By the builder's account, fixture 1 picks the stuck target. The spec file does not exist yet, so the first run will read `no-spec`, which is the weak kind of failure and permits no build. The selection step may have to be made callable on its own before this can be written.
 
 **What a pass does not settle.** Whether the specs written this way are any good, or whether the firing was worth its cost.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/automation/stuck-target-yields-to-spec-first.test.ts` — test/automation/stuck-target-yields-to-spec-first.test.ts does not exist — no spec was collected, so nothing was measured

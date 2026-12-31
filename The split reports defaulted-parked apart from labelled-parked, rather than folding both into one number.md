@@ -21,3 +21,6 @@ authorship: machine
 **Why it fails today, stated honestly.** `test/mcp/instrument-bucket-split.test.ts` does not exist, so this will be filed `no-spec` and mints no permit. That is the weakest form of red and this surface cannot do better — it cannot author a spec file. The fixture shape and the three assertions above are what make the eventual red specific to this question.
 
 **What a green would NOT settle.** Whether the operator budgets compute differently once they see three numbers instead of one. That is the desirability half and this test says nothing about it; the parent solution's own prose concedes the queue does not shrink under this candidate at all.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/mcp/instrument-bucket-split.test.ts` — test/mcp/instrument-bucket-split.test.ts does not exist — no spec was collected, so nothing was measured

@@ -8,6 +8,7 @@ threshold: >-
   from the loaded config; today exactly 0 of 3 survive
 instrument: npx vitest run test/config/standing-answers.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -20,3 +21,6 @@ sight: grounded
 **Why a new spec path rather than an existing one.** `test/config/` holds eight specs this pass listed; none of them reads a standing-answer key, because no such key exists. Naming an existing green spec would produce a first-run green, which `verifyInstrument` refuses by the red-before-green rule.
 
 _Grounded in a first-party `ost_read_repo` of `src/config/schema.ts` and a listing of `test/config/`. Nothing executed. Rung stays at the `assertion` floor._
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/config/standing-answers.test.ts` — test/config/standing-answers.test.ts does not exist — no spec was collected, so nothing was measured

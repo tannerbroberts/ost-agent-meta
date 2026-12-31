@@ -10,6 +10,7 @@ threshold: >-
   shared-checkout baseline.
 instrument: npx vitest run test/loop/worktree-isolation.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -26,3 +27,6 @@ That list is the leakage this solution proposes to make structural instead of en
 **Instrument honesty, stated rather than hidden.** This is a `no-spec` red: `test/loop/worktree-isolation.test.ts` does not exist, so the command fails today for the weakest available reason. That is forced, not chosen — `ost_set_instrument` accepts only a bare `npx vitest run <path>.test.ts` and refuses any test-name filter, so an assertion-specific red inside an existing spec cannot be written on this surface (measured this pass; recorded on "My instruments are red because a file is absent, not because the behaviour is"). Two things make it as strong as that grammar allows: the path sits in `test/loop/`, a directory holding thirty-two sibling specs, so the builder inherits its conventions and its fixtures; and the spec has a direct model to work from in `test/loop/firing-residue.test.ts`, which already drives `loop start` end to end through `spawnSync` and already asserts on `workingTreeStatus` and `entriesRequiringAHuman` — the two functions this test needs.
 
 ⚠️ Proposed only — the agent does not run tests or record results.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/loop/worktree-isolation.test.ts` — test/loop/worktree-isolation.test.ts does not exist — no spec was collected, so nothing was measured

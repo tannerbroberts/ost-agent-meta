@@ -10,6 +10,7 @@ threshold: >-
   that is the wrong one, is a fail.
 instrument: npx vitest run test/eval/buildable-status-filter.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -33,3 +34,6 @@ So a `deferred` solution whose test still carries a red observation clears `buil
 **The kind of red this is, stated plainly.** The spec file does not exist, so the first observation files as `no-spec`, not `red`. That is not inert here: `confirmPermit` keeps a permit on a `no-spec` run when the test names a **bound** threshold, on the reasoning that a builder can build to a fixed bar where a missing file tells them nothing. The threshold above is bound (2 solutions in, exactly 1 out, today 2), so this hands over a definition of done. An agent cannot do better than this under the one instrument form the grammar admits — see the finding on "A pass that cannot see the repository cannot set an instrument at all".
 
 **What a green here does NOT settle.** Only that the candidate pool stops including abandoned work. It says nothing about whether `deferred` is being applied correctly by whoever sets it, nor about the sibling failure mode where a target is chosen and *then* deferred mid-flight. It also cannot tell you whether excluding deferred solutions is what the operator wants — that is a judgement, and the ask already standing with them ("Ask someone with the build loop's target-selection source open whether it filters candidates on status") is now answerable from this node rather than from their memory.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/eval/buildable-status-filter.test.ts` — test/eval/buildable-status-filter.test.ts does not exist — no spec was collected, so nothing was measured

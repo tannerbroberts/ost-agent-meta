@@ -26,3 +26,6 @@ authorship: machine
 **What it does not settle.** A green proves the predicate can be widened without the novelty guard letting a one-off through. It proves nothing about whether this vault's 463 real records share signatures with each other — the fixture supplies its own repeats by construction, and that census is the open question this branch inherits. It says nothing about what `evidence.ageOutDays` should be, whether an operator wants a shorter queue, or how the two sibling candidates compare. Feasibility answered mechanically leaves desirability, viability and usability exactly where they were.
 
 Unvalidated. Agent-proposed 2026-08-30; not run, and no result is recorded.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/evidence/uncited-repeat-collapse.test.ts` — test/evidence/uncited-repeat-collapse.test.ts does not exist — no spec was collected, so nothing was measured
