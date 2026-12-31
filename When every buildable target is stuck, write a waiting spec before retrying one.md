@@ -10,6 +10,7 @@ killBy: '2027-02-15'
 authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
+[[Selection can tell that every buildable target is stuck and go to spec-writing instead]]
 
 **Variation dimension: who does the work. The loop does, by doing different work.**
 
