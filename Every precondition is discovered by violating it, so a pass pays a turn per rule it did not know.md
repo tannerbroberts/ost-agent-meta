@@ -95,3 +95,6 @@ The three 2026-08-02 failures shown in that trace, and the one on 2026-08-19, we
 ## History
 - 2026-12-27 merged "Two thirds of my calls failed, and each one only told me after I made it" into this node and deleted its file — Same need: a rule or fact the caller could have known is communicated only by the refusal. Same parent, overlapping cited sessions and refusals (read-before-write, unparseable Read JSON, ScheduleWakeup without prompt), and each held a solution that publishes the preconditions before the first call. The survivor rests on observed, the merged node on assertion.
 - 2026-12-27 link "Publish the preconditions of every call so they can be checked before it is made" repointed to "A preflight manifest states every tool precondition before the pass composes its first call" — that node was merged away
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:073a51de-c001-499d-9a1b-95002761d08c — An unattended firing (2026-09-10) had a Glob refused for an unexpected head_limit parameter, which Grep accepts and Glob does not. The caller learned the rule from the refusal. The record's other event is a no-argument ingest repeat of the kind the procedure asks for. Same loop as the node's other cases, so a recurrence. [bears: supports]
