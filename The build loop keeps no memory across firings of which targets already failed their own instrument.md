@@ -3,6 +3,7 @@ type: Assumption
 source: 'agent-ideated:2026-08-19-unattended-sweep'
 created: '2026-08-19'
 evidence: assertion
+authorship: machine
 ---
 #Assumption #unvalidated #evidence/assertion
 [[Ask someone with the build loop's source and persisted state open whether a per-target failure record already exists across firings]]
@@ -21,3 +22,6 @@ The test beneath this assumption is an ask — "Ask someone with the build loop'
 **So the assumption reads as probably true, and is not confirmed.** Nothing in the state directory's stated contract or in `src/loop/`'s file list holds a per-target attempt record. Two things this read does not settle, and they are why the ask still stands: the build loop's driver is `examples/automation/build-pass.sh`, which was not read in full this pass, and "no module named for it" is absence of evidence about a record that could be written by the driver script rather than by a `src/loop/` module.
 
 _Method: first-party `ost_read_repo` of `src/loop/state.ts` in full (`"truncated": false`) and of the `src/loop/` listing. Nothing executed. Grounds feasibility only; silent on whether the re-selection bug is worth fixing this way. Rung stays at the `assertion` floor._
+
+## Evidence
+- 2026-12-31 TRANSCRIPT:0f069d58-9bd4-4715-82f6-6fed21cd630f — The builder's report says the stuck counter "holds five attempts" for one target across firings. The header of examples/automation/build-pass.sh, read this pass, says awk "looks up and rewrites the stuck-target table". So a per-target memory exists now; what fails is that a fallback re-selects the target anyway. The table's own code lies past the reader's cut-off and was not read. [bears: contradicts]

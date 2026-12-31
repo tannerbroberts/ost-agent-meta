@@ -9,6 +9,7 @@ threshold: >-
   2 times.
 instrument: npx vitest run test/loop/build-attempt-ledger.test.ts
 sight: grounded
+evidenceVersion: 1
 authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
@@ -29,3 +30,6 @@ authorship: machine
 
 ## Instrument Log
 - 2026-12-30 **no-spec** (exit none) `npx vitest run test/loop/build-attempt-ledger.test.ts` — test/loop/build-attempt-ledger.test.ts does not exist — no spec was collected, so nothing was measured
+
+## History
+- 2026-12-31 evidence v0 → v1 — verdicts reopened: evidence added to "The build loop keeps no memory across firings of which targets already failed their own instrument": TRANSCRIPT:0f069d58-9bd4-4715-82f6-6fed21cd630f

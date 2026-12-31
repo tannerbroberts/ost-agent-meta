@@ -4,6 +4,7 @@ source: 'agent-ideated:2026-08-19-unattended-sweep'
 created: '2026-08-19'
 evidence: assertion
 lane: humans-required
+evidenceVersion: 1
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -26,3 +27,6 @@ The complete-read clause is written from this node's own history: the 2026-08-22
 What clearing this bar does not settle: which repair to make — attempt ledger, permit expiry, status filter, or confirming the permit on the hot path. That is a choice among existing siblings and stays a human's.
 
 _Added by the 2026-08-22 unattended sweep. No lane changed, no result recorded, no instrument set._
+
+## History
+- 2026-12-31 evidence v0 → v1 — verdicts reopened: evidence added to "The build loop keeps no memory across firings of which targets already failed their own instrument": TRANSCRIPT:0f069d58-9bd4-4715-82f6-6fed21cd630f
