@@ -17,3 +17,6 @@ authorship: machine
 **Why it fails today, stated honestly.** `test/knowledge/humans-required-is-one-way.test.ts` does not exist, so this run will be filed `no-spec` and will mint no build permit — the weakest reason a command can fail, and the one this pass cannot avoid, because authoring a spec file is not something this surface can do. The paragraph above is the repair: it names the module (`src/knowledge/lanes.ts`), the exported predicate (`computeMayRun`), the constant (`LANES`) and the four adversarial inputs, so the builder's first act is writing an assertion rather than deciding what the test was about. The moment that file exists with those assertions in it, the red becomes specific to this question.
 
 **What a green here would NOT settle.** That anyone wants the grant. This is feasibility only: it says the mechanism is as narrow as the solution claims, and says nothing about desirability, viability or usability. The sibling assumption's test is where the wanting is asked about, and it needs a person.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/knowledge/humans-required-is-one-way.test.ts` — test/knowledge/humans-required-is-one-way.test.ts does not exist — no spec was collected, so nothing was measured

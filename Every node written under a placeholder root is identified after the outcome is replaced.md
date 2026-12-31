@@ -9,6 +9,7 @@ threshold: >-
   today 0 of 5 are identified
 instrument: npx vitest run test/ost/placeholder-provenance.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -23,3 +24,6 @@ sight: grounded
 **Why a new spec path.** `test/ost/` holds 47 specs, none of which reads mandate provenance, because no such field exists. Naming an existing green spec would meet `verifyInstrument`'s first-run-green refusal and could never produce an observation.
 
 _Grounded in first-party `ost_read_repo` reads of `src/ost/node.ts` and `src/ost/frontmatter.ts` and a listing of `test/ost/`. Nothing executed. Rung stays at the `assertion` floor._
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/ost/placeholder-provenance.test.ts` — test/ost/placeholder-provenance.test.ts does not exist — no spec was collected, so nothing was measured

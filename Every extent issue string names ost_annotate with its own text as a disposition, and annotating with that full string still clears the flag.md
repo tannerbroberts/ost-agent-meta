@@ -10,6 +10,7 @@ threshold: >-
   next computeNextWork.
 instrument: npx vitest run test/ost/extent-issue-names-clear.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -22,3 +23,6 @@ sight: grounded
 **What a green does NOT settle.** That any future pass reads the instruction and quotes it. Usability is observed over firings, not asserted in a spec, and the parent assumption says so.
 
 ⚠️ Proposed only — the agent does not run tests or record results.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/ost/extent-issue-names-clear.test.ts` — test/ost/extent-issue-names-clear.test.ts does not exist — no spec was collected, so nothing was measured

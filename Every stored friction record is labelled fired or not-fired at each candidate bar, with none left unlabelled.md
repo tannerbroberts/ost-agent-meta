@@ -7,6 +7,7 @@ threshold: >-
   monotonically non-increasing across bars 1 to 10
 instrument: npx vitest run test/friction/threshold-sweep.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -19,3 +20,6 @@ sight: grounded
 **Why the monotonicity clause is in the bar.** It is the cheapest check that the labelling means what it says: a reader that mis-parses counts can still label everything, and a fired count that goes up as the bar rises is the signature of that failure. A label per record is not evidence the labels are right.
 
 **What this does not settle.** Nothing about whether the bar is a good one. Whether an operator agrees with the verdicts is the sibling assumption's study — "Show the operator a handful of recorded sessions and the threshold's would-have-fired verdict, and ask which they'd have wanted alerted" — which this exists to make assemblable, not to replace.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/friction/threshold-sweep.test.ts` — test/friction/threshold-sweep.test.ts does not exist — no spec was collected, so nothing was measured

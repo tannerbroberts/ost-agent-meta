@@ -10,6 +10,7 @@ threshold: >-
   passing silently.
 instrument: npx vitest run test/release/dist-consumer-inventory.test.ts
 sight: grounded
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -31,3 +32,6 @@ This solution untracks the compiled bundle and has every firing build it. Whethe
 **Instrument honesty, stated rather than hidden.** This is a `no-spec` red: `test/release/dist-consumer-inventory.test.ts` does not exist, so the command fails today for the weakest available reason. Forced rather than chosen — `ost_set_instrument` accepts only a bare `npx vitest run <path>.test.ts` and refuses any test-name filter, so an assertion-specific red inside an existing spec is not expressible on this surface (measured this pass; recorded on "My instruments are red because a file is absent, not because the behaviour is"). The path sits in `test/release/`, a directory that exists, and the planted-consumer technique is copied from a spec already committed, so the builder inherits both a neighbourhood and a pattern rather than a structural decision.
 
 ⚠️ Proposed only — the agent does not run tests or record results.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/release/dist-consumer-inventory.test.ts` — test/release/dist-consumer-inventory.test.ts does not exist — no spec was collected, so nothing was measured

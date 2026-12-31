@@ -24,3 +24,6 @@ Scan every file under `examples/automation/` for invocations of the CLI binary a
 **What a green here does not settle.** It proves the automation is routed and a hook exists. It does not prove the hook *fires* in the operator's real firing environment, does not prove the rebuild it triggers succeeds when the toolchain is absent — that is the question "A merge driver invoked without the build toolchain fails loudly instead of writing a half-built dist" already carries — and says nothing about desirability or viability. It also cannot see an invocation typed by hand outside the repository, which is the parent assumption's open edge.
 
 ⚠️ Proposed only — the agent does not run tests or record results.
+
+## Instrument Log
+- 2026-12-31 **no-spec** (exit none) `npx vitest run test/automation/cli-invocations-are-hooked.test.ts` — test/automation/cli-invocations-are-hooked.test.ts does not exist — no spec was collected, so nothing was measured
