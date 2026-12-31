@@ -41685,3 +41685,4 @@
 {"ts":"2026-12-31T13:13:44.126Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
 {"ts":"2026-12-31T13:13:44.545Z","tool":"ost_next_work","ok":true,"ms":56,"surface":"mcp","argBytes":62,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d"}
 {"ts":"2026-12-31T13:13:53.175Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":525,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d","touched":["The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first.md"]}
+{"ts":"2026-12-31T13:13:54.780Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":435,"session":"mcp-dcbd7053-3a14-43ee-ab4b-b8a4438c8d0d","touched":["The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first.md"]}
