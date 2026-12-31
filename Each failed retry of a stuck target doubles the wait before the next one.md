@@ -10,6 +10,7 @@ killBy: '2027-03-01'
 authorship: machine
 ---
 #Solution #unvalidated #evidence/assertion
+[[Doubling the wait after each failure frees most firings without a person choosing which target to drop]]
 
 **Variation dimension: automated versus manual. Fully automatic, with no person and no judgement about the idea.**
 
