@@ -305,6 +305,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2026-12-31 TRANSCRIPT:1bc7d183-f1eb-4d08-8831-4deb5cfc816a — Filed as 5 retries (2026-10-28): four reads and one search, no two alike. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
 - 2026-12-31 TRANSCRIPT:1c4206f7-a2b7-4937-8882-586cd4e34f57 — Filed as 10 retries (2026-10-23): one ToolSearch, one search and eight reads, no two alike. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
 - 2026-12-31 TRANSCRIPT:1c47bdfc-b0f2-477a-a300-e02847af77e9 — Filed as 9 retries (2026-11-17), all reads with different arguments. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
+- 2026-12-31 TRANSCRIPT:09945c98-efc9-4cc3-824a-24360aa90212 — Filed as 1 retry (2026-12-31), a Bash call in a build session. By call id in the raw log, that command was called once and copied into a host line, in a batch of 2. The other call in the batch was copied too but was not filed; why is not known. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
