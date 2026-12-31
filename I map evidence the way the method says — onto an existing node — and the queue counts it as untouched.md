@@ -184,3 +184,13 @@ The operator's exits for this queue are the same: choose a candidate, run `ost-a
 **What a human should decide:** whether passes should spend their time on this. The queue grew by roughly 20 to 30 a day, most records repeat known needs, and each one costs a read and a write. Setting `evidence.ageOutDays` may clear many of them for far less. Long evidence lists will also make a few nodes heavy.
 
 **Limits.** The effect was measured by counting, not read in the code; a comment in `src/processes/tree.ts` still says only a node's `source` counts. `ost_check` is withheld here, so these writes are unverified by design.
+
+## 2026-12-31 (UTC, later firing): how to attach retry-only records, and where to stop
+
+Thirty-two more records were attached this pass, and none showed a need the tree lacks. Two changes to the method above.
+
+**Check the call ids before saying a record supports the parallel-call need.** That its retries all differ proves nothing, because a record lists second sightings. One Grep of the session's raw log for `"id":"toolu_…"` settles it: the same id on two lines means one call, two ids mean a real repeat. Logs seem to disappear after about a month. For an older retry-only record, say it could not be checked. The reasoning is on "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not".
+
+**Take the records with a `tool_error`, the build sessions and the new captures first.** Their excerpts name the event kinds, so they can be picked without opening the rest. Retry-only records from discovery firings can wait for the operator's decision on `evidence.ageOutDays`: each costs a read and a write, and after a month it cannot even be classified.
+
+`ost_check` is withheld here, so these writes are unverified by design.
