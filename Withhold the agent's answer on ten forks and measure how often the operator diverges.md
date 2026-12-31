@@ -6,6 +6,7 @@ evidence: assertion
 threshold: >-
   Between 2 and 6 of 10 diverge, and the operator calls at least 7 of 10 worth
   being asked.
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -20,3 +21,6 @@ The assumption is that this produces a usable signal — that divergence between
 **What it will not cover.** Divergence has two causes — the operator drifting, or the agent being wrong — and a rate alone cannot separate them. Whether the divergences were the operator being right is the more interesting question and needs a third party to judge.
 
 The operator must agree to be asked before this runs. A human runs it and records the result.
+
+## Issues
+- 2026-12-31 2026-12-31 unattended sweep: examined for an instrument, and it cannot take one. The bar counts how often the operator's answers differ from the agent's and how many questions they call worth being asked, so the operator is the measurement. They must also agree to it first. What a person should do: `ost-agent lane "Withhold the agent's answer on ten forks and measure how often the operator diverges" --set humans-required`. This surface cannot set the lane.
