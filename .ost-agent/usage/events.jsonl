@@ -41178,3 +41178,9 @@
 {"ts":"2026-12-31T05:32:28.575Z","tool":"ost_read_tree","ok":true,"ms":70,"surface":"mcp","argBytes":105,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
 {"ts":"2026-12-31T05:32:28.989Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":91,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
 {"ts":"2026-12-31T05:32:43.688Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":1078,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
+{"ts":"2026-12-31T05:32:45.311Z","tool":"ost_next_work","ok":true,"ms":275,"surface":"mcp","argBytes":2,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:32:50.329Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":32,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:32:54.181Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":31,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:32:54.597Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":24,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:32:54.772Z","tool":"ost_read_repo","ok":false,"ms":1,"surface":"mcp","argBytes":23,"err":"\"src/evidence\" does not exist in OST-Agent — OST-Agent/src exists and contains adapters, cli, compression, config, eval, fs, git, index.ts, knowledge, loop, mcp, ost, processes, product, release, runner, security, telemetry, web; nothing there is close enough to name, so this is not a typo to correc","session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479"}
+{"ts":"2026-12-31T05:33:05.753Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":535,"session":"mcp-9e5634e5-0e33-4b79-9106-f923c796f479","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
