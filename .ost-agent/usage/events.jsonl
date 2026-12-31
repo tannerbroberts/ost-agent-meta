@@ -41307,3 +41307,26 @@
 {"ts":"2026-12-31T06:39:53.168Z","tool":"ost_ingest_inbox","ok":true,"ms":24,"surface":"mcp","argBytes":2,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949"}
 {"ts":"2026-12-31T06:39:55.751Z","tool":"ost_next_work","ok":true,"ms":287,"surface":"mcp","argBytes":2,"session":"mcp-b8a1e909-8b2c-4305-b190-98a748a2e949"}
 {"ts":"2026-12-31T07:46:16.108Z","tool":"ost_ingest_inbox","ok":true,"ms":119,"surface":"mcp","argBytes":2,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:18.987Z","tool":"ost_next_work","ok":true,"ms":305,"surface":"mcp","argBytes":2,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:24.155Z","tool":"ost_read_tree","ok":true,"ms":76,"surface":"mcp","argBytes":108,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:24.664Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":116,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:25.174Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":86,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:25.585Z","tool":"ost_read_tree","ok":true,"ms":70,"surface":"mcp","argBytes":80,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:26.201Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:26.681Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:27.341Z","tool":"ost_next_work","ok":true,"ms":62,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:27.825Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:28.454Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:28.929Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:29.485Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:29.946Z","tool":"ost_next_work","ok":true,"ms":59,"surface":"mcp","argBytes":62,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:37.151Z","tool":"ost_read_tree","ok":true,"ms":72,"surface":"mcp","argBytes":115,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:38.598Z","tool":"ost_read_tree","ok":true,"ms":71,"surface":"mcp","argBytes":64,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:39.102Z","tool":"ost_read_tree","ok":true,"ms":70,"surface":"mcp","argBytes":58,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:39.238Z","tool":"ost_read_tree","ok":true,"ms":64,"surface":"mcp","argBytes":64,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:46:54.076Z","tool":"ost_read_tree","ok":true,"ms":66,"surface":"mcp","argBytes":105,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:47:04.982Z","tool":"ost_read_tree","ok":true,"ms":65,"surface":"mcp","argBytes":80,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:47:08.078Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":37,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:47:08.438Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":109,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:47:24.348Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":111,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd"}
+{"ts":"2026-12-31T07:47:39.629Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":524,"session":"mcp-5449ebe0-df20-4e68-a9f7-7644ffb1ccbd","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
