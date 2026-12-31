@@ -42012,3 +42012,4 @@
 {"ts":"2026-12-31T19:56:04.629Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":115,"session":"mcp-e29f6ced-227f-4660-a28f-f51c0f20340c"}
 {"ts":"2026-12-31T19:56:05.017Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":106,"session":"mcp-e29f6ced-227f-4660-a28f-f51c0f20340c"}
 {"ts":"2026-12-31T19:56:48.806Z","tool":"ost_add_evidence","ok":true,"ms":4,"surface":"mcp","argBytes":486,"session":"mcp-e29f6ced-227f-4660-a28f-f51c0f20340c","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
+{"ts":"2026-12-31T19:56:50.919Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":573,"session":"mcp-e29f6ced-227f-4660-a28f-f51c0f20340c","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
