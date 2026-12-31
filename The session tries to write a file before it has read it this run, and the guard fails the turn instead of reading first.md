@@ -88,3 +88,4 @@ _Verified this pass by direct repo read; no test was run and no result is record
 
 ## Evidence
 - 2026-12-31 TRANSCRIPT:005ca37f-b0fc-4ddf-b8b6-971bc90384e1 — A build session (2026-08-22) was refused four times for editing or writing a file it had not read: three Edits and one Write. Its other four errors are different needs: an unquoted === expanded by the shell, an edit whose text was not found, a git path that matched nothing, and an overwrite prompt with nobody to answer it. [bears: supports]
+- 2026-12-31 TRANSCRIPT:0095203e-ab42-4179-a53e-a2d4d6dd6032 — A build session (2026-08-15) was refused when writing its report file unread, then wrote the same file again. Its other error is a Monitor call refused for command substitution, which is a separate need. [bears: supports]
