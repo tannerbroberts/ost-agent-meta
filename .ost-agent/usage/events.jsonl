@@ -41877,3 +41877,7 @@
 {"ts":"2026-12-31T16:30:10.750Z","tool":"ost_add_evidence","ok":true,"ms":6,"surface":"mcp","argBytes":483,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
 {"ts":"2026-12-31T16:30:12.281Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":488,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
 {"ts":"2026-12-31T16:30:17.121Z","tool":"ost_ingest_inbox","ok":true,"ms":27,"surface":"mcp","argBytes":2,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c"}
+{"ts":"2026-12-31T16:30:17.535Z","tool":"ost_next_work","ok":true,"ms":286,"surface":"mcp","argBytes":2,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c"}
+{"ts":"2026-12-31T16:30:21.917Z","tool":"ost_next_work","ok":true,"ms":0,"surface":"mcp","argBytes":30,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c"}
+{"ts":"2026-12-31T16:30:23.516Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":90,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c"}
+{"ts":"2026-12-31T16:30:32.954Z","tool":"ost_review_standing","ok":true,"ms":101,"surface":"mcp","argBytes":1150,"session":"mcp-da0aafb6-7b40-497a-8091-9ff358b5888c","touched":["The pass never says it is done, so I can't tell when to stop paying for compute.md"]}
