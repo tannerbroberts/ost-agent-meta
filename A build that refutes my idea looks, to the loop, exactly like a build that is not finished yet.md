@@ -53,3 +53,14 @@ The stuck note is stamped 20:52Z and says the loop "will keep passing over this 
 **What this adds.** The loop was still spending on this target more than five hours after its 20:52Z stuck note, and the builder reached the same 92 of 118 the tree already holds as a refuted verdict. This is a repeat of one finding, not a second piece of evidence against the belief. What it supports is the need on this node.
 
 **Limits.** "Fifth" counts the four sessions named above plus this one; other sessions may exist that I did not look for. The record cuts its commands and the report short, so why the target was selected again, and what the session cost, are not known.
+
+## Correction, 2026-12-31 (UTC): the repeats were not mainly caused by a reset counter, and there were at least ten
+
+Two statements above need correcting.
+
+- **The cause.** The 2026-12-30 sections pass on the builder's explanation that a "do not build" note reset the stuck counter. Later builder reports (`TRANSCRIPT:0f069d58-9bd4-4715-82f6-6fed21cd630f`, `TRANSCRIPT:1abffb71-50be-4ce8-95dc-4d30f425efa5`) say the counter was holding, at 5 and then 7, on an unchanged node. The target came back because it was the only buildable one and the script falls back to a stuck target when nothing else is buildable. The reset may still explain the third pass; it does not explain the later ones.
+- **The count.** "A fifth session" should read at least ten, from 18:18Z to 03:00Z. The list is on "One stuck build uses up every firing while other work waits behind it", which now holds that separate need.
+
+**What still stands.** The need on this node is unchanged: the loop has no way to record that an idea lost. Leaving the solution's prose alone does not stop the repeats, so the advice above is not enough by itself. Deferring the solution would stop them, and that is a person's decision.
+
+**Limits.** The cause is the builder's report. The selection code was not readable to its end here.
