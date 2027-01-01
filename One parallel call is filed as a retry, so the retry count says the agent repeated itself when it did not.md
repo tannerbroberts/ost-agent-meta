@@ -480,6 +480,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:e6e55cd6-16f6-4431-b323-4235b8b1cbd9 — A discovery firing (2027-01-01) filed as 88 retries. The raw log shows 84 call ids written a second time on a later line, in nine batches. That leaves at least 4 events not explained by copying, which may be real repeats; only 25 events are shown, so they were not identified. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:39147a6a-d42c-4e02-b1b0-d302893ca7e0 — Filed as 10 retries (2026-10-18). This session is already examined in this node's prose, where its raw log was searched for call ids. Same report, now attached; not a new instance. [bears: supports]
 - 2027-01-01 TRANSCRIPT:38a0c9a2-b11f-4dbd-9c6f-c2bd59d3a188 — Filed as 10 retries (2026-11-30). All are shown and no two have the same arguments; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:38d6601a-517d-4875-840c-0462be8cbd1e — Filed as 8 retries (2026-11-25). All are shown and no two have the same arguments; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
