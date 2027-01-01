@@ -461,6 +461,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:3738e7c6-9333-4b0a-bf35-118e7f916028 — 10 retries (2026-11-16), all reads, no two alike; raw log gone, so not confirmed. Same report as in the 13-record line above, not a second case. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:373a91b5-221d-4fb4-bb64-49bd541af9ab — 6 retries (2026-11-09), all reads, no two alike; raw log gone, so not confirmed. Same report as in the 2-record line above, not a second case. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:37577253-6570-4f5f-bf57-f53e205ccd28 — 7 retries (2026-11-22), six reads and a search, no two alike; raw log gone, so not confirmed. Same report as in the 2-record line above, not a second case. [bears: unclear]
+- 2027-01-01 TRANSCRIPT:43dd5649-9e39-4fbe-b906-44dba1757ad8 — A maintenance firing (2027-01-01) filed as 155 retries, 25 shown. In the raw log, the 19 shown reads of records 3002 to 31cf were matched by call id: each is one call logged once alone and once in a combined line. The other 136 were not checked. Big parallel batches, which clearing this queue encourages, inflate the count most. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
