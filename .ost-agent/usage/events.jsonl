@@ -42141,3 +42141,4 @@
 {"ts":"2027-01-01T00:20:28.758Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":69,"session":"mcp-2e8e18cb-4606-4b55-8259-223758f40d2c"}
 {"ts":"2027-01-01T00:20:29.145Z","tool":"ost_read_tree","ok":true,"ms":73,"surface":"mcp","argBytes":89,"session":"mcp-2e8e18cb-4606-4b55-8259-223758f40d2c"}
 {"ts":"2027-01-01T00:20:34.399Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":748,"session":"mcp-2e8e18cb-4606-4b55-8259-223758f40d2c","touched":["Improvements I ship never reach the agents already running.md"]}
+{"ts":"2027-01-01T00:20:36.654Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":742,"session":"mcp-2e8e18cb-4606-4b55-8259-223758f40d2c","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
