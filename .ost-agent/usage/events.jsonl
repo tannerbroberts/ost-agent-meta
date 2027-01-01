@@ -43072,3 +43072,4 @@
 {"ts":"2027-01-01T20:38:17.274Z","tool":"ost_read_tree","ok":true,"ms":303,"surface":"mcp","argBytes":111,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82"}
 {"ts":"2027-01-01T20:38:18.834Z","tool":"ost_next_work","ok":true,"ms":1,"surface":"mcp","argBytes":30,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82"}
 {"ts":"2027-01-01T20:38:33.988Z","tool":"ost_add_evidence","ok":true,"ms":3,"surface":"mcp","argBytes":799,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
+{"ts":"2027-01-01T20:38:36.232Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":648,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
