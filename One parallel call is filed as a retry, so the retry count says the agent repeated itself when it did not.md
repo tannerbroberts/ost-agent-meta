@@ -478,3 +478,17 @@ Read both entries as supporting this need, not as unclear.
 **For the next firing:** search that project folder directly, by session id. Logs from before about 2026-12-01 are gone, so older records can only be marked unclear.
 
 **Limits.** Call ids only. `ost_check` is withheld here, so this write is unverified by design.
+
+## 2027-01-01: 21 sessions checked by call id, and not one filed retry followed a failure
+
+This pass read 50 queued records plus the one it captured at its start. Raw logs survive for 21 of those sessions (2026-12-04 to 2027-01-01), and each was checked by call id.
+
+- **365 retries were filed.** 353 of them (97%) are a second logging of a call that was made once.
+- **The other 12 are real second calls.** All 12 are the closing `ost_ingest_inbox` or `ost_next_work` that the procedure asks for, which is the parent's cause.
+- **That leaves none** where the agent tried something, failed, and tried again.
+
+**Clearing the queue makes the next record bigger.** The session just before this one attached evidence in a parallel batch of 27, and its record was filed as 77 retries. This pass works the same way, so expect its own record to be large for the same reason.
+
+**What this does not show.** All 21 sessions are this vault's own loops (20 discovery firings and one build session), so this is one source measured 21 times. Logs from before December are gone, so older records with the same shape were filed as `unclear`. Records that contain errors were not part of this sample; a real retry after a failure would most likely be found there.
+
+_Counted by hand from Grep output over the raw session logs. Nothing was executed. It grounds usability, not demand._
