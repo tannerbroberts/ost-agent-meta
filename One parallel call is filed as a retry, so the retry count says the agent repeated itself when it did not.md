@@ -466,6 +466,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:d25e615f-2a92-4f7f-9acc-5a9e2b68d378 — A build session (2027-01-01) filed as 1 retry, a Bash status check. Checked against the raw session log: the call has one toolu_ id, on two log lines, so it ran once. This shows the double count reaches Bash calls in build sessions, not only reads in discovery firings. Same operator's machine as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3820bb4c-c768-4796-b593-eab23ee908e3 — Filed as 10 retries (2026-11-11), all reads, no two alike. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:38227206-2dd1-4522-a26a-e95a66ab4c17 — Filed as 6 retries (2026-11-02): five reads, no two alike, and one no-argument ingest the loop may have re-called on purpose. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
+- 2027-01-01 TRANSCRIPT:382fb025-4977-4a1b-82ca-e9abd8944902 — Filed as 11 retries (2026-11-27), all reads, no two alike. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
