@@ -45,3 +45,4 @@ _Source: `TRANSCRIPT:97af8252-5994-4c67-98fe-5fd6650aaaad` — observed behaviou
 
 ## Evidence
 - 2027-01-01 TRANSCRIPT:40820561-b50a-469d-aba0-5960c2a79df2 — A build session (2026-08-14) ends by reporting "No new build needed: PR #130 ... already implements this permit's instrument", so it was sent to work an earlier pass had finished. It also had a Write refused for an unread file, probably that same report, a separate need. Same loop recurring, not an independent voice. [bears: supports]
+- 2027-01-01 TRANSCRIPT:41c3be96-84ed-453c-89c9-d349e7dc5e4b — A build session (2026-08-16) reports "Target was already built by a prior pass as open PR #130", the same PR TRANSCRIPT:40820561-b50a-469d-aba0-5960c2a79df2 met two days earlier, so the one finished build was picked up at least twice more. This node's prose already cites the record, so it is the same report and not a new instance. It also had a Write refused for an unread file, a separate need. [bears: supports]

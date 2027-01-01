@@ -43012,3 +43012,4 @@
 {"ts":"2027-01-01T17:50:40.673Z","tool":"ost_read_tree","ok":true,"ms":65,"surface":"mcp","argBytes":105,"session":"mcp-f70c7459-ba80-4645-978f-0e615ed789bd"}
 {"ts":"2027-01-01T17:50:57.947Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":699,"session":"mcp-f70c7459-ba80-4645-978f-0e615ed789bd","touched":["A build that refutes my idea looks, to the loop, exactly like a build that is not finished yet.md"]}
 {"ts":"2027-01-01T17:50:59.688Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":511,"session":"mcp-f70c7459-ba80-4645-978f-0e615ed789bd","touched":["A second pass builds what the first already built, because nothing says the work was taken.md"]}
+{"ts":"2027-01-01T17:51:01.700Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":590,"session":"mcp-f70c7459-ba80-4645-978f-0e615ed789bd","touched":["A second pass builds what the first already built, because nothing says the work was taken.md"]}
