@@ -443,6 +443,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:3429244d-be26-463e-a6a4-d306095dd137 — Filed as 5 retries (2026-11-03), all reads, no two alike. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:34aaaacf-18a7-4281-834d-7d5964b141aa — Filed as 8 retries (2026-12-20). Checked against the raw session log: all 8 are one call whose toolu_ id appears on two log lines, first alone and then again in a combined line with its parallel partner. No call was made twice. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:36408137-6d82-4bf0-abcb-a652c5858fc4 — Filed as 6 retries (2026-12-14). Checked against the raw session log: all 6 are one call whose toolu_ id appears on two log lines, and they are exactly the session's three parallel pairs. Calls made singly were not flagged. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:36baf695-e4af-4a78-b8c2-a4b6c8dadbb4 — Filed as 6 retries (2026-12-20). Checked against the raw session log: all 6 are one call whose toolu_ id appears on two log lines, and they are exactly the session's two parallel groups of three. Calls made singly were not flagged. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
