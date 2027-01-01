@@ -415,6 +415,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:2ee9b583-2539-447f-9a5d-bcc5d0f86e55 — Filed as 7 retries (2026-12-17). By call id in the raw log, all 7 are calls made once and copied into a host line, in batches of 3, 2 and 2. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:2e40e1a8-9aa3-486c-af12-ac34e80111fe — Filed as 2 retries (2026-12-21). By call id in the raw log, both are calls made once and copied into a host line, in one batch of 2. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:2f672544-b6dc-4e17-a1a8-31b25ac309e1 — Filed as 7 retries (2026-12-16). By call id in the raw log, 6 are calls made once and copied into a host line, in three batches of 2. The seventh is a real second ingest, which the procedure asks for. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:2da17eca-6f27-4ad5-ae8e-600e08dd888f — Filed as 4 retries (2026-11-01), all reads, no two alike. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
