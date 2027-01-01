@@ -48,3 +48,6 @@ Red today as **`no-spec`**. Once written it is red for this question specificall
 **For a human:** close PR 332, or keep its reason list as a census without the size rule. Then either defer this node or rewrite it around the narrower rule. No status was changed here.
 
 _Sources: `TRANSCRIPT:62429b01-748f-4667-a144-39e4140354b5` and that session's raw log, the spec and the allowlist, all read and not run. PR 332's current state was not checked._
+
+## Issues
+- 2027-01-01 For a human, now urgent: defer this solution, or rewrite it around the narrower rule. Builders report 41 failed attempts on it so far, and each report says deferring it stops the repeats. A discovery pass can set that status itself; passes have left it alone because this node's own note gives the decision to you. If passes may make this call when a test beneath a solution is refuted, say so here and the next one can act.
