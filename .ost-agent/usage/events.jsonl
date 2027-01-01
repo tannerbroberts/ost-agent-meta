@@ -42911,3 +42911,19 @@
 {"ts":"2027-01-01T16:44:07.730Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":496,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572","touched":["I can't tell real friction from the loop doing exactly what I told it to do.md"]}
 {"ts":"2027-01-01T16:44:09.640Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":644,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572","touched":["The session tries to write a file before it has read it this run, and the guard fails the turn instead of reading first.md"]}
 {"ts":"2027-01-01T16:44:12.974Z","tool":"ost_ingest_inbox","ok":true,"ms":30,"surface":"mcp","argBytes":2,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:16.939Z","tool":"ost_next_work","ok":true,"ms":299,"surface":"mcp","argBytes":2,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:17.429Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":60,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:17.863Z","tool":"ost_read_tree","ok":true,"ms":73,"surface":"mcp","argBytes":78,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:18.339Z","tool":"ost_read_tree","ok":true,"ms":70,"surface":"mcp","argBytes":70,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:18.894Z","tool":"ost_read_tree","ok":true,"ms":66,"surface":"mcp","argBytes":82,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:19.405Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":104,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:19.679Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":91,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:20.070Z","tool":"ost_read_tree","ok":true,"ms":99,"surface":"mcp","argBytes":102,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:23.631Z","tool":"ost_read_tree","ok":true,"ms":65,"surface":"mcp","argBytes":59,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:24.120Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":96,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:24.638Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":92,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:25.142Z","tool":"ost_read_tree","ok":true,"ms":71,"surface":"mcp","argBytes":95,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:25.555Z","tool":"ost_read_tree","ok":true,"ms":65,"surface":"mcp","argBytes":90,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:25.971Z","tool":"ost_read_tree","ok":true,"ms":66,"surface":"mcp","argBytes":91,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:44:26.299Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":99,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
+{"ts":"2027-01-01T16:45:00.684Z","tool":"ost_add_evidence","ok":true,"ms":5,"surface":"mcp","argBytes":694,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
