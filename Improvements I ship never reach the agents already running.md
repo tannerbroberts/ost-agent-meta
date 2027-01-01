@@ -4,6 +4,7 @@ status: unvalidated
 source: 'human:conversation'
 created: '2026-07-25'
 evidence: assertion
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/assertion
 [[Resolve the newest published version at pass start and refuse to run silently on a stale one]]
@@ -24,3 +25,6 @@ Evidence: founder statement in conversation, 2026-07-25.
 
 ## History
 - 2026-07-25 evidence: (none) → assertion — founder-stated priority; no external party involved; floor rung per the ladder's rule. Observed corroboration exists but is agent-self-observed, so the rung stays at the floor.
+
+## Evidence
+- 2027-01-01 TRANSCRIPT:d7b84f3b-3f29-43a6-803d-c6cca59cc7dd — The builder reports that merging a loop repair to main would not change the loop's behaviour: the scheduled job runs build-pass.sh from the shared checkout, and that checkout stays on the stuck target's spec branch. So a shipped fix would not reach the running loop. This is the builder's account from the session's raw log; the checkout's branch and the script were not checked here. The same session is also one more repeat on the stuck target (25 failed attempts already logged, nothing built), the need held by "One stuck build uses up every firing while other work waits behind it". [bears: supports]
