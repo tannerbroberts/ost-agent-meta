@@ -4,6 +4,7 @@ source: 'agent-ideated:2026-08-02-maintenance-pass'
 created: '2026-08-02'
 evidence: assertion
 instrument: npx vitest run test/telemetry/work-units-vs-elapsed.test.ts
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -35,3 +36,17 @@ Nothing here says a work-unit gate would catch a real regression. A change that 
 ## Instrument Log
 - 2026-08-05 **red** (exit 1) `npx vitest run test/telemetry/work-units-vs-elapsed.test.ts` — No test files found, exiting with code 1
 - 2026-08-16 **green** (exit 0) `npx vitest run test/telemetry/work-units-vs-elapsed.test.ts` — Duration  5.84s (transform 141ms, setup 0ms, collect 209ms, tests 5.44s, environment 0ms, prepare 28ms)
+
+## 2027-01-01: the spec went red under load, and its bar is looser than the one written above
+
+**The spec's bar is not this node's bar.** The pre-committed threshold above allows the ratio of time to work count to vary by no more than 2×. The spec asserts less than 4×, across 150 to 4800 nodes. So the green in the log below shows the 4× bar was met, not the 2× one.
+
+**It also failed once on a busy machine.** In `TRANSCRIPT:298520f5-efba-49c5-966b-f3cb60718cc6` the full suite gave a spread of 4.28. Milliseconds per work unit, smallest vault to largest: 0.0533, 0.1867, 0.1950, 0.2208, 0.2188, 0.2283. Run alone straight afterwards, the spec passed three times out of three.
+
+**How to read it.** The smallest vault is the outlier; the other five stay within about 1.2×. The builder's guess is that the smallest one escaped load the larger ones met. The spec's ordering check allows for the noise it measured and its ratio check does not, so it can fail this way again.
+
+**No verdict was given.** This node asks for an otherwise idle machine, and this was not one, so the reading does not answer the test.
+
+**For a human:** decide which bar stands. If 2×, the spec needs tightening and a run on an idle machine; if 4×, say so here with the reason.
+
+**Limits.** The spec was read from that session's printed output and not run here. The three passing runs printed no ratios, so whether they would have met 2× is unknown.
