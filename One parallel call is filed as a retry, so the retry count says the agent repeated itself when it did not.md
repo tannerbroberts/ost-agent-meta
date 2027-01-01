@@ -507,6 +507,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:3d787e7c-51d2-44b9-bb1e-0171a12cf5e3 — Filed as 20 retries (2026-12-28). By call id in the raw log, all 20 are calls made once and copied into a later line, in batches of 16 and 4. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3d35ad1e-d8a4-4661-a5a4-0dd6fd2ed67d — Filed as 5 retries (2026-11-01). All are shown and no two have the same arguments; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3d400b0c-a446-4556-b050-d7e8abcc8436 — Filed as 8 retries (2026-11-20). All are shown and no two have the same arguments; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:3d65f9dd-3d72-4969-b5ef-b5127b298cb0 — Filed as 10 retries (2026-11-11). All are shown and no two are the same call; one is a repo root listing with no arguments, which could be a real repeat. No raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
