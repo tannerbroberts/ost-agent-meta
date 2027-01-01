@@ -413,6 +413,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:2cc18c10-5af1-445e-98dd-8366e7825680 — Filed as 12 retries (2026-11-27), all reads, no two alike. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:12cd16da-4d69-4963-a096-d2b3e678cbd9 — Filed as 116 retries and 2 errors (2027-01-01). By call id in the raw log, 114 of the 116 are calls made once and copied into a host line; the other 2 are the closing ingest and sweep the procedure asks for. The 2 errors are one call logged twice: a Grep glob cut at a space ('{One'). Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:2ee9b583-2539-447f-9a5d-bcc5d0f86e55 — Filed as 7 retries (2026-12-17). By call id in the raw log, all 7 are calls made once and copied into a host line, in batches of 3, 2 and 2. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:2e40e1a8-9aa3-486c-af12-ac34e80111fe — Filed as 2 retries (2026-12-21). By call id in the raw log, both are calls made once and copied into a host line, in one batch of 2. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
