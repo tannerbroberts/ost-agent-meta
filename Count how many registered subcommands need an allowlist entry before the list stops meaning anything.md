@@ -64,3 +64,11 @@ The second assertion is a threshold rather than a guard, and it is pre-committed
 
 ## Uncovered
 - 2026-12-30 (judged refuted) — Whether a reader would really fail to notice a new line on a 92-entry list: the share is a stand-in for noticeability, and nobody was watched reading it. Callers outside examples/automation/ (skills, workflows, package scripts) are not counted, so 92 is not a count of commands nothing calls. The 15/77 split is my hand count of the builder's own reason labels. I read the spec and allowlist but ran nothing.
+
+## 2026-12-31: a stricter count gives 94, and the verdict does not change
+
+A later build session (`TRANSCRIPT:ab276ad9-9c1f-487d-bfe9-96419a576e1a`) reports that two commands the spec counts as named, `result` and `helper-preflight`, appear only in script comments and have no exemption. Counting those as unnamed makes the figure 94 of 118 instead of 92.
+
+The two figures use different definitions, so they do not conflict. The bar says "named in a file", which a comment satisfies, so 92 is still the reading for this bar. Both are far above the limit of 39. If the builder is right, the weakness this node predicted (a mention in a comment passes) has already happened twice.
+
+**Limits.** This is the builder's account from its report. The scripts were not readable here.
