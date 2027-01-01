@@ -405,6 +405,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:2a846ac4-73d2-45e1-a2ef-93e915d48738 — Filed as 10 retries (2026-11-13): eight reads and two searches, no two alike. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:2a8696c3-dce5-448d-abb8-5d89f470f235 — Filed as 6 retries (2026-11-08): five reads, no two alike, plus the no-argument ingest repeat the procedure asks for. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:2a97fffd-bc51-4c37-a52f-eec6e6095599 — Filed as 9 retries (2026-11-19): eight reads, no two alike, plus the no-argument ingest repeat the procedure asks for. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
+- 2027-01-01 TRANSCRIPT:2b1554aa-930e-4de4-8274-771933480a3f — Filed as 19 retries (2026-11-20): sixteen reads and two searches, no two alike, plus the no-argument ingest repeat the procedure asks for. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
