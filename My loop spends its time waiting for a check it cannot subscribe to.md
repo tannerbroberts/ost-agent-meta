@@ -4,6 +4,7 @@ status: unvalidated
 source: 'TRANSCRIPT:f48dc76d-9bb6-45c3-b624-5b386609d720'
 created: '2026-08-02'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[The pass ends at the handoff, and the finished check wakes the next one]]
@@ -48,3 +49,6 @@ Several of the transcript ids above remain listed as unmapped evidence in `ost_n
 
 ## History
 - 2026-08-06 merged "Waiting on a slow external check burns the session, because every obvious way to wait is refused" into this node and deleted its file — Same claim. The folded node's own Issues section (2026-08-06) laid out both sides and its keep-separate argument defeats itself: it says the node's distinguishing content is the *rediscovery* cost, then concedes "the rediscovery cost is exactly what its parent already holds, which leaves this node holding the intersection of two needs the tree carries separately." So its unique half belonged to its parent (now detached) and its remaining half is this node's need in this node's words — that node's stated want, "no first-class way to express waiting for something slow", is this node's "hand the wait to something built to block cheaply". The evidence overlapped too: both rested on 516fdfb8 and the same sleep-then-poll construct. Any candidate ideated under it would have landed on one of the three solutions already here. Its session 081b644b and PRs 54/55 are carried into the census below. This edit also consolidates SEVEN overlapping corroboration sections written on 2026-08-02, 08-03 (x2), 08-04 (x2) and earlier into one census — the same accumulation pathology already consolidated on "The same refusal is rediscovered every session". Every session id and every distinct analytic point from all seven is preserved below; prior wording is in git.
+
+## Evidence
+- 2027-01-01 TRANSCRIPT:414d3daa-0f82-4d39-a8cd-0c02b14e1c78 — The session's only event (2026-08-14) is a repeated blocking TaskOutput wait on one background task, with a ten-minute limit. It may be a second wait after the first ran out, which would fit this need, or one call logged twice. The record does not say which, or what the task was, and no raw log was found. [bears: unclear]
