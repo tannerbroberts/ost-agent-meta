@@ -67,3 +67,16 @@ Two statements above need correcting.
 
 ## Standing
 - 2026-12-31 **keep** (reviewed by agent:mcp) — The node claims the loop has no way to record that an idea lost, so a refutation is treated as unfinished work. Both contrary reports are aimed at one candidate beneath it: how that candidate releases a target, and whether the existing count is obeyed. Neither says the loop can recognise a refuted idea. The later report describes the target being retried after the builder had again called its belief false, which fits the need. What would count against the need is a loop that already files refutations somewhere, and no report shows one. [contrary: 2] [weighed: INBOX:2026-12-30-build-loop-stuck-a-shipped-cli-command-must-appear-in-an-automation-script-or.md; TRANSCRIPT:1abffb71-50be-4ce8-95dc-4d30f425efa5]
+
+## 2027-01-01: the top-level view hides a refutation too
+
+The builder in `TRANSCRIPT:292e932a-5b0c-4a3e-a04d-3cebe82b00b6` noticed that `ost-agent rollup` never says an idea lost when an agent gave the verdict. Two checks this firing agree with it:
+
+- The rollup pasted into this firing's prompt reads "executed 0 of 17" for the bucket holding "A shipped CLI command must appear in an automation script or be declared unwired", and says nothing about a refuted test, although the tree holds that verdict.
+- The source that session printed shows why. `hasRecordedResult` in `src/eval/evidence-debt.ts` counts only verdicts from a person.
+
+**What this adds to the need.** The loop cannot tell a refuted idea from an unfinished one, and neither can an operator reading the summary. By the builder's account the build brief embeds the same rollup, so the next builder is not told either.
+
+**Leaving agent verdicts out of "executed" is deliberate and looks right.** The gap is that nothing on the page says such a verdict exists. The builder suggests a separate line counting agent verdicts, which would not need a decision on whether they may block a build. That is an idea for a person to weigh, not a candidate added here.
+
+**Limits.** One bucket was checked. The source was read from the session's printed output, not from the repository.
