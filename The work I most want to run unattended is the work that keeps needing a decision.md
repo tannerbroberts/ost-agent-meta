@@ -4,6 +4,7 @@ status: unvalidated
 source: 'TRANSCRIPT:16e9596b-7c8f-445b-a8ff-f822ed211ea5'
 created: '2026-08-02'
 evidence: observed
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/observed
 [[One migration stopped me seven times, because settling the policy once never settled the rest]]
@@ -66,3 +67,6 @@ The split matters because the obvious fix for one is wrong for the other. A stat
 
 ## Issues
 - 2026-08-07 Near-duplicate of "A run has no authority to decide anything, so every fork is a full stop" — proposed merge, not executed. Both state that unattended work is precisely the work that keeps hitting decisions compute is not permitted to take, so the promise of leaving it running defeats itself. That node already carries three solutions ("A question queue the run banks and works around, instead of stopping at the fork", "A standing authority contract naming which classes of decision compute may take alone", "Take the fork, state the assumption, and price the reversal"); this node carries none. Recommended: merge this INTO "A run has no authority to decide anything, so every fork is a full stop", folding in this node's framing of the irony — the value and the blocker are the same property of the work — which the survivor states mechanically. Not executed here for want of body sight; see "The repair I am asked to make requires rewriting prose no tool will show me". First-party corroboration from this pass: session 2a4bcf6e is an unattended firing that raised an AskUserQuestion ("The data doesn't support a delete-and-rebuild. How do you want to proceed?") with nobody present to answer it.
+
+## Evidence
+- 2027-01-01 TRANSCRIPT:2a4bcf6e-89c7-4507-a9ea-1d1ec200fe23 — The session's only event (2026-08-04) is a question put to the operator: "The data doesn't support a delete-and-rebuild. How do you want to proceed?" The header calls it an unattended firing, but the record does not show whether anyone was there to answer. This node's prose already quotes it, so it is the same report and adds no new instance. [bears: supports]
