@@ -467,6 +467,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:3820bb4c-c768-4796-b593-eab23ee908e3 — Filed as 10 retries (2026-11-11), all reads, no two alike. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:38227206-2dd1-4522-a26a-e95a66ab4c17 — Filed as 6 retries (2026-11-02): five reads, no two alike, and one no-argument ingest the loop may have re-called on purpose. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:382fb025-4977-4a1b-82ca-e9abd8944902 — Filed as 11 retries (2026-11-27), all reads, no two alike. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
+- 2027-01-01 TRANSCRIPT:38482661-1d90-47c4-bce4-c89c584a7c4e — Filed as 9 retries (2026-11-28), all reads, no two alike. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
