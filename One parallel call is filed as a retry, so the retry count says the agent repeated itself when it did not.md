@@ -503,6 +503,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:3e8fe759-fedc-4aee-bace-002926cb6c76 — Filed as 8 retries (2026-12-14). By call id in the raw log, 7 are calls made once and copied into a later line, in batches of 2, 2 and 3. The eighth is the no-argument ingest repeat the procedure asks for, which is the parent node's cause. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3eb07379-95aa-4a18-877c-f2c6f5ccbb28 — Filed as 4 retries (2026-12-18). By call id in the raw log, all 4 are calls made once and copied into a later line, in two batches of 2. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3ec263df-4f91-4f0a-85dc-1db40e1f8daf — Filed as 15 retries (2026-12-25). By call id in the raw log, all 15 are calls made once and copied into a later line, in one batch. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:3ee6e672-d7d4-4737-9e08-d195f6e71a79 — Filed as 14 retries (2026-12-25). By call id in the raw log, all 14 are calls made once and copied into a later line, in batches of 12 and 2. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
