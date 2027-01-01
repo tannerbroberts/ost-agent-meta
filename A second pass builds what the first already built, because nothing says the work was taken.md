@@ -3,6 +3,7 @@ type: Opportunity
 source: 'agent-run:autonomous-loop-2026-08-07'
 created: '2026-08-07'
 evidence: assertion
+authorship: machine
 ---
 #Opportunity #unvalidated #evidence/assertion
 [[A pass claims the work item before it starts, and the claim outlives the session]]
@@ -41,3 +42,6 @@ _Sources: the INBOX note (automated; an exit code the loop watched) and nine tra
 `TRANSCRIPT:97af8252-5994-4c67-98fe-5fd6650aaaad` (2026-08-20 18:55Z): a third build firing selected "Every run records the tool surface it actually had", found PR #181 already implemented and green, and — per its own report — "moved its branch into the main checkout and merged origin/main" into it rather than re-verifying and standing down as the second firing had. Three firings on one finished build, each spending its selection on the same target, and the third escalating from re-verify to merge-by-hand is a new fact: when target selection cannot see an open PR as "taken", the firings do not merely repeat, they start to improvise the missing ship step. The session's only friction event was the build loop's usual Write on its own `last-report.txt`, already counted on "The session tries to write a file before it has read it this run…".
 
 _Source: `TRANSCRIPT:97af8252-5994-4c67-98fe-5fd6650aaaad` — observed behaviour of the product's own agent; the report text is the agent's own account, the re-selection is the recorded fact. Grounds the loop's mechanics, not demand. Rung unchanged._
+
+## Evidence
+- 2027-01-01 TRANSCRIPT:40820561-b50a-469d-aba0-5960c2a79df2 — A build session (2026-08-14) ends by reporting "No new build needed: PR #130 ... already implements this permit's instrument", so it was sent to work an earlier pass had finished. It also had a Write refused for an unread file, probably that same report, a separate need. Same loop recurring, not an independent voice. [bears: supports]
