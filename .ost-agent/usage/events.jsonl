@@ -42660,3 +42660,4 @@
 {"ts":"2027-01-01T12:22:28.800Z","tool":"ost_next_work","ok":true,"ms":140,"surface":"mcp","argBytes":62,"session":"mcp-ab53de33-d307-4525-9ac2-2190c1052a3e"}
 {"ts":"2027-01-01T12:22:38.814Z","tool":"ost_read_tree","ok":true,"ms":137,"surface":"mcp","argBytes":128,"session":"mcp-ab53de33-d307-4525-9ac2-2190c1052a3e"}
 {"ts":"2027-01-01T12:22:55.054Z","tool":"ost_add_evidence","ok":true,"ms":4,"surface":"mcp","argBytes":509,"session":"mcp-ab53de33-d307-4525-9ac2-2190c1052a3e","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
+{"ts":"2027-01-01T12:22:56.769Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":587,"session":"mcp-ab53de33-d307-4525-9ac2-2190c1052a3e","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
