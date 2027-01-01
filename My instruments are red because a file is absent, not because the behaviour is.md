@@ -251,3 +251,6 @@ Short follow-up to the 2026-09-01 section. No new argument.
 **For a human.** The cheap repair is to the prompt, not the product: drop the `-t` example, or say plainly that the accepted grammar is a bare spec path. The question this node left open on 2026-08-21, whether to admit a test-name filter at all, is unchanged and is still a design call.
 
 _Method: one `ost_next_work({evidence})` read of `USAGE:2026-10-25` and this firing's own prompt. Observed behaviour of this agent's own surface. It grounds usability, not desirability. Nothing executed, no instrument set, no rung moved. `ost_check` is withheld here, so this write is unverified by design._
+
+## Evidence
+- 2027-01-01 TRANSCRIPT:3408957c-0db6-40d9-a9d8-35680c42f517 — An unattended firing (2026-09-02) had ost_create_node refuse an instrument carrying a -t test-name filter, the form the instrument rules recommend for a specific red. This node's prose already cites the record, so it is the same report and adds no new case. Its second error, not mentioned there, is a threshold refused for fixing no bar: the product working as designed. Its three retries are the no-argument repeats the procedure asks for. [bears: supports]
