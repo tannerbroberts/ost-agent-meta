@@ -43113,3 +43113,4 @@
 {"ts":"2027-01-01T20:39:44.831Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":545,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82","touched":["When a wait gives up, I can't tell whether it was nearly there or never going to happen.md"]}
 {"ts":"2027-01-01T20:39:46.880Z","tool":"ost_add_evidence","ok":true,"ms":2,"surface":"mcp","argBytes":546,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82","touched":["I probe for files that were never there, because nothing hands me the layout of the workspace I am in.md"]}
 {"ts":"2027-01-01T20:39:48.492Z","tool":"ost_annotate","ok":true,"ms":39,"surface":"mcp","argBytes":527,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82","touched":["A shipped CLI command must appear in an automation script or be declared unwired.md"]}
+{"ts":"2027-01-01T20:39:52.005Z","tool":"ost_ingest_inbox","ok":true,"ms":47,"surface":"mcp","argBytes":2,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82"}
