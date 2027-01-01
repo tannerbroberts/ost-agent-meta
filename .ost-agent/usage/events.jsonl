@@ -42560,3 +42560,5 @@
 {"ts":"2027-01-01T11:12:13.606Z","tool":"ost_read_tree","ok":true,"ms":157,"surface":"mcp","argBytes":92,"session":"mcp-9e1e07ba-203e-412e-841d-abaa1d9b3c44"}
 {"ts":"2027-01-01T11:12:14.078Z","tool":"ost_read_tree","ok":true,"ms":147,"surface":"mcp","argBytes":91,"session":"mcp-9e1e07ba-203e-412e-841d-abaa1d9b3c44"}
 {"ts":"2027-01-01T11:12:14.353Z","tool":"ost_ingest_inbox","ok":true,"ms":54,"surface":"mcp","argBytes":2,"session":"mcp-9e1e07ba-203e-412e-841d-abaa1d9b3c44"}
+{"ts":"2027-01-01T11:12:15.254Z","tool":"ost_next_work","ok":true,"ms":683,"surface":"mcp","argBytes":2,"session":"mcp-9e1e07ba-203e-412e-841d-abaa1d9b3c44"}
+{"ts":"2027-01-01T12:19:37.457Z","tool":"ost_ingest_inbox","ok":true,"ms":146,"surface":"mcp","argBytes":2,"session":"mcp-ab53de33-d307-4525-9ac2-2190c1052a3e"}
