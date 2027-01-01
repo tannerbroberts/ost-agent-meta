@@ -42839,3 +42839,10 @@
 {"ts":"2027-01-01T15:38:48.026Z","tool":"ost_append_to_node","ok":true,"ms":31,"surface":"mcp","argBytes":1473,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8","touched":["A build that refutes my idea looks, to the loop, exactly like a build that is not finished yet.md"]}
 {"ts":"2027-01-01T15:38:52.715Z","tool":"ost_append_to_node","ok":true,"ms":25,"surface":"mcp","argBytes":1541,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8","touched":["Measure whether work count actually tracks elapsed time across vault sizes.md"]}
 {"ts":"2027-01-01T15:38:53.132Z","tool":"ost_ingest_inbox","ok":true,"ms":25,"surface":"mcp","argBytes":2,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:38:53.546Z","tool":"ost_next_work","ok":true,"ms":293,"surface":"mcp","argBytes":2,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:39:03.068Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:39:03.558Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:39:04.023Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:39:04.630Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:39:08.875Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:39:12.012Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":372,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8","touched":["The unattended run is scoped for tools nobody granted it, and it finds out one denial at a time.md"]}
