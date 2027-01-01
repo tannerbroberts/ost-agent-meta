@@ -402,6 +402,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:2c71adaa-4e6e-451b-bd23-dbfbd0c432ff — Filed as 6 retries (2026-12-15). By call id in the raw log, all 6 are calls made once and logged twice, in three batches of 2. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:2d3d9575-a74f-421f-a7fb-3eff608746a9 — Filed as 15 retries (2026-12-22). By call id in the raw log, all 15 are calls made once and logged twice, in batches of 11 and 4. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:2d0a5797-0c99-4e36-9082-599c447d0d52 — Filed as 29 retries (2026-12-23). By call id in the raw log, 28 are calls made once and logged twice, in batches of 17, 4, 5 and 2. The other is a real second ost_ingest_inbox call, the repeat the procedure asks for. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:2a846ac4-73d2-45e1-a2ef-93e915d48738 — Filed as 10 retries (2026-11-13): eight reads and two searches, no two alike. Consistent with this need but not confirmed: no raw log was found to check call ids. Same loop as the other records here. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
