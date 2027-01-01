@@ -448,6 +448,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 2 records read in full: TRANSCRIPT:373a91b5-221d-4fb4-bb64-49bd541af9ab, TRANSCRIPT:37577253-6570-4f5f-bf57-f53e205ccd28 — Each holds only retries (6 and 7, Nov 2026), all reads and searches, no two alike within a session. Same shape as the double-logged parallel calls confirmed in 34aaaacf, 36408137 and 36baf695, but these sessions' own logs are gone, so not confirmed for them. Same loop, not independent voices. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:35875ac4-39e2-43d7-9f2c-eaf5ddfdf8d8 — 11 retries (2026-11-12), all reads, no two alike; raw log gone, so not confirmed. Same report as in the 13-record line above, filed singly because the queue does not read grouped ids. Not a second case. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:358ae64c-1b89-4922-b5f3-473476b7dbf8 — 10 retries (2026-11-14), all reads, no two alike; raw log gone, so not confirmed. Same report as in the 13-record line above, not a second case. [bears: unclear]
+- 2027-01-01 TRANSCRIPT:35d74d62-e4fd-49e7-b004-14b93bc7a562 — 11 retries (2026-10-28): reads, two tool lookups and one ingest the loop may have re-called on purpose, no two alike; raw log gone, so not confirmed. Same report as in the 13-record line above, not a second case. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
