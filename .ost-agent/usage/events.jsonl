@@ -42851,3 +42851,5 @@
 {"ts":"2027-01-01T15:39:16.968Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":379,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
 {"ts":"2027-01-01T15:39:21.638Z","tool":"ost_add_evidence","ok":true,"ms":6,"surface":"mcp","argBytes":382,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8","touched":["One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not.md"]}
 {"ts":"2027-01-01T15:39:22.040Z","tool":"ost_ingest_inbox","ok":true,"ms":26,"surface":"mcp","argBytes":2,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T15:39:23.906Z","tool":"ost_next_work","ok":true,"ms":296,"surface":"mcp","argBytes":2,"session":"mcp-73bdb77d-107e-4cd5-a95c-fa188b4727e8"}
+{"ts":"2027-01-01T16:42:15.478Z","tool":"ost_ingest_inbox","ok":true,"ms":113,"surface":"mcp","argBytes":2,"session":"mcp-0aae4c67-fe51-4147-b4d6-edb6bd0a0572"}
