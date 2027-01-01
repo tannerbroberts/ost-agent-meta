@@ -194,3 +194,9 @@ Thirty-two more records were attached this pass, and none showed a need the tree
 **Take the records with a `tool_error`, the build sessions and the new captures first.** Their excerpts name the event kinds, so they can be picked without opening the rest. Retry-only records from discovery firings can wait for the operator's decision on `evidence.ageOutDays`: each costs a read and a write, and after a month it cannot even be classified.
 
 `ost_check` is withheld here, so these writes are unverified by design.
+
+## 2027-01-01: one record id per attachment, or it does not clear
+
+Listing several record ids in one `ost_add_evidence` call does not take them off the queue. This pass put 15 ids into two grouped lines and none cleared. Filed again one at a time, all 15 did. So each record costs its own call, and the two grouped lines on "One parallel call is filed as a retry, so the retry count says the agent repeated itself when it did not" are the same reports as the single lines after them, not extra cases.
+
+**Counted this pass:** 35 records attached, 2263 to 2228, none showing a need the tree lacks. Measured from the sweep's own counts; the sweep's code was not read. `ost_check` is withheld here, so this write is unverified by design.

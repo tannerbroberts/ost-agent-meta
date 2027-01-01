@@ -42790,3 +42790,4 @@
 {"ts":"2027-01-01T13:33:00.460Z","tool":"ost_ingest_inbox","ok":true,"ms":35,"surface":"mcp","argBytes":2,"session":"mcp-daa436f3-7640-4182-abb9-0cd75545e7e1"}
 {"ts":"2027-01-01T13:33:01.049Z","tool":"ost_next_work","ok":true,"ms":424,"surface":"mcp","argBytes":2,"session":"mcp-daa436f3-7640-4182-abb9-0cd75545e7e1"}
 {"ts":"2027-01-01T13:33:14.875Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":715,"session":"mcp-daa436f3-7640-4182-abb9-0cd75545e7e1","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
+{"ts":"2027-01-01T13:33:17.365Z","tool":"ost_append_to_node","ok":true,"ms":57,"surface":"mcp","argBytes":869,"session":"mcp-daa436f3-7640-4182-abb9-0cd75545e7e1","touched":["I map evidence the way the method says — onto an existing node — and the queue counts it as untouched.md"]}
