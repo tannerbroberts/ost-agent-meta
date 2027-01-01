@@ -469,6 +469,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:382fb025-4977-4a1b-82ca-e9abd8944902 — Filed as 11 retries (2026-11-27), all reads, no two alike. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:38482661-1d90-47c4-bce4-c89c584a7c4e — Filed as 9 retries (2026-11-28), all reads, no two alike. Consistent with this need but not confirmed: the raw log is gone. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:aa1642e2-fbc3-4183-a7a1-81c31902c751 — The previous discovery firing (2027-01-01), filed as 137 retries and 6 errors, 25 events shown. By call id, the raw log holds 134 calls made once and copied into a host line, in batches of 28, 6, 8, 10, 12, 4, 19, 19, 8, 15, 3 and 2. The other 3 retries were not matched. The errors are doubled too: the log shows one read denial and two Grep globs cut at a space, each appearing twice. Same loop as the other records here, not an independent voice. [bears: supports]
+- 2027-01-01 TRANSCRIPT:38c17511-8bb8-43a3-87a9-99f99270cee5 — Filed as 18 retries (2026-12-22). By call id in the raw log, all 18 are calls made once and copied into a host line, in batches of 14 and 4. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
