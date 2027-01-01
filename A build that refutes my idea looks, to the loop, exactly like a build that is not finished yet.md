@@ -80,3 +80,6 @@ The builder in `TRANSCRIPT:292e932a-5b0c-4a3e-a04d-3cebe82b00b6` noticed that `o
 **Leaving agent verdicts out of "executed" is deliberate and looks right.** The gap is that nothing on the page says such a verdict exists. The builder suggests a separate line counting agent verdicts, which would not need a decision on whether they may block a build. That is an idea for a person to weigh, not a candidate added here.
 
 **Limits.** One bucket was checked. The source was read from the session's printed output, not from the repository.
+
+## Evidence
+- 2027-01-01 TRANSCRIPT:6e411005-8625-4ce9-b2f3-b867e6abeebb — A build session (2027-01-01, 17:06Z) was again working on "A shipped CLI command must appear in an automation script or be declared unwired" and reports "Built nothing; draft PR 332 stays unmerged. The belief is false: 92 of 118 commands need an exemption, bar 39". The tree has held that refuted verdict since 2026-12-30, so the loop was still spending on it two days later. This repeats the known reading and is not new evidence against the belief. Why the target was selected is not in the record. [bears: supports]
