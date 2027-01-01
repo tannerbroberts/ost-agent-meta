@@ -493,6 +493,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:3bb26330-b83b-4f63-82e3-11530468d66a — Filed as 7 retries (2026-11-02). Six carry arguments and no two of those match. The seventh is the no-argument ingest repeat the procedure asks for, which is the parent node's cause. No raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3bce53a2-7b45-483b-8988-aa621e165442 — Filed as 8 retries (2026-11-16). All are shown and no two are the same call; one is a repo root listing with no arguments, which could be a real repeat. No raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3be5f48c-7f30-424c-9f2e-020eec3bf1f4 — Filed as 2 retries (2026-10-21). Both are shown and they are different calls; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:3c00df47-7d6f-4b6f-88fe-9144a56641f2 — Filed as 2 retries (2026-11-09). Both are shown and they are different calls; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
