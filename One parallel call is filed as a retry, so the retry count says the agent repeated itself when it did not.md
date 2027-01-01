@@ -512,6 +512,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:3e0fd4db-1b6d-4886-b0a3-98a294a8b320 — Filed as 8 retries (2026-11-10). All are shown and no two have the same arguments; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3e18e1e1-577e-4b6e-bd3e-317e1f2706b1 — Filed as 20 retries (2026-11-19). All are shown and no two have the same arguments, though two Greps share a pattern with different options; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 - 2027-01-01 TRANSCRIPT:3e6c2d54-a88d-40ec-8f50-f99d9579626c — Filed as 12 retries (2026-11-29). All are shown and no two have the same arguments; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
+- 2027-01-01 TRANSCRIPT:3f47d580-92d1-4280-9f69-272911e841a8 — Filed as 9 retries (2026-11-26). All are shown and no two have the same arguments; no raw log is left to check call ids. Same loop as the other records here. [bears: supports]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
