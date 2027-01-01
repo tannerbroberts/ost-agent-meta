@@ -38,3 +38,6 @@ New evidence captured by this pass's own `ost_ingest_inbox` run, not previously 
 **Rung unchanged.** The record is a transcript, which is a recording rather than a report, and would support `observed` on a node sourced to it. This node stays at `assertion` because its own source is an inbox build note; a human re-sourcing it to the transcript records named here could raise it.
 
 _First-party to this firing, 2026-08-28: `ost_ingest_inbox` captured the record, and it was read in full via `ost_next_work({evidence})`. Nothing was executed and no result is recorded._
+
+## Evidence
+- 2027-01-01 TRANSCRIPT:339f1021-5bf7-4779-b9f4-4ad2f911fed0 — A build session (2026-08-15) reports "Found the target already built: PR #130", on branch two-stage-question-stop-count. This node already counts at least nine sessions rediscovering PR #130 without listing them, so this is probably one of those and should not be added to the count. Its one error is a Write refused on an unread file, a separate need. [bears: supports]
