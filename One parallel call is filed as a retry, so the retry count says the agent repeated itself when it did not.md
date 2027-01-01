@@ -353,6 +353,7 @@ Running tally: 27 of 29 parallel batches copied, 0 single calls copied, eight se
 - 2027-01-01 TRANSCRIPT:246fcca7-51ff-4812-b31a-730f6b570be9 — Filed as 11 retries (2026-10-20): eight reads and two searches, no two alike, plus the no-argument ingest repeat the procedure asks for. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:247b209c-f19b-492b-951d-b2838dc95367 — Filed as 10 retries (2026-11-01). Unlike its neighbours, two calls are listed twice: the no-argument ingest and a size probe of src/eval/buildable.ts. Each was therefore logged at least three times, so at least one of those loggings may be a real second call and not a host copy. The other six are reads, no two alike. No raw log is left to check call ids, so it cannot be settled. Same loop as the other records here. [bears: unclear]
 - 2027-01-01 TRANSCRIPT:2560ca57-d0e4-404a-9b04-6a1154c555ea — Filed as 5 retries (2026-10-25), all reads, no two alike. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
+- 2027-01-01 TRANSCRIPT:25781a3a-62e5-4339-b4c5-72060c58c759 — Filed as 5 retries (2026-11-05), all reads, no two alike. Consistent with this need but not confirmed: no raw log is left to check call ids. Same loop as the other records here. [bears: unclear]
 
 ## 2026-12-31: "no two have the same arguments" is weak evidence, and the strong check expires
 
