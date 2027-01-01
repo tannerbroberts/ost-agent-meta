@@ -42219,3 +42219,5 @@
 {"ts":"2027-01-01T03:33:02.897Z","tool":"ost_next_work","ok":true,"ms":282,"surface":"mcp","argBytes":2,"session":"mcp-8ebe7015-b533-4ae2-acd6-ed514c19a65f"}
 {"ts":"2027-01-01T03:33:05.667Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":57,"session":"mcp-8ebe7015-b533-4ae2-acd6-ed514c19a65f"}
 {"ts":"2027-01-01T03:33:11.011Z","tool":"ost_annotate","ok":true,"ms":26,"surface":"mcp","argBytes":941,"session":"mcp-8ebe7015-b533-4ae2-acd6-ed514c19a65f","touched":["Replay the routing record and count how many work classes ever reached more than one collaborator.md"]}
+{"ts":"2027-01-01T03:33:11.456Z","tool":"ost_next_work","ok":true,"ms":0,"surface":"mcp","argBytes":29,"session":"mcp-8ebe7015-b533-4ae2-acd6-ed514c19a65f"}
+{"ts":"2027-01-01T05:10:41.544Z","tool":"ost_ingest_inbox","ok":true,"ms":895,"surface":"mcp","argBytes":2,"session":"mcp-644c44bd-4078-4281-823d-7d87e7e22d03"}
