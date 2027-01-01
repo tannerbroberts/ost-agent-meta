@@ -7,6 +7,7 @@ threshold: >-
   At least 40% of distinct work classes in the recorded history must have been
   routed to more than one collaborator. Below 25% kills the candidate.
 instrument: npx vitest run test/product/routing-record-capability.test.ts
+authorship: machine
 ---
 #AssumptionTest #unvalidated #evidence/assertion
 
@@ -24,3 +25,6 @@ instrument: npx vitest run test/product/routing-record-capability.test.ts
 ## Instrument Log
 - 2026-08-05 **red** (exit 1) `npx vitest run test/product/routing-record-capability.test.ts` — No test files found, exiting with code 1
 - 2026-08-17 **green** (exit 0) `npx vitest run test/product/routing-record-capability.test.ts` — Duration  1.32s (transform 39ms, setup 0ms, collect 61ms, tests 1.07s, environment 0ms, prepare 27ms)
+
+## Issues
+- 2027-01-01 2027-01-01 (UTC), from reading test/product/routing-record-capability.test.ts, not running it. (1) Its green does not show the 40% bar was met. The final assertions need only a share of at least 25% and a verdict other than "refuted", so the 25-39% "narrowed" band also passes. The census share is printed but is not in the Instrument Log, so a person should read that number before treating the green as a pass. (2) The census also replays this vault's own commit history, so its run time probably grows with every discovery commit. A builder counted 11,098 commits and saw the spec fail once under load, then pass on re-runs; the failure message was not captured, so a timeout is a guess (TRANSCRIPT:cbba8001-0b70-41ee-a9e9-f0d5a4b9445e). The log shows 1.07s of tests on 2026-08-17; no later time is recorded there.
