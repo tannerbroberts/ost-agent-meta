@@ -43146,3 +43146,4 @@
 {"ts":"2027-01-02T00:32:19.143Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":105,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
 {"ts":"2027-01-02T00:32:33.403Z","tool":"ost_add_evidence","ok":true,"ms":5,"surface":"mcp","argBytes":988,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
 {"ts":"2027-01-02T00:32:35.194Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":544,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
+{"ts":"2027-01-02T00:32:37.506Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":638,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
