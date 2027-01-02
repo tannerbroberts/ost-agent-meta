@@ -43119,3 +43119,29 @@
 {"ts":"2027-01-01T20:40:10.504Z","tool":"ost_add_evidence","ok":true,"ms":1,"surface":"mcp","argBytes":1065,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
 {"ts":"2027-01-01T20:40:11.097Z","tool":"ost_next_work","ok":true,"ms":496,"surface":"mcp","argBytes":2,"session":"mcp-9f81ece4-dabf-4942-909e-36c58ca9ea82"}
 {"ts":"2027-01-02T00:31:28.506Z","tool":"ost_ingest_inbox","ok":true,"ms":117,"surface":"mcp","argBytes":2,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:30.160Z","tool":"ost_next_work","ok":true,"ms":306,"surface":"mcp","argBytes":2,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:34.925Z","tool":"ost_read_tree","ok":true,"ms":72,"surface":"mcp","argBytes":108,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:35.475Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":112,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:36.147Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:36.658Z","tool":"ost_next_work","ok":true,"ms":60,"surface":"mcp","argBytes":62,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:37.182Z","tool":"ost_next_work","ok":true,"ms":63,"surface":"mcp","argBytes":62,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:37.790Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":62,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:38.407Z","tool":"ost_next_work","ok":true,"ms":58,"surface":"mcp","argBytes":62,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:38.916Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":91,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:39.067Z","tool":"ost_read_tree","ok":true,"ms":63,"surface":"mcp","argBytes":2,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:39.257Z","tool":"ost_read_repo","ok":true,"ms":1,"surface":"mcp","argBytes":2,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:39.524Z","tool":"ost_next_work","ok":true,"ms":2,"surface":"mcp","argBytes":33,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:42.808Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":80,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:43.315Z","tool":"ost_read_tree","ok":true,"ms":71,"surface":"mcp","argBytes":116,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:43.845Z","tool":"ost_read_tree","ok":true,"ms":73,"surface":"mcp","argBytes":115,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:44.261Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":111,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:31:58.805Z","tool":"ost_next_work","ok":true,"ms":61,"surface":"mcp","argBytes":31,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:16.001Z","tool":"ost_read_tree","ok":true,"ms":71,"surface":"mcp","argBytes":58,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:16.599Z","tool":"ost_read_tree","ok":true,"ms":70,"surface":"mcp","argBytes":83,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:17.014Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":94,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:17.351Z","tool":"ost_read_tree","ok":true,"ms":68,"surface":"mcp","argBytes":58,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:17.830Z","tool":"ost_read_tree","ok":true,"ms":69,"surface":"mcp","argBytes":64,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:18.352Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":73,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:18.739Z","tool":"ost_read_tree","ok":true,"ms":74,"surface":"mcp","argBytes":66,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:19.143Z","tool":"ost_read_tree","ok":true,"ms":67,"surface":"mcp","argBytes":105,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8"}
+{"ts":"2027-01-02T00:32:33.403Z","tool":"ost_add_evidence","ok":true,"ms":5,"surface":"mcp","argBytes":988,"session":"mcp-56edf164-7dbb-455d-b09f-d90cc87edbc8","touched":["One stuck build uses up every firing while other work waits behind it.md"]}
